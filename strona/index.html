@@ -1,48 +1,14 @@
 <!DOCTYPE html>
-<html lang="pl"><head><meta charset="utf-8">
-<title>Radar świeżego śniegu</title>
+<html lang="pl" data-baza=""><head><meta charset="utf-8">
+<title>Snow Alert – radar świeżego śniegu</title>
 <meta name="description" content="Gdzie będzie świeży śnieg, mróz i dobra pogoda? Mapa i prognoza dla 990 ośrodków narciarskich w Polsce, Czechach, Słowacji i Austrii.">
-<meta property="og:title" content="Radar świeżego śniegu"><meta property="og:description" content="Prognoza świeżego śniegu dla 990 ośrodków narciarskich w Polsce, Czechach, Słowacji i Austrii.">
+<meta property="og:title" content="Snow Alert – radar świeżego śniegu"><meta property="og:description" content="Gdzie będzie świeży śnieg, mróz i dobra pogoda? Mapa i prognoza dla 990 ośrodków narciarskich w Polsce, Czechach, Słowacji i Austrii."><meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b5cad'/%3E%3Cpath d='M16 5v22M6.5 10.500l19 11M25.500 10.500l-19 11' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1a2b);--ink:light-dark(#10202f,#f1f6fb);--mut:light-dark(#4d5f70,#a9bccd);--sky:light-dark(#0b5cad,#0a3f78);--land:light-dark(#fff,#16508f);--line:light-dark(#cfdbe6,#2b425a);--link:light-dark(#0b5cad,#8cc4ff);--red:#e3202b}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Overpass,"Segoe UI",sans-serif;overflow-x:clip}
-.band{padding:28px max(5vw,16px)}.in{max-width:1240px;margin:auto}
-header{background:var(--sky);color:#fff}
-header .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px;align-items:center}
-h1{font-size:clamp(32px,4.4vw,50px);line-height:1.05;margin:0 0 14px;font-weight:800}
-header p{margin:0 0 18px;max-width:46ch}
-#why{position:relative;margin:0 0 18px;width:fit-content;max-width:100%}
-#why summary{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer;list-style:none;font-weight:600;text-decoration:underline;text-underline-offset:4px}#why summary::-webkit-details-marker{display:none}
-#why i{font-style:normal;font-weight:800;text-decoration:none;display:inline-grid;place-items:center;width:22px;height:22px;border:2px solid;border-radius:50%;font-size:14px;line-height:1}
-#tip{position:absolute;z-index:5;top:100%;left:0;width:min(520px,90vw);background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:14px 16px;box-shadow:0 8px 24px #0004}
-#tip p{margin:0 0 10px}#tip p:last-child{margin:0}#tip .s,#tip li span{color:var(--mut);font-size:14px;line-height:1.4}#tip li span{display:block}#tip ul{margin:0 0 12px;padding-left:20px}#tip li{margin-bottom:8px}
-#days{display:flex;flex-wrap:wrap;gap:8px}
-button,select,input{font:inherit;min-height:44px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:6px 12px}
-button{cursor:pointer}:focus-visible{outline:3px solid #ffd23c;outline-offset:2px}
-#days button{background:none;color:#fff;border-color:#ffffff80;text-align:left;line-height:1.2;padding:8px 12px}
-#days button[aria-pressed=true]{background:#fff;color:#0b3d73;border-color:#fff}
-#days b{display:block}#days small{font-size:14px}
-#map{width:100%;display:block}
-#map .c{fill:var(--land);stroke:var(--sky);stroke-width:2}
-#map .d{fill:light-dark(#8fb3d6,#6f9fd0)}#map .h{fill:var(--red);stroke:#fff;stroke-width:1.5;cursor:pointer}
-#map text{font-weight:800;font-size:15px;fill:light-dark(#0b3d73,#fff);opacity:.55}
-.f{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin-bottom:14px}
-.f label{display:grid;gap:3px;font-size:14px;color:var(--mut)}.f .k{display:flex;align-items:center;gap:8px;min-height:44px;color:var(--ink);font-size:16px}
-.k input{min-height:0;width:20px;height:20px}#q{width:min(240px,80vw)}
-table{border-collapse:collapse;width:100%}th{text-align:left;font-size:14px;color:var(--mut);font-weight:600}
-th,td{padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
-td b{font-weight:800}td small{display:block;color:var(--mut);font-size:14px}
-.ok{background:var(--red);color:#fff;border-radius:4px;padding:1px 7px;font-weight:600;font-size:14px;white-space:nowrap;display:inline-block}
-a{color:var(--link)}#more{margin-top:16px}.note{color:var(--mut);font-size:14px;max-width:80ch}
-@media(max-width:820px){header .in{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:700px){thead{display:none}tr{display:grid;padding:12px 0;border-bottom:1px solid var(--line)}td{border:0;padding:2px 0;display:grid;grid-template-columns:7em minmax(0,1fr)}td::before{content:attr(data-l);color:var(--mut);font-size:14px}td:first-child{display:block}td:first-child::before{content:none}}
-</style></head><body>
-<header class="band"><div class="in"><div>
+<link rel="stylesheet" href="styl.css"></head><body>
+<header class="band"><div class="in top"><a class="logo" href="./"><!-- Miejsce na logo: podmień ten znak svg --><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3v26M4.700 9.500l22.600 13M27.300 9.500l-22.600 13" stroke="currentColor" stroke-width="3.500" stroke-linecap="round"/></svg>Snow Alert</a>
+<nav class="lang" aria-label="Język"><a href="./" lang="pl" hreflang="pl" aria-current="page" title="Polski">PL</a><a href="./en/" lang="en" hreflang="en" title="English">EN</a></nav><button id="acc" hidden>Alerty SMS</button></div>
+<div class="in hero"><div>
 <h1 id="h">Radar świeżego śniegu</h1><p id="lead">Wczytuję prognozę…</p><details id="why" hidden><summary><i aria-hidden="true">?</i>Jakie warunki musi spełnić ośrodek?</summary><div id="tip"><p>Czerwony punkt pojawia się, gdy wszystkie warunki są spełnione jednocześnie:</p><ul id="rules"></ul><p id="nrule"></p><p class="s" id="src"></p><p class="s">Radar nie sprawdza grubości pokrywy, naśnieżania ani tego, czy ośrodek jest otwarty.</p></div></details><div id="days" role="group" aria-label="Dzień"></div></div>
 <svg id="map" role="img" aria-label="Mapa ośrodków; czerwone punkty spełniają warunki w wybranym dniu"></svg></div></header>
 <main class="band"><div class="in">
@@ -61,57 +27,4 @@ a{color:var(--link)}#more{margin-top:16px}.note{color:var(--mut);font-size:14px;
 <p class="note">Baza powstała z danych map (Overture Maps, © OpenStreetMap contributors, ODbL). Długości tras, liczby wyciągów i część nazw są przybliżone, a wyciąg na mapie może być w tym sezonie nieczynny. Odległość jest liczona w linii prostej, drogą będzie dalej. Prognoza: ECMWF IFS przez Open-Meteo (CC BY 4.0), liczona dla połowy wysokości ośrodka. Meteoblue korzysta z własnych modeli, więc liczby mogą się różnić.</p>
 <p class="note">Strona nie sprawdza, czy ośrodek jest otwarty. Przed wyjazdem zajrzyj na jego stronę. Kod i dane: <a href="https://github.com/aiprojectmanagersznurowski-afk/snow_alert">GitHub</a>.</p>
 </div></main>
-<script>{
-const $=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg',KR={PL:'Polska',CZ:'Czechy',SK:'Słowacja',AT:'Austria'};
-const M={'Białystok':[53.132,23.169],'Bielsko-Biała':[49.822,19.045],'Bydgoszcz':[53.123,18.008],'Częstochowa':[50.812,19.12],'Gdańsk':[54.352,18.647],'Katowice':[50.265,19.024],'Kielce':[50.866,20.629],'Kraków':[50.062,19.937],'Lublin':[51.246,22.568],'Łódź':[51.759,19.456],'Olsztyn':[53.778,20.48],'Opole':[50.675,17.921],'Poznań':[52.406,16.925],'Rzeszów':[50.041,21.999],'Szczecin':[53.428,14.553],'Toruń':[53.014,18.598],'Warszawa':[52.23,21.012],'Wrocław':[51.108,17.038],'Zielona Góra':[51.936,15.506]};
-const rad=Math.PI/180,km=r=>{const m=M[$('st').value];if(!m)return null;const a=Math.sin((r.lat-m[0])*rad/2)**2+Math.cos(m[0]*rad)*Math.cos(r.lat*rad)*Math.sin((r.lon-m[1])*rad/2)**2;return Math.round(12742*Math.asin(Math.sqrt(a)))};
-let R=[],P,G,day=0,lim=40;
-const el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e},
-sv=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e},
-dt=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)},
-fd=(s,o)=>dt(s).toLocaleDateString('pl-PL',o),n=x=>String(x).replace('.',','),
-safe=u=>/^https?:\/\//.test(u)?u:null,
-pl=(k,a,b,c)=>k===1?a:(k%10>1&&k%10<5&&(k%100<12||k%100>14)?b:c);
-const pass=r=>{const q=$('q').value.trim().toLowerCase();return(!q||(r.name+' '+r.town+' '+r.region).toLowerCase().includes(q))&&(!$('kr').value||r.country===$('kr').value)&&(!night()||r.lit_runs>0)&&r.longest_run_km>=+$('dl').value&&(!+$('od').value||km(r)===null||km(r)<=+$('od').value)&&(!$('kz').checked||r.gondolas+r.chairs>0)};
-const night=()=>$('noc').checked,okd=(r,i)=>r.f&&r.f[i]&&r.f[i][night()?10:5],hit=r=>okd(r,day);
-function map(list){const s=$('map'),W=s.clientWidth||600,k=Math.cos(51.2*Math.PI/180),x0=9.4,x1=24.2,y0=46.3,y1=54.9,z=W/((x1-x0)*k),H=(y1-y0)*z,X=l=>(l-x0)*k*z,Y=l=>(y1-l)*z;
-s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.replaceChildren();
-for(const c in G)s.append(sv('path',{class:'c',d:'M'+G[c].map(p=>X(p[0]).toFixed(1)+' '+Y(p[1]).toFixed(1)).join('L')+'Z'}));
-for(const[c,a,b]of[['PL',19.3,52.3],['CZ',15.3,49.75],['SK',19.6,48.35],['AT',14.6,47.75]]){const t=sv('text',{x:X(a),y:Y(b),'text-anchor':'middle'});t.textContent=KR[c];s.append(t)}
-for(const h of[0,1])for(const r of list)if(!!hit(r)==!!h){const e=sv('circle',{class:h?'h':'d',cx:X(r.lon),cy:Y(r.lat),r:h?(r.gondolas+r.chairs?6:4):2.2});const t=sv('title',{});t.textContent=r.name;e.append(t);if(h)e.addEventListener('click',()=>{$('q').value=r.name;draw()});s.append(e)}}
-function draw(){const L=R.filter(pass),H=L.filter(hit),d=P.dni[day];
-$('h').textContent=H.length?`${fd(d,{weekday:'long'})[0].toUpperCase()+fd(d,{weekday:'long'}).slice(1)}: ${H.length} ${pl(H.length,'ośrodek','ośrodki','ośrodków')} ze świeżym śniegiem`:`${fd(d,{day:'numeric',month:'long'})}: brak ośrodków z kompletem warunków`;
-[...$('days').children].forEach((b,i)=>{b.setAttribute('aria-pressed',i===day);b.lastChild.textContent=L.filter(r=>okd(r,i)).length+' ośr.'});
-map(L);const T=($('ok').checked?H:L).slice().sort((a,b)=>(hit(b)||0)-(hit(a)||0)||(b.gondolas+b.chairs>0)-(a.gondolas+a.chairs>0)||b.pistes_km-a.pistes_km);
-$('cnt').textContent=`${T.length} z ${R.length} ośrodków w bazie`;
-$('tb').replaceChildren(...T.slice(0,lim).map(r=>{const tr=el('tr'),td=(l,...x)=>{const c=el('td');c.dataset.l=l;const w=el('div');w.append(...x);c.append(w);tr.append(c)};
-const w=safe(r.website);let nm=el('b',r.name);if(w){const a=el('a');a.href=w;a.append(nm);nm=a}
-td('',nm,el('small',[r.town,r.region,KR[r.country]].filter(Boolean).join(', ')));
-td('Wyciągi',[r.gondolas&&r.gondolas+' gondola/kolej',r.chairs&&r.chairs+' krzesło',r.drags&&r.drags+' orczyk',r.other_lifts&&r.other_lifts+' taśma/lina'].filter(Boolean).join(', '));
-td('Trasy',r.pistes_km?n(r.pistes_km)+' km':'brak danych',el('small',r.longest_run_km?'najdłuższa '+n(r.longest_run_km)+' km':''));
-td('Wysokość',r.elev_bottom+'–'+r.elev_top+' m');
-const f=r.f&&r.f[day];if(f&&night())td('Prognoza',...(f[10]?[el('span','Warunki spełnione','ok')]:[]),el('div',`${f[6]} cm śniegu, maks. ${n(f[7])} °C`),el('small',`wieczorem: porywy ${f[8]} km/h, opad ${n(f[9])} mm`));else if(f)td('Prognoza',...(f[5]?[el('span','Warunki spełnione','ok')]:[]),el('div',`${f[0]} cm śniegu, maks. ${n(f[1])} °C`),el('small',`chmury ${f[2]}%, porywy ${f[3]} km/h, opad w dzień ${n(f[4])} mm`));else td('Prognoza','brak danych');
-const g=el('a','Trasa w Google Maps');g.href=`https://www.google.com/maps/dir/?api=1&destination=${r.lat},${r.lon}`+(M[$('st').value]?'&origin='+encodeURIComponent($('st').value):'');td('Dojazd',...(km(r)===null?[]:[el('div',km(r)+' km')]),g);
-const a=el('a','Prognoza');a.href=r.meteoblue;a.setAttribute('aria-label','Prognoza Meteoblue: '+r.name);td('Meteoblue',a);return tr}));
-$('more').hidden=T.length<=lim}
-Promise.all(['osrodki.json','prognoza.json'].map(u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()}))).then(([o,p])=>{P=p;G=o.granice;const F=new Map(p.dane);
-R=o.osrodki.map(v=>{const r=Object.fromEntries(o.kolumny.map((k,i)=>[k,v[i]]));r.f=F.get(r.id);return r});
-P.dni.forEach((d,i)=>{const b=el('button');b.append(el('b',fd(d,{weekday:'short',day:'numeric',month:'numeric'})),el('small',''));b.addEventListener('click',()=>{day=i;lim=40;draw()});$('days').append(b)});
-const c=P.progi,best=P.dni.map((_,i)=>R.filter(r=>r.f[i]&&r.f[i][5]).length),ti=P.cele.map(d=>P.dni.indexOf(d)).filter(i=>i>=0);day=ti.reduce((a,b)=>best[b]>best[a]?b:a,ti[0]??0);
-const t=s=>new Date(s).toLocaleString('pl-PL',{timeZone:'Europe/Warsaw',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'});
-$('lead').textContent=`Czerwone punkty mają świeży śnieg, mróz i dobrą pogodę naraz. Sprawdzono ${t(P.sprawdzono)}.`;
-const[a,b]=c.godziny_jazdy;const li=(k,v,x)=>{const e=el('li');e.append(el('b',k+': '),v,el('span',x));return e};
-$('rules').append(
-li('Świeży śnieg',`co najmniej ${c.min_swiezy_snieg_cm} cm w ciągu ${c.okno_sniegu_h} godzin przed ${a}:00`,'Suma z prognozy opadów. 1 mm opadu na mrozie liczymy jako 1 cm śniegu, a powyżej 1,5 °C jako deszcz.'),
-li('Mróz',`poniżej ${c.max_temperatura_c} °C przez cały czas od ${a}:00 do ${b}:00`,'Liczy się najcieplejsza godzina, w połowie wysokości ośrodka. Na dole może być cieplej, na górze zimniej.'),
-li('Chmury',`średnio najwyżej ${c.max_zachmurzenie_proc}% nieba od ${a}:00 do ${b}:00`,'Wliczają się wszystkie chmury, także wysokie i cienkie.'),
-li('Wiatr',`porywy do ${c.max_poryw_kmh} km/h od ${a}:00 do ${b}:00`,'Liczy się najsilniejszy poryw. Przy mocnym wietrze wyciągi mogą stawać.'),
-li('Opady w ciągu dnia',`najwyżej ${n(c.max_opad_w_dzien_mm)} mm od ${a}:00 do ${b}:00`,'Suma śniegu i deszczu w przeliczeniu na wodę, żeby w czasie jazdy prawie nie padało.'));
-$('nrule').append(el('b','Nocna jazda: '),`te same progi śniegu, mrozu, wiatru i opadów, ale od ${c.nocna_godziny[0]}:00 do ${c.nocna_godziny[1]}:00. Chmury nie mają znaczenia. Liczą się tylko stoki oznaczone na mapie jako oświetlone.`);
-$('src').textContent=`Prognoza: model ECMWF, siatka około 9 km, obliczenia z ${t(P.model)}. Ostatnie sprawdzenie: ${t(P.sprawdzono)}.`;
-const y=$('why');y.hidden=false;document.addEventListener('click',e=>{if(!y.contains(e.target))y.open=false});addEventListener('keydown',e=>{if(e.key==='Escape'&&y.open){y.open=false;y.firstChild.focus()}});
-for(const m in M)$('st').append(el('option',m));try{$('st').value=localStorage.getItem('start')||''}catch{}
-$('st').addEventListener('input',()=>{try{localStorage.setItem('start',$('st').value)}catch{}});
-for(const i of['q','kr','dl','kz','ok','st','od','noc'])$(i).addEventListener('input',()=>{lim=40;draw()});$('more').addEventListener('click',()=>{lim+=80;draw()});
-draw();let w=innerWidth;addEventListener('resize',()=>{if(innerWidth!==w){w=innerWidth;draw()}})}).catch(()=>{$('lead').textContent='Nie udało się wczytać danych. Odśwież stronę.'});
-}</script></body></html>
+<script src="konfiguracja.js"></script><script src="app.js"></script></body></html>

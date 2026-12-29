@@ -1,0 +1,45 @@
+// Konto i alerty SMS. Wczytywane tylko wtedy, gdy konfiguracja.js ma adres projektu Supabase.
+{
+const H=document.documentElement,EN=H.lang==='en',B=H.dataset.baza||'',C=window.SNOW,$=i=>document.getElementById(i);
+const t=EN?{h:'SMS alerts',intro:'We will text you when resorts you choose get fresh snow, frost and good weather. You get a link to the map and the forecast.',when:'We check once a day at 17:30 for the day after tomorrow and the coming weekend. You get at most one text a day, and only when the conditions are met.',google:'Sign in with Google',close:'Close',out:'Sign out',priv:'Privacy policy',
+phone:'Phone number',phoneL:'Number with country code',phoneP:'+48 601 234 567',send:'Send code',consent:'By entering your number you agree to receive alerts by SMS. You can turn them off here at any time.',code:'Code from the SMS',confirm:'Confirm',change:'Change number',crit:'Which alerts do you want?',on:'Send me SMS alerts',countries:'Countries',KR:['Poland','Czechia','Slovakia','Austria'],city:'Starting from',nocity:'No city',dist:'Distance (straight line)',any:'Any',upto:k=>`up to ${k} km`,big:'Only resorts with a chairlift or gondola',day:'Daytime skiing',night:'Night skiing',save:'Save',saved:'Saved.',del:'Delete account',delq:'Click again to permanently delete your account and number.',delnum:'Remove number',
+sent:'We have sent the code. It is valid for 10 minutes.',m:{ok:'Done.',numer:'Check the number. We support Poland, Czechia, Slovakia, Austria and Germany.',czekaj:'Wait a minute before the next code.',limit:'The daily limit of codes has been reached. Try again tomorrow.',kod:'The code is wrong or has expired.',niedostepne:'SMS sending is unavailable right now. Try again later.',zaloguj:'Sign in again.',blad:'Something went wrong. Try again.',puste:'Choose at least one country and daytime or night skiing.'}}
+:{h:'Alerty SMS',intro:'Wyślemy Ci SMS, gdy w wybranych ośrodkach będzie świeży śnieg, mróz i dobra pogoda. W wiadomości jest link do mapy i prognozy.',when:'Sprawdzamy raz dziennie o 17:30, na pojutrze i najbliższy weekend. Dostaniesz najwyżej jeden SMS dziennie i tylko wtedy, gdy warunki są spełnione.',google:'Zaloguj się przez Google',close:'Zamknij',out:'Wyloguj się',priv:'Polityka prywatności',
+phone:'Numer telefonu',phoneL:'Numer z kierunkowym kraju',phoneP:'+48 601 234 567',send:'Wyślij kod',consent:'Podając numer, zgadzasz się na alerty SMS. Możesz je tu wyłączyć w każdej chwili.',code:'Kod z SMS-a',confirm:'Potwierdź',change:'Zmień numer',crit:'Jakie alerty chcesz dostawać?',on:'Wysyłaj mi alerty SMS',countries:'Kraje',KR:['Polska','Czechy','Słowacja','Austria'],city:'Wyjazd z',nocity:'Bez miasta',dist:'Odległość (w linii prostej)',any:'Dowolna',upto:k=>`do ${k} km`,big:'Tylko ośrodki z krzesłem lub gondolą',day:'Jazda w dzień',night:'Nocna jazda',save:'Zapisz',saved:'Zapisano.',del:'Usuń konto',delq:'Kliknij jeszcze raz, żeby na stałe usunąć konto i numer.',delnum:'Usuń numer',
+sent:'Kod został wysłany. Jest ważny 10 minut.',m:{ok:'Gotowe.',numer:'Sprawdź numer. Obsługujemy Polskę, Czechy, Słowację, Austrię i Niemcy.',czekaj:'Odczekaj minutę przed kolejnym kodem.',limit:'Dzienny limit kodów został wykorzystany. Spróbuj jutro.',kod:'Kod jest błędny albo wygasł.',niedostepne:'Wysyłka SMS jest teraz niedostępna. Spróbuj później.',zaloguj:'Zaloguj się ponownie.',blad:'Coś poszło nie tak. Spróbuj ponownie.',puste:'Wybierz co najmniej jeden kraj oraz jazdę w dzień lub nocną.'}};
+const e=(tag,p={},...k)=>{const x=Object.assign(document.createElement(tag),p);x.append(...k);return x};
+const D=e('dialog',{ariaLabel:t.h});document.body.append(D);
+let sb,user,wait=null,lastMsg=['',false];
+const say=(m,err)=>{lastMsg=[m,err];const x=$('msg');if(x){x.textContent=m;x.className=err?'err':''}};
+const btn=(txt,fn,c='')=>{const b=e('button',{type:'button',textContent:txt,className:c});b.addEventListener('click',async()=>{b.disabled=true;try{await fn(b)}catch{say(t.m.blad,true)}b.disabled=false});return b};
+const lab=(txt,x)=>e('label',{className:'v'},txt,x),chk=(id,txt,on)=>e('label',{},e('input',{type:'checkbox',id,checked:on}),txt);
+async function call(akcja,x={}){const{data:{session}}=await sb.auth.getSession();if(!session)return'zaloguj';
+const r=await fetch(C.url+'/functions/v1/telefon',{method:'POST',headers:{'content-type':'application/json',apikey:C.klucz,Authorization:'Bearer '+session.access_token},body:JSON.stringify({akcja,jezyk:EN?'en':'pl',...x})});
+return(await r.json().catch(()=>({}))).wynik||'blad'}
+const res=w=>say(t.m[w]||t.m.blad,w!=='ok');
+const foot=(...k)=>e('div',{className:'act'},...k,btn(t.close,()=>D.close()));
+const priv=()=>e('p',{className:'note'},e('a',{href:EN?'privacy.html':'prywatnosc.html',textContent:t.priv}));
+async function draw(){const msg=e('p',{id:'msg'});msg.setAttribute('role','status');
+if(!user){D.replaceChildren(e('h2',{textContent:t.h}),e('p',{textContent:t.intro}),e('p',{className:'note',textContent:t.when}),foot(btn(t.google,async()=>{const{error}=await sb.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin+location.pathname}});if(error)throw error},'pri')),msg,priv());return say(...lastMsg)}
+const[a,b]=await Promise.all([sb.from('ustawienia').select('*').maybeSingle(),sb.from('telefony').select('numer').maybeSingle()]);if(a.error||b.error)throw a.error||b.error;
+const u=a.data||{kraje:['PL','CZ','SK','AT'],tylko_krzeslo:true,w_dzien:true,nocna:false,sms:true,miasto:null,max_km:null},nr=b.data?.numer;
+const K=[e('h2',{textContent:t.h}),e('p',{className:'note',textContent:user.email}),e('h3',{textContent:t.phone})];
+if(nr&&!wait)K.push(e('p',{},'+'+nr),e('div',{className:'act'},btn(t.change,()=>{wait='new';lastMsg=['',false];return draw()}),btn(t.delnum,async()=>{const w=await call('usun_numer');lastMsg=[t.m[w]||t.m.blad,w!=='ok'];await draw()})));
+else if(wait==='code'){const i=e('input',{id:'kod',inputMode:'numeric',autocomplete:'one-time-code',maxLength:6});K.push(lab(t.code,i),e('div',{className:'act'},btn(t.confirm,async()=>{const w=await call('potwierdz',{kod:i.value.trim()});if(w!=='ok')return res(w);wait=null;
+if(!a.data){const{error}=await sb.from('ustawienia').upsert({user_id:user.id,sms:true,jezyk:EN?'en':'pl'});if(error)throw error}else await sb.from('ustawienia').update({sms:true}).eq('user_id',user.id);lastMsg=[t.m.ok,false];await draw()},'pri'),btn(t.change,()=>{wait='new';lastMsg=['',false];return draw()})))}
+else{const i=e('input',{id:'nr',type:'tel',autocomplete:'tel',placeholder:t.phoneP});K.push(lab(t.phoneL,i),e('p',{className:'note',textContent:t.consent}),btn(t.send,async()=>{const w=await call('wyslij',{numer:i.value});if(w!=='ok')return res(w);wait='code';lastMsg=[t.sent,false];await draw();$('kod').focus()},'pri'))}
+if(nr&&!wait){const M=await fetch(B+'miasta.json').then(r=>r.json());
+const city=e('select',{id:'a-m'},e('option',{value:'',textContent:t.nocity}),...Object.keys(M).map(m=>e('option',{value:m,textContent:EN&&m==='Warszawa'?'Warsaw':m})));city.value=u.miasto||'';
+const dist=e('select',{id:'a-km'},e('option',{value:'',textContent:t.any}),...[100,150,200,300,400,600].map(k=>e('option',{value:k,textContent:t.upto(k)})));dist.value=u.max_km||'';
+K.push(e('h3',{textContent:t.crit}),chk('a-sms',t.on,u.sms),e('div',{className:'row',role:'group',ariaLabel:t.countries},...['PL','CZ','SK','AT'].map((k,i)=>chk('a-'+k,t.KR[i],u.kraje.includes(k)))),
+e('div',{className:'row'},lab(t.city,city),lab(t.dist,dist)),chk('a-big',t.big,u.tylko_krzeslo),chk('a-day',t.day,u.w_dzien),chk('a-noc',t.night,u.nocna),e('p',{className:'note',textContent:t.when}),
+btn(t.save,async()=>{const kraje=['PL','CZ','SK','AT'].filter(k=>$('a-'+k).checked);if(!kraje.length||!($('a-day').checked||$('a-noc').checked))return res('puste');
+const{error}=await sb.from('ustawienia').upsert({user_id:user.id,sms:$('a-sms').checked,jezyk:EN?'en':'pl',kraje,miasto:city.value||null,max_km:city.value&&+dist.value||null,tylko_krzeslo:$('a-big').checked,w_dzien:$('a-day').checked,nocna:$('a-noc').checked,zmieniono:new Date().toISOString()});if(error)throw error;say(t.saved)},'pri'))}
+let sure=false;K.push(msg,foot(btn(t.out,async()=>{await sb.auth.signOut();user=null;wait=null;lastMsg=['',false];await draw()})),btn(t.del,async()=>{if(!sure){sure=true;return say(t.delq,true)}const w=await call('usun_konto');if(w!=='ok')return res(w);await sb.auth.signOut({scope:'local'});user=null;wait=null;lastMsg=[t.m.ok,false];await draw()},'lnk'),priv());
+D.replaceChildren(...K);say(...lastMsg)}
+const s=document.createElement('script');s.src=B+'zasoby/supabase.js';
+s.addEventListener('load',async()=>{const back=new URLSearchParams(location.search).has('code');
+sb=window.supabase.createClient(C.url,C.klucz,{auth:{flowType:'pkce'}});const{data}=await sb.auth.getSession();user=data.session?.user||null;
+const b=$('acc');b.hidden=false;const open=()=>{D.showModal();draw().catch(()=>say(t.m.blad,true))};b.addEventListener('click',()=>{lastMsg=['',false];open()});if(back&&user)open()});
+document.body.append(s);
+}

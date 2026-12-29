@@ -1,8 +1,8 @@
-# Radar świeżego śniegu
+# Snow Alert: radar świeżego śniegu
 
 Mapa i prognoza dla 990 ośrodków narciarskich w Polsce, Czechach, Słowacji i Austrii. Pokazuje, gdzie w ciągu 7 dni będzie naraz świeży śnieg, mróz i dobra pogoda.
 
-**Strona:** https://aiprojectmanagersznurowski-afk.github.io/snow_alert/
+**Strona:** [po polsku](https://aiprojectmanagersznurowski-afk.github.io/snow_alert/), [po angielsku](https://aiprojectmanagersznurowski-afk.github.io/snow_alert/en/)
 
 ## Kiedy ośrodek spełnia warunki
 
@@ -17,7 +17,9 @@ GitHub Actions (`.github/workflows/strona.yml`) cztery razy dziennie pobiera pro
 
 | Plik | Zawartość |
 | --- | --- |
-| `strona/` | strona i dane ośrodków dla przeglądarki |
+| `strona/` | strona (`index.html`, `en/index.html`), teksty i logika (`app.js`), panel konta (`konto.js`) i dane ośrodków |
+| `supabase/` | baza kont, funkcje `telefon` (kod SMS) i `wyslij` (codzienne alerty) |
+| `testy/` | testy logiki alertów i reguł bazy |
 | `osrodki.csv` | baza ośrodków |
 | `sprawdz_snieg.py` | pobranie prognozy i sprawdzenie warunków |
 | `config.json` | progi |
@@ -31,6 +33,22 @@ pip install -r requirements.txt
 python sprawdz_snieg.py --strona
 python -m http.server -d strona
 ```
+
+## Konta i alerty SMS
+
+Panel konta pojawia się dopiero po wpisaniu adresu i klucza publicznego projektu Supabase w `strona/konfiguracja.js`. Uruchomienie:
+
+1. W projekcie Supabase zapisz adres projektu w Vault: `select vault.create_secret('https://REF.supabase.co', 'adres_projektu');`, a potem wykonaj migracje i wdróż obie funkcje bez sprawdzania JWT (sprawdzają dostęp same).
+2. Włącz logowanie Google i dodaj adres strony do dozwolonych przekierowań.
+3. Ustaw sekrety funkcji: `SMSAPI_TOKEN`, opcjonalnie `SMSAPI_NADAWCA`, `STRONA_URL` (z ukośnikiem na końcu), `LIMIT_SMS_DZIENNIE` i `SMSAPI_TEST=1` do prób bez wysyłki.
+
+Alerty idą raz dziennie o 17:30 czasu polskiego, najwyżej jeden SMS na osobę. Link `?d=2027-01-02&o=1&n=1` otwiera dzień, ośrodek i nocną jazdę bez logowania.
+
+Testy: `node --experimental-strip-types --test testy/logika.test.ts` oraz `psql -f testy/baza.sql` na pustej bazie.
+
+## Logo i domena
+
+Logo podmienisz w elemencie `class="logo"` w plikach HTML. Własną domenę ustawia się w Settings → Pages, ścieżki na stronie są względne.
 
 ## Ograniczenia
 

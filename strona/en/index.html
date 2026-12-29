@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en" data-baza="../"><head><meta charset="utf-8">
+<title>Snow Alert – fresh snow radar</title>
+<meta name="description" content="Where will there be fresh snow, frost and good weather? Map and forecast for 990 ski resorts in Poland, Czechia, Slovakia and Austria.">
+<meta property="og:title" content="Snow Alert – fresh snow radar"><meta property="og:description" content="Where will there be fresh snow, frost and good weather? Map and forecast for 990 ski resorts in Poland, Czechia, Slovakia and Austria."><meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b5cad'/%3E%3Cpath d='M16 5v22M6.5 10.500l19 11M25.500 10.500l-19 11' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../styl.css"></head><body>
+<header class="band"><div class="in top"><a class="logo" href="../en/"><!-- Miejsce na logo: podmień ten znak svg --><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3v26M4.700 9.500l22.600 13M27.300 9.500l-22.600 13" stroke="currentColor" stroke-width="3.500" stroke-linecap="round"/></svg>Snow Alert</a>
+<nav class="lang" aria-label="Language"><a href="../" lang="pl" hreflang="pl" title="Polski">PL</a><a href="./" lang="en" hreflang="en" aria-current="page" title="English">EN</a></nav><button id="acc" hidden>SMS alerts</button></div>
+<div class="in hero"><div>
+<h1 id="h">Fresh snow radar</h1><p id="lead">Loading the forecast…</p><details id="why" hidden><summary><i aria-hidden="true">?</i>What conditions must a resort meet?</summary><div id="tip"><p>A red dot appears when all the conditions are met at the same time:</p><ul id="rules"></ul><p id="nrule"></p><p class="s" id="src"></p><p class="s">The radar does not check snow depth, snowmaking or whether the resort is open.</p></div></details><div id="days" role="group" aria-label="Day"></div></div>
+<svg id="map" role="img" aria-label="Map of resorts; red dots meet the conditions on the selected day"></svg></div></header>
+<main class="band"><div class="in">
+<div class="f">
+<label>Search<input id="q" type="search" placeholder="name, town, region"></label>
+<label>Country<select id="kr"><option value="">All</option><option value="PL">Poland</option><option value="CZ">Czechia</option><option value="SK">Slovakia</option><option value="AT">Austria</option></select></label>
+<label>Longest run<select id="dl"><option value="0">Any</option><option value="1">1 km or more</option><option value="1.5">1.5 km or more</option><option value="2">2 km or more</option></select></label>
+<label>Starting from<select id="st"><option value="">Choose a city</option></select></label>
+<label>Distance<select id="od"><option value="0">Any</option><option value="100">up to 100 km</option><option value="200">up to 200 km</option><option value="300">up to 300 km</option><option value="400">up to 400 km</option></select></label>
+<label class="k"><input id="kz" type="checkbox">Chairlift or gondola</label>
+<label class="k"><input id="ok" type="checkbox">Only resorts that meet the conditions</label>
+<label class="k"><input id="noc" type="checkbox">Night skiing</label></div>
+<p id="cnt" aria-live="polite"></p>
+<table><thead><tr><th>Resort<th>Lifts<th>Runs<th>Elevation<th>Forecast for the selected day<th>Directions<th>Meteoblue</tr></thead><tbody id="tb"></tbody></table>
+<button id="more" hidden>Show more</button>
+<p class="note">The database was built from map data (Overture Maps, © OpenStreetMap contributors, ODbL). Run lengths, lift counts and some names are approximate, and a lift on the map may be closed this season. Distance is measured in a straight line, so the drive is longer. Forecast: ECMWF IFS via Open-Meteo (CC BY 4.0), calculated for halfway up the resort. Meteoblue uses its own models, so its numbers may differ.</p>
+<p class="note">This site does not check whether a resort is open. Look at its website before you go. Code and data: <a href="https://github.com/aiprojectmanagersznurowski-afk/snow_alert">GitHub</a>.</p>
+</div></main>
+<script src="../konfiguracja.js"></script><script src="../app.js"></script></body></html>

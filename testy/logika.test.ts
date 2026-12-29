@@ -1,0 +1,37 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { alerty, numer, tresc } from "../supabase/functions/_shared/logika.ts";
+const j = (n: string) => JSON.parse(readFileSync(new URL("../strona/" + n, import.meta.url), "utf8"));
+const o = j("osrodki.json"), miasta = j("miasta.json");
+const osrodki = o.osrodki.map((v: unknown[]) => Object.fromEntries(o.kolumny.map((k: string, i: number) => [k, v[i]])));
+const zero = [0, 5, 100, 80, 5, 0, 0, 5, 80, 5, 0];
+const p = { sprawdzono: "", dni: ["2027-01-01", "2027-01-02", "2027-01-03"], cele: ["2027-01-02", "2027-01-03"],
+  dane: osrodki.map((r: any) => [r.id, [zero, r.id === 1 || r.id === 2 ? [14, -3.2, 40, 30, 0, 1, 9, -5, 20, 0, r.id === 2 ? 1 : 0] : zero, zero]]) } as any;
+const u = { user_id: "x", jezyk: "pl", kraje: ["PL", "CZ", "SK", "AT"], miasto: "Wrocław", max_km: null, tylko_krzeslo: true, w_dzien: true, nocna: false };
+test("numery", () => {
+  for (const s of ["601 234 567", "+48 601-234-567", "0048601234567"]) assert.equal(numer(s), "48601234567");
+  assert.equal(numer("+420 601 234 567"), "420601234567");
+  for (const s of ["", "123", "+1 202 555 0100", "+4860123456", "+48123456789012", "abc"]) assert.equal(numer(s), null);
+});
+test("najbliższy ośrodek i bez powtórek", () => {
+  const a = alerty(u, osrodki, p, miasta, "2026-12-31", new Set());
+  assert.equal(a.length, 1); assert.equal(a[0].o.id, 2); assert.equal(a[0].ile, 2); assert.ok(a[0].km! < 120);
+  assert.equal(alerty(u, osrodki, p, miasta, "2026-12-31", new Set(["2027-01-02dzien"])).length, 0);
+  assert.equal(alerty(u, osrodki, p, miasta, "2027-01-02", new Set()).length, 0);
+});
+test("filtry", () => {
+  assert.equal(alerty({ ...u, kraje: ["SK"] }, osrodki, p, miasta, "2026-12-31", new Set())[0].o.id, 1);
+  assert.equal(alerty({ ...u, max_km: 50 }, osrodki, p, miasta, "2026-12-31", new Set()).length, 0);
+  assert.equal(alerty({ ...u, miasto: null }, osrodki, p, miasta, "2026-12-31", new Set())[0].o.id, 1);
+  assert.deepEqual(alerty({ ...u, nocna: true }, osrodki, p, miasta, "2026-12-31", new Set()).map((x) => x.pora), ["dzien", "noc"]);
+});
+test("treść mieści się w dwóch SMS-ach i jest w ASCII", () => {
+  const a = alerty({ ...u, nocna: true }, osrodki, p, miasta, "2026-12-31", new Set());
+  for (const l of ["pl", "en"]) {
+    const t = tresc(a, l, "https://aiprojectmanagersznurowski-afk.github.io/snow_alert/");
+    console.log(t.length, t); assert.ok(t.length <= 306); assert.match(t, /^[\x20-\x7e]+$/);
+    assert.match(t, l === "en" ? /\/en\/\?d=2027-01-02&o=2$/ : /snow_alert\/\?d=2027-01-02&o=2$/);
+  }
+  for (const r of osrodki) assert.ok(tresc([{ ...a[0], o: r, km: 1234 }], "pl", "https://snowalert.pl/").length <= 160);
+});
