@@ -1,0 +1,21 @@
+{
+  "start": null,
+  "urlop_do": null,
+  "nocna_godziny": [
+    17,
+    21
+  ],
+  "nocna_max_km": 130,
+  "min_swiezy_snieg_cm": 5,
+  "okno_sniegu_h": 48,
+  "max_temperatura_c": 0,
+  "max_zachmurzenie_proc": 60,
+  "max_poryw_kmh": 50,
+  "max_opad_w_dzien_mm": 1,
+  "godziny_jazdy": [
+    9,
+    16
+  ],
+  "tylko_krzeslo_lub_gondola": false,
+  "min_najdluzsza_trasa_km": 0
+}

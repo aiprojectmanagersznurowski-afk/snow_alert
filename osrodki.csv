@@ -1,0 +1,991 @@
+id,name,name_src,country,region,town,lat,lon,gondolas,chairs,drags,other_lifts,pistes_km,longest_run_km,lit_runs,website,elev_bottom,elev_top,meteoblue
+1,Jasná – Chopok,OSM,SK,Žilinský kraj,Jasná,48.9457,19.5849,5,8,5,7,53.2,3.4,18,,940,1990,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.946N19.585E1465_Europe%2FWarsaw
+2,Pec pod Sněžkou,OSM,CZ,Královéhradecký kraj,Pec pod Sněžkou,50.6871,15.7145,1,4,33,8,33.7,2.2,2,http://www.zijeme.snezkou.cz/,644,1283,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.687N15.714E963_Europe%2FWarsaw
+3,Skiareál Klínovec,OSM,CZ,Karlovarský kraj,Boží Dar,50.4001,12.9542,0,5,11,7,32.1,2.9,7,http://www.klinovec.cz/,766,1239,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.400N12.954E1002_Europe%2FWarsaw
+4,Zieleniec,OSM,PL,Dolnośląskie,Zieleniec,50.3332,16.3888,1,6,21,5,22.1,1.3,52,http://zieleniec.pl/,757,1015,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.333N16.389E886_Europe%2FWarsaw
+5,Szczyrk Mountain Resort,OSM,PL,Śląskie,Cyrna,49.6943,18.9958,1,3,4,2,18.6,2.0,4,http://www.szczyrkowski.pl,589,1249,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.694N18.996E919_Europe%2FWarsaw
+6,Ośrodek Narciarski Kotelnica Białczańska,OSM,PL,Małopolskie,Środkowa,49.38,20.0883,0,9,9,4,17.6,1.5,54,,700,935,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.380N20.088E817_Europe%2FWarsaw
+7,Skiareál Špindlerův Mlýn,Overture,CZ,Královéhradecký kraj,Špindlerův Mlýn,50.7167,15.6137,0,4,6,0,17.8,2.8,1,http://www.skiareal.cz,698,1206,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.717N15.614E952_Europe%2FWarsaw
+8,Skiareál Medvědín,Overture,CZ,Královéhradecký kraj,Horní Mísečky,50.7359,15.5867,0,2,6,0,14.5,2.6,1,https://www.skiareal.cz/,754,1230,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.736N15.587E992_Europe%2FWarsaw
+9,Tatranská Lomnica,OSM,SK,Prešovský kraj,Tatranská Lomnica,49.181,20.2436,3,4,2,1,12.7,1.4,0,https://www.vt.sk,894,2554,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.181N20.244E1724_Europe%2FWarsaw
+10,Veľká Rača,OSM,SK,Žilinský kraj,Zadedová,49.4142,18.9365,1,2,2,1,12.4,1.7,0,,644,1029,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.414N18.936E836_Europe%2FWarsaw
+11,Vrátna,OSM,SK,Žilinský kraj,Vrátna,49.2127,19.0437,1,2,10,1,11.7,1.6,3,,593,1508,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.213N19.044E1050_Europe%2FWarsaw
+12,Ještěd,OSM,CZ,Liberecký kraj,Horní Hanychov,50.7285,14.9995,0,4,3,1,11.5,2.8,4,,538,968,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.728N14.999E753_Europe%2FWarsaw
+13,Rokytnice nad Jizerou,OSM,CZ,Liberecký kraj,Horní Domky,50.7453,15.4939,0,2,10,0,11.2,2.4,1,,649,1309,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.745N15.494E979_Europe%2FWarsaw
+14,Kompleks Pilsko-Jontek,OSM,PL,Śląskie,Czarny Groń,49.5484,19.3293,0,3,5,0,10.7,3.3,4,,720,1452,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.548N19.329E1086_Europe%2FWarsaw
+15,Skiareál Plešivec,OSM,CZ,Karlovarský kraj,Pstruží,50.3571,12.8298,0,3,1,0,10.7,1.5,1,http://www.skiarealplesivec.com,722,1015,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.357N12.830E868_Europe%2FWarsaw
+16,Ski Lysá,OSM,SK,Prešovský kraj,Baranie,49.1632,21.1372,0,1,7,0,10.7,2.3,0,http://ski-lysa.sk,654,1057,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.163N21.137E855_Europe%2FWarsaw
+17,Szrenica Ski Arena,Overture,PL,Dolnośląskie,Marysin,50.8053,15.5116,0,3,6,1,10.7,3.7,9,https://szrenicaskiarena.pl/,646,1307,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.805N15.512E976_Europe%2FWarsaw
+18,Bubákov-Herlíkovice skiareál,Overture,CZ,Královéhradecký kraj,Bubákov,50.6552,15.5919,1,2,5,2,10.5,1.5,0,http://www.skibubakov.cz/,535,1001,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.655N15.592E768_Europe%2FWarsaw
+19,Stok Narciarski CZARNA GÓRA,Overture,PL,Dolnośląskie,Biała Woda,50.2541,16.8189,0,3,6,4,10.5,1.2,15,https://czarnagora.pl,782,1162,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.254N16.819E972_Europe%2FWarsaw
+20,COS Szczyrk,OSM,PL,Śląskie,Jaworzyna,49.6955,19.0245,0,3,4,2,10.5,2.7,0,,539,1243,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.696N19.024E891_Europe%2FWarsaw
+21,Malinô Brdo,OSM,SK,Žilinský kraj,Malinô Brdo,49.0542,19.2607,1,1,5,0,10.1,1.6,0,,550,1183,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.054N19.261E866_Europe%2FWarsaw
+22,Kubínska hoľa,OSM,SK,Žilinský kraj,Beňova Lehota,49.2624,19.2599,0,2,6,1,9.8,3.5,0,http://www.kubinska.sk,749,1385,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.262N19.260E1067_Europe%2FWarsaw
+23,Kasprowy Wierch,OSM,PL,Małopolskie,Myślenickie Turnie,49.2437,19.9767,2,2,0,0,9.6,2.9,0,,1037,1954,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.244N19.977E1495_Europe%2FWarsaw
+24,Dwie Doliny Muszyna–Wierchomla,OSM,PL,Małopolskie,Wierchomla Mała,49.4245,20.8291,0,2,8,0,9.5,1.1,8,http://www.wierchomla.com.pl,591,989,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.425N20.829E790_Europe%2FWarsaw
+25,Jaworzyna Krynicka,OSM,PL,Małopolskie,Czarny Potok,49.4174,20.9103,1,4,4,1,9.4,1.1,9,,650,1100,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.417N20.910E875_Europe%2FWarsaw
+26,Donovaly,OSM,SK,Banskobystrický kraj,Mišúty,48.8779,19.2297,1,1,12,8,9.0,0.9,0,,907,1350,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.878N19.230E1128_Europe%2FWarsaw
+27,Dolní Morava sport & relax resort,OSM,CZ,Pardubický kraj,Dolní Morava,50.1484,16.822,0,3,4,3,9.0,1.0,3,http://www.dolnimorava.cz,665,1221,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.148N16.822E943_Europe%2FWarsaw
+28,Ski Králičák,OSM,CZ,Olomoucký kraj,Stříbrnice,50.1698,16.899,0,2,2,2,9.0,1.4,0,,622,1009,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.170N16.899E815_Europe%2FWarsaw
+29,Skiareál – Čenkovice,Overture,CZ,Pardubický kraj,Čenkovice,50.0098,16.7094,0,2,5,0,8.9,1.7,1,http://www.skicenkovice.cz,557,958,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.010N16.709E757_Europe%2FWarsaw
+30,Winter park Martinky,OSM,SK,Žilinský kraj,Martinské hole,49.0952,18.8288,0,1,5,0,8.7,1.4,0,,1151,1451,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.095N18.829E1301_Europe%2FWarsaw
+31,Bachledka,OSM,SK,Prešovský kraj,Jezersko,49.2867,20.3132,1,2,6,3,7.9,1.8,0,,886,1144,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.287N20.313E1015_Europe%2FWarsaw
+32,Špičák (Železná Ruda),Overture,CZ,Plzeňský kraj,Železná Ruda,49.1673,13.216,0,1,7,0,7.7,1.8,2,http://www.spicak.cz,837,1191,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.167N13.216E1014_Europe%2FWarsaw
+33,Šachtičky,OSM,SK,Banskobystrický kraj,Špania Dolina,48.7998,19.1533,0,0,3,0,7.6,1.4,0,,814,1100,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.800N19.153E957_Europe%2FWarsaw
+34,Master-Ski,OSM,PL,Małopolskie,Tylicz,49.3902,21.0251,0,2,2,3,7.5,1.1,0,http://www.master-ski.pl/,565,673,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.390N21.025E619_Europe%2FWarsaw
+35,Lyžařský areál Paseky Nad Jizerou,Overture,CZ,Liberecký kraj,V koutě,50.7221,15.391,0,2,3,0,7.5,1.3,1,http://www.skipaseky.cz/cs/,611,860,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.722N15.391E735_Europe%2FWarsaw
+36,Ski areál Lipno-Kramolín,OSM,CZ,Jihočeský kraj,Slupečná,48.6514,14.2356,0,4,0,0,7.4,2.0,0,,707,906,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.651N14.236E806_Europe%2FWarsaw
+37,Ski Areál Telnice,Overture,CZ,Ústecký kraj,Zadní Telnice,50.7318,13.9181,0,1,4,1,7.3,1.0,0,http://ski-telnice.cz,598,790,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.732N13.918E694_Europe%2FWarsaw
+38,Skiareál Ramzová,Overture,CZ,Olomoucký kraj,Ramzová,50.1859,17.0798,0,3,3,0,7.3,2.4,0,http://www.ramzovar3r.cz/,755,1325,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.186N17.080E1040_Europe%2FWarsaw
+39,Štrbské Pleso,OSM,SK,Prešovský kraj,Štrbské Pleso,49.1348,20.0497,0,4,2,1,7.2,1.1,0,,1382,1826,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.135N20.050E1604_Europe%2FWarsaw
+40,Karpacz Ski Arena,OSM,PL,Dolnośląskie,Wodna,50.7572,15.7249,1,1,4,3,7.0,1.0,0,http://karpaczskiarena.pl/,803,1348,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.757N15.725E1075_Europe%2FWarsaw
+41,Ski Telgárt,OSM,SK,Banskobystrický kraj,Telgárt,48.8463,20.2128,0,0,6,1,7.0,1.6,1,,901,1305,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.846N20.213E1103_Europe%2FWarsaw
+42,Skiareál Harrachov,Overture,CZ,Liberecký kraj,Harrachov,50.7641,15.4338,0,3,4,4,6.8,1.6,4,,667,1016,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.764N15.434E841_Europe%2FWarsaw
+43,Tanvaldský špičák,OSM,CZ,Liberecký kraj,Albrechtice v Jizerských horách,50.755,15.2787,0,2,5,0,6.7,1.4,3,https://skijizerky.cz,540,799,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.755N15.279E669_Europe%2FWarsaw
+44,Orava Snow,OSM,SK,Žilinský kraj,Bučina,49.382,19.1829,0,2,2,0,6.5,1.3,0,,794,939,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.382N19.183E866_Europe%2FWarsaw
+45,Bouřňák (Mikulov),miejscowość,CZ,Ústecký kraj,Mikulov,50.6867,13.7097,0,0,6,1,7.1,1.1,4,,606,863,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.687N13.710E734_Europe%2FWarsaw
+46,Skiarena Karlov,OSM,CZ,Moravskoslezský kraj,Karlov pod Pradědem,50.0158,17.2901,0,3,8,2,8.6,1.0,6,https://www.skikarlov.cz/,688,857,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.016N17.290E772_Europe%2FWarsaw
+47,Kohútka,miejscowość,CZ,Zlínský kraj,Stolečné,49.2983,18.234,0,1,6,1,6.5,2.0,0,,606,927,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.298N18.234E766_Europe%2FWarsaw
+48,Ski areál Pařez,Overture,CZ,Liberecký kraj,Studenov,50.7385,15.4414,0,1,12,0,6.2,1.3,1,http://www.skiparez.cz/,561,933,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.739N15.441E747_Europe%2FWarsaw
+49,Kouty nad Desnou,Overture,CZ,Olomoucký kraj,Loučná nad Desnou,50.0939,17.1256,0,1,3,1,6.0,2.1,0,http://kouty.cz,575,1091,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.094N17.126E833_Europe%2FWarsaw
+50,Skicentrum Destne,Overture,CZ,Královéhradecký kraj,Deštné v Orlických horách,50.2965,16.367,0,2,2,2,5.8,1.1,7,http://www.destne.cz/,648,872,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.297N16.367E760_Europe%2FWarsaw
+51,Skiareál Šachty,Overture,CZ,Liberecký kraj,Šachty,50.6943,15.3958,0,0,7,0,5.8,1.4,2,https://www.skisachty.cz/,518,713,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.694N15.396E615_Europe%2FWarsaw
+52,Stok Turecká,miejscowość,SK,Banskobystrický kraj,Turecká,48.8588,19.0934,0,0,4,0,5.8,1.4,0,,659,1419,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.859N19.093E1039_Europe%2FWarsaw
+53,Stok Hlboké,miejscowość,SK,Banskobystrický kraj,Hlboké,48.66,19.7541,0,0,2,0,5.7,1.8,0,,690,1023,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.660N19.754E856_Europe%2FWarsaw
+54,SkiMU Malá Úpa,Overture,CZ,Královéhradecký kraj,Horní Malá Úpa,50.7368,15.8215,0,0,9,1,5.7,0.8,0,https://www.skimu.cz/ubytovani/kolbenka,985,1243,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.737N15.822E1114_Europe%2FWarsaw
+55,Cieńków,OSM,PL,Śląskie,Kędzierowski,49.6287,18.9322,0,1,3,2,5.6,2.4,0,,516,705,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.629N18.932E610_Europe%2FWarsaw
+56,Słotwiny Arena,OSM,PL,Małopolskie,Słotwiny,49.4308,20.9332,0,2,0,2,5.5,1.7,10,http://www.slotwinyarena.pl/,691,860,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.431N20.933E775_Europe%2FWarsaw
+57,Snowland,OSM,SK,Žilinský kraj,Valča,49.0127,18.8019,0,1,5,1,5.3,1.3,8,http://www.snowland.sk,504,823,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.013N18.802E663_Europe%2FWarsaw
+58,Ski Areál Červenohorské Sedlo,Overture,CZ,Olomoucký kraj,Loučná nad Desnou,50.1238,17.1562,0,1,6,0,5.1,1.4,1,,890,1149,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.124N17.156E1019_Europe%2FWarsaw
+59,SKI Centrum Kozinec,OSM,SK,Žilinský kraj,Havrania,49.2931,19.1877,0,0,3,0,5.0,1.7,0,,700,971,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.293N19.188E835_Europe%2FWarsaw
+60,Czantoria,OSM,PL,Śląskie,Polana,49.689,18.8243,0,1,4,1,4.9,2.6,2,,390,845,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.689N18.824E617_Europe%2FWarsaw
+61,Skiareál – Černý Důl,Overture,CZ,Královéhradecký kraj,Černý Důl,50.6419,15.7041,0,2,3,3,4.9,1.2,0,http://www.skiresort.cz/skiarealy/cerny-dul,622,897,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.642N15.704E759_Europe%2FWarsaw
+62,Tylicz-Ski,OSM,PL,Małopolskie,Rzeki,49.3851,21.0,0,2,2,1,4.9,1.1,8,https://tylicz.ski/,569,722,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.385N21.000E645_Europe%2FWarsaw
+63,Ski Čierny Balog,OSM,SK,Banskobystrický kraj,Dolina,48.7432,19.6337,0,0,3,0,4.9,2.1,0,,551,806,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.743N19.634E678_Europe%2FWarsaw
+64,Ski Resort Bílá,Overture,CZ,Moravskoslezský kraj,Bílá,49.4408,18.4587,0,1,3,0,4.8,0.9,1,http://www.skibila.cz/,542,771,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.441N18.459E656_Europe%2FWarsaw
+65,SKI Resort Smreciny - Liptovská Teplička,Overture,SK,Prešovský kraj,Liptovská Teplička,48.9626,20.0657,0,0,4,0,4.8,1.4,0,https://skismreciny.sk/,947,1250,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.963N20.066E1098_Europe%2FWarsaw
+66,Zuberec - Janovky,OSM,SK,Žilinský kraj,Zuberec,49.2633,19.5979,0,0,6,1,4.8,1.5,0,https://www.janovky.sk/,742,999,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.263N19.598E870_Europe%2FWarsaw
+67,Podkonice - Pleše,OSM,SK,Banskobystrický kraj,Podkonice,48.8148,19.2442,0,0,1,0,4.7,1.3,0,,817,973,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.815N19.244E895_Europe%2FWarsaw
+68,Zwardoń Ski,OSM,PL,Śląskie,Mały Rachowiec,49.5072,18.9983,0,1,1,1,4.6,1.3,4,http://www.zwardonski.pl/,708,944,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.507N18.998E826_Europe%2FWarsaw
+69,Ski Makov,OSM,SK,Žilinský kraj,Čierne,49.3438,18.4761,0,0,3,0,4.6,2.3,0,http://www.skimakov.sk/,653,950,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.344N18.476E801_Europe%2FWarsaw
+70,Javorinka,OSM,SK,Žilinský kraj,Čičmany,48.9497,18.528,0,0,5,0,4.5,1.1,0,http://www.cicmany-ski.sk/,656,953,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.950N18.528E804_Europe%2FWarsaw
+71,Skicentrum Říčky,miejscowość,CZ,Královéhradecký kraj,Rysy,50.2284,16.4546,0,1,2,1,4.5,1.6,0,,754,982,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.228N16.455E868_Europe%2FWarsaw
+72,Roháče - Spálená,OSM,SK,Žilinský kraj,Zverovka,49.2297,19.7091,0,2,3,0,4.3,2.0,0,http://www.rohacespalena.sk/,1032,1498,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.230N19.709E1265_Europe%2FWarsaw
+73,Strednica,OSM,SK,Prešovský kraj,Ždiar,49.2703,20.2272,0,1,7,0,4.3,0.5,0,http://www.strednica.sk/,973,1077,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.270N20.227E1025_Europe%2FWarsaw
+74,Ski areál Vranča,Overture,CZ,Zlínský kraj,Nový Hrozenkov,49.3297,18.1943,0,0,2,0,4.3,1.1,2,http://www.vranca.cz,467,629,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.330N18.194E548_Europe%2FWarsaw
+75,Sjezdovka Kejnos,Overture,CZ,Liberecký kraj,Benecko,50.6641,15.5504,0,1,8,5,4.3,0.8,4,https://www.benecko.info/zima/skiareal-benecko/provoz-lanovek-a-vleku/#sjezdovky,671,903,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.664N15.550E787_Europe%2FWarsaw
+76,Skipark Meander Oravice,OSM,SK,Žilinský kraj,Oravice,49.3037,19.7537,0,1,1,1,4.2,1.4,0,,788,1017,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.304N19.754E902_Europe%2FWarsaw
+77,skiarena Fačkovské sedlo,OSM,SK,Trenčiansky kraj,Vrchovany,48.9617,18.6055,0,0,4,0,4.2,1.0,0,http://www.snowski.sk/stredisko/96-fackovske-sedlo-klak,792,1055,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.962N18.605E923_Europe%2FWarsaw
+78,Figura Praděd,OSM,CZ,Moravskoslezský kraj,Malá Morávka,50.0702,17.2364,0,0,7,0,4.1,0.7,0,https://www.resortpraded.cz/,1254,1438,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.070N17.236E1346_Europe%2FWarsaw
+79,Stok Renčišov,miejscowość,SK,Prešovský kraj,Renčišov,49.111,20.9454,0,0,9,0,7.0,1.1,1,,513,954,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.111N20.945E733_Europe%2FWarsaw
+80,Soszów,OSM,PL,Śląskie,Głęboko,49.6393,18.8158,0,1,4,0,4.0,1.3,1,http://www.wislaskiarena.pl/,604,874,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.639N18.816E739_Europe%2FWarsaw
+81,Ski Gugel,OSM,SK,Košický kraj,Prostredný Hámor,48.8506,20.4018,0,0,3,0,4.0,0.9,0,http://www.skimlynky.eu/,764,982,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.851N20.402E873_Europe%2FWarsaw
+82,Stacja narciarska Małe Ciche,OSM,PL,Małopolskie,Zadnia Polana,49.3044,20.0852,0,2,3,1,3.9,1.3,7,http://maleciche.com/,872,1090,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.304N20.085E981_Europe%2FWarsaw
+83,Stok Vyšná Boca,miejscowość,SK,Žilinský kraj,Vyšná Boca,48.9041,19.7385,0,0,8,0,6.4,1.1,0,,987,1401,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.904N19.738E1194_Europe%2FWarsaw
+84,Ski Čertov Javorníky,Overture,SK,Trenčiansky kraj,Stolečné,49.2772,18.228,0,0,4,1,3.9,0.8,0,http://www.skicertov.sk/,537,856,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.277N18.228E696_Europe%2FWarsaw
+85,Skiareál Žacléř,Overture,CZ,Královéhradecký kraj,Prkenný Důl,50.6459,15.8935,0,0,3,1,3.9,1.2,0,http://www.zelenymlyn.com/,589,838,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.646N15.893E713_Europe%2FWarsaw
+86,Skiareál Náprava,OSM,CZ,Karlovarský kraj,Nové Město,50.3633,12.9067,0,0,3,0,3.9,0.8,0,http://www.skiarealnaprava.cz,807,932,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.363N12.907E869_Europe%2FWarsaw
+87,Stacja Narciarska Laskowa-Kamionna,OSM,PL,Małopolskie,Kuligówka,49.7778,20.4086,0,1,3,1,3.8,1.0,0,,461,759,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.778N20.409E610_Europe%2FWarsaw
+88,Jurgów-Ski,OSM,PL,Małopolskie,Rynias,49.3148,20.1603,0,2,4,2,3.8,0.8,9,,818,1017,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.315N20.160E917_Europe%2FWarsaw
+89,Skitech,Overture,CZ,Olomoucký kraj,Kunčice,50.1869,16.9357,0,1,2,0,3.8,1.0,0,http://www.skikuncice.cz/,573,741,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.187N16.936E657_Europe%2FWarsaw
+90,The ski areal Nad nádražím,Overture,CZ,Plzeňský kraj,Železná Ruda,49.1436,13.2393,0,0,5,1,3.7,0.6,1,,786,915,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.144N13.239E850_Europe%2FWarsaw
+91,Ski areál Severák - Hrabětice,OSM,CZ,Liberecký kraj,Hrabětice,50.7761,15.1882,0,0,10,0,3.7,0.7,0,http://www.skijizerky.cz/,719,792,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.776N15.188E755_Europe%2FWarsaw
+92,Stok Mojtín,miejscowość,SK,Trenčiansky kraj,Mojtín,48.976,18.4226,0,0,2,0,3.6,1.5,0,,680,920,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.976N18.423E800_Europe%2FWarsaw
+93,Ski - MSA Gruň,Overture,CZ,Moravskoslezský kraj,Gruň,49.4916,18.4707,0,1,3,0,3.6,0.8,4,http://www.ski-msa.cz,703,855,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.492N18.471E779_Europe%2FWarsaw
+94,Ski areál Kamenec - Jablonec nad Jizerou,Overture,CZ,Liberecký kraj,Horní Tříč,50.697,15.4203,0,0,2,0,3.5,2.2,2,http://www.snowhill.cz/kamenec,464,670,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.697N15.420E567_Europe%2FWarsaw
+95,Stok Tyra,miejscowość,CZ,Moravskoslezský kraj,Tyra,49.6321,18.6322,0,1,3,0,3.5,1.1,0,,455,939,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.632N18.632E697_Europe%2FWarsaw
+96,Nowa Osada,OSM,PL,Śląskie,Wróblonki,49.6391,18.8937,0,1,1,2,3.5,1.0,9,,484,684,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.639N18.894E584_Europe%2FWarsaw
+97,Snowpark Paprsek - Olšanka,Overture,CZ,Olomoucký kraj,Velké Vrbno,50.2047,16.9895,0,1,1,0,3.5,1.2,0,,771,1010,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.205N16.989E890_Europe%2FWarsaw
+98,Kiczera Ski,OSM,PL,Podkarpackie,Puławy Górne,49.4959,21.9341,0,1,2,0,3.4,0.9,0,http://www.kiczeraski.pl/,470,632,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.496N21.934E551_Europe%2FWarsaw
+99,Skiareál Vrchlabí Kněžický vrch - Kněžický expres,Overture,CZ,Královéhradecký kraj,Vrchlabí,50.637,15.595,0,2,2,0,3.3,1.1,0,http://skivrchlabi-knezice.cz/,540,698,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.637N15.595E619_Europe%2FWarsaw
+100,Sjezdovka – Bublava,Overture,CZ,Karlovarský kraj,Bublava,50.3697,12.5127,0,1,5,1,3.3,0.9,9,http://www.bublava.cz,628,801,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.370N12.513E714_Europe%2FWarsaw
+101,Mýto ski & bike,OSM,SK,Banskobystrický kraj,Bystrá,48.8408,19.6185,0,1,3,0,3.3,1.2,0,,587,879,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.841N19.619E733_Europe%2FWarsaw
+102,Závažná Poruba - Opalisko,OSM,SK,Žilinský kraj,Závažná Poruba,49.0412,19.6393,0,1,3,1,3.2,0.5,3,,690,972,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.041N19.639E831_Europe%2FWarsaw
+103,Ski areál Soláň,Overture,CZ,Zlínský kraj,Soláň,49.3956,18.2534,0,0,3,1,3.2,0.9,2,http://www.skiarealsolan.cz/,681,839,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.396N18.253E760_Europe%2FWarsaw
+104,Stok Nagóra,miejscowość,PL,Dolnośląskie,Nagóra,50.6513,16.526,0,0,2,0,3.1,0.9,0,,707,885,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.651N16.526E796_Europe%2FWarsaw
+105,Skiareál Alpalouka,Overture,CZ,Plzeňský kraj,Pancíř,49.1699,13.2412,0,2,5,0,4.7,1.2,1,http://www.alpalouka.cz/,820,1203,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.170N13.241E1011_Europe%2FWarsaw
+106,Ski Vitanová,OSM,SK,Žilinský kraj,Vitanová,49.3412,19.7318,0,1,1,0,3.0,1.2,0,https://www.skivitanova.sk,724,947,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.341N19.732E835_Europe%2FWarsaw
+107,Regetovka,OSM,SK,Prešovský kraj,Regetovka,49.4198,21.2681,0,0,5,0,3.0,0.6,0,,478,687,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.420N21.268E582_Europe%2FWarsaw
+108,Ski Resort Synot Kyčerka,Overture,CZ,Zlínský kraj,Pluskovec,49.3519,18.2891,0,0,7,2,2.9,0.6,1,http://www.skiarealkycerka.cz/,534,709,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.352N18.289E621_Europe%2FWarsaw
+109,Lyžařský Areál Severka,Overture,CZ,Moravskoslezský kraj,Bahna,49.5182,18.7087,0,1,3,0,2.9,1.1,0,http://www.severka.eu/,720,940,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.518N18.709E830_Europe%2FWarsaw
+110,Vlek U lesa,Overture,CZ,Jihočeský kraj,Nové Hutě,49.0338,13.6358,0,0,4,1,2.9,1.2,0,http://ustudenehopotoka.cz/vlek-u-lesa,1004,1146,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.034N13.636E1075_Europe%2FWarsaw
+111,skiareál U Čápa,OSM,CZ,Liberecký kraj,Příchovice,50.7385,15.3482,0,0,4,0,2.9,0.7,1,http://ucapa.eu,694,792,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.739N15.348E743_Europe%2FWarsaw
+112,Beskid Sport Arena,OSM,PL,Śląskie,Beskid,49.7186,18.999,0,1,2,0,2.9,1.0,6,http://www.beskidsportarena.pl,592,835,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.719N18.999E713_Europe%2FWarsaw
+113,Bučnik,OSM,SK,Banskobystrický kraj,Polomka,48.8413,19.8671,0,0,2,0,2.9,1.5,0,,600,896,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.841N19.867E748_Europe%2FWarsaw
+114,Bieszczad Ski Wańkowa,OSM,PL,Podkarpackie,Wańkowa,49.5028,22.4697,0,1,1,3,2.8,1.3,2,,410,612,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.503N22.470E511_Europe%2FWarsaw
+115,Koziniec SKI,OSM,PL,Małopolskie,Sołtystwo,49.3688,20.1349,0,1,3,2,2.8,0.8,0,http://www.koziniec-ski.pl,768,895,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.369N20.135E831_Europe%2FWarsaw
+116,Słotwiny Ski,OSM,PL,Małopolskie,Wyżny Koniec,49.4342,20.9307,0,1,3,0,2.8,1.9,6,,685,881,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.434N20.931E783_Europe%2FWarsaw
+117,Ski centrum Oravská Polhora,OSM,SK,Žilinský kraj,Oravská Polhora,49.5211,19.4311,0,0,5,0,2.7,1.4,0,,694,828,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.521N19.431E761_Europe%2FWarsaw
+118,Ski Racibor,OSM,SK,Žilinský kraj,Široká,49.2536,19.3322,0,1,0,0,2.7,2.2,0,,517,738,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.254N19.332E627_Europe%2FWarsaw
+119,Stok Jiřetín pod Jedlovou,miejscowość,CZ,Ústecký kraj,Jiřetín pod Jedlovou,50.8601,14.5661,0,0,1,0,2.6,1.3,0,,522,765,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.860N14.566E643_Europe%2FWarsaw
+120,Ski & Sun Świeradów-Zdrój,OSM,PL,Dolnośląskie,Stóg Izerski,50.9024,15.313,1,0,2,1,2.6,2.4,1,,567,1055,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.902N15.313E811_Europe%2FWarsaw
+121,Dětský vlek Modrá Hvězda,Overture,CZ,Liberecký kraj,Rokytno,50.7263,15.4784,0,0,5,0,2.6,0.8,0,http://www.skiregion.cz,611,732,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.726N15.478E671_Europe%2FWarsaw
+122,Czorsztyn – Ski Kluszkowce,OSM,PL,Małopolskie,Wierchowina,49.4583,20.318,0,3,4,2,2.6,1.1,0,,615,754,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.458N20.318E684_Europe%2FWarsaw
+123,Rusiń-Ski,OSM,PL,Małopolskie,Wierch Kurucowy,49.3539,20.0982,0,2,2,1,2.6,1.2,2,,763,939,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.354N20.098E851_Europe%2FWarsaw
+124,Harenda,OSM,PL,Małopolskie,Harenda,49.3221,19.9778,0,1,3,2,2.6,0.9,0,www.harendazakopane.pl,769,960,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.322N19.978E864_Europe%2FWarsaw
+125,Grapa SKI Czarna Góra,OSM,PL,Małopolskie,Wilki,49.3839,20.1203,0,1,2,1,2.5,0.9,11,http://www.grapa.ski/,730,885,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.384N20.120E807_Europe%2FWarsaw
+126,Bachledova DENY,OSM,SK,Prešovský kraj,Ždiar,49.2712,20.3156,0,0,4,0,2.5,0.7,3,http://www.skibachledova.sk/Lyzovanie/Galeria/?idx=0,884,1006,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.271N20.316E945_Europe%2FWarsaw
+127,Arena narciarska Jaworki Homole,OSM,PL,Małopolskie,Jaworki,49.4007,20.5579,0,1,1,0,2.5,0.6,0,,590,710,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.401N20.558E650_Europe%2FWarsaw
+128,Stok Hrubá Voda,miejscowość,CZ,Olomoucký kraj,Hrubá Voda,49.6661,17.4359,0,1,3,0,2.5,0.8,0,,350,558,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.666N17.436E454_Europe%2FWarsaw
+129,Skalka,OSM,SK,Banskobystrický kraj,Skalka,48.7429,18.9909,0,1,6,0,2.5,1.3,0,https://www.skiskalka.sk/,943,1214,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.743N18.991E1078_Europe%2FWarsaw
+130,Stok – Kiczera,OSM,PL,Śląskie,Kiczera,49.6617,18.8203,0,1,1,1,2.5,0.8,5,http://stokstacjanarciarska.pl/,490,678,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.662N18.820E584_Europe%2FWarsaw
+131,Skipark Vyšné Ružbachy,OSM,SK,Prešovský kraj,Ružbachy-kúpele,49.3136,20.5606,0,0,5,0,2.4,0.8,2,,631,777,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.314N20.561E704_Europe%2FWarsaw
+132,Skicomp Fakľovka Litmanová,OSM,SK,Prešovský kraj,Litmanová,49.3747,20.6142,0,0,5,0,2.4,1.0,0,http://litmanovaresort.sk/,678,913,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.375N20.614E795_Europe%2FWarsaw
+133,Mladé Buky,OSM,CZ,Královéhradecký kraj,Mladé Buky,50.5986,15.8459,0,2,3,1,2.4,0.4,0,https://www.areal-mladebuky.cz/cs/zima,483,579,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.599N15.846E531_Europe%2FWarsaw
+134,Ski Areál – Přemyslov,Overture,CZ,Olomoucký kraj,Přemyslov,50.104,17.0629,0,1,1,1,2.4,1.1,0,http://www.skipremyslov.cz,720,945,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.104N17.063E832_Europe%2FWarsaw
+135,Skiareál Strážné,OSM,CZ,Královéhradecký kraj,Strážné,50.665,15.6157,0,0,6,1,2.4,0.4,4,,691,861,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.665N15.616E776_Europe%2FWarsaw
+136,Ski Bezovec,OSM,SK,Trenčiansky kraj,Nová Lehota,48.6647,17.9647,0,0,4,0,2.4,0.6,0,http://www.skibezovec.sk/,478,710,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.665N17.965E594_Europe%2FWarsaw
+137,Skiareál Velká Úpa,OSM,CZ,Královéhradecký kraj,Pec pod Sněžkou,50.6971,15.7687,0,1,3,1,2.4,1.5,2,,716,1074,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.697N15.769E895_Europe%2FWarsaw
+138,Kasina SKI,OSM,PL,Małopolskie,Góry,49.7171,20.1585,0,1,1,0,2.4,1.1,3,https://zrzutka.pl/s/grupapingwina?fbclid=IwdGRjcASvDWBleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEefzzpwn3WNkkKjiwdrzkyKmY7Oy7RNYpizm_DLcH66-G7r6Dnp0nxndAMmng_aem_5YZOIEduxB_KCSrxzFbkzg,568,863,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.717N20.159E715_Europe%2FWarsaw
+139,Skiareál Olešnice v Orlických horách,OSM,CZ,Královéhradecký kraj,Polom,50.3606,16.308,0,0,3,0,2.3,0.6,0,http://www.skiolesnice.cz/,653,723,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.361N16.308E688_Europe%2FWarsaw
+140,Malenovice Ski Resort,Overture,CZ,Moravskoslezský kraj,Malenovice,49.5681,18.4076,0,0,3,0,2.3,0.7,3,https://www.skimalenovice.cz/,518,712,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.568N18.408E615_Europe%2FWarsaw
+141,Centrum Sportowo-Rekreacyjne Piękna Góra,Overture,PL,Warmińsko-Mazurskie,Konikowo,54.2821,22.2934,0,1,2,2,2.3,1.5,1,,195,254,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/54.282N22.293E224_Europe%2FWarsaw
+142,Stříbrná - Lišák,OSM,CZ,Karlovarský kraj,Stříbrná,50.3593,12.5196,0,0,2,0,2.3,1.1,1,,615,781,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.359N12.520E698_Europe%2FWarsaw
+143,Superstacja Czarnów-Ski Pisarzowice,OSM,PL,Dolnośląskie,Czarnów,50.7903,15.9301,0,0,2,1,2.3,0.9,3,,571,722,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.790N15.930E646_Europe%2FWarsaw
+144,Andělská Hora - Annaberg,OSM,CZ,Moravskoslezský kraj,Pustá Rudná,50.0721,17.3842,0,0,3,1,2.3,0.8,1,,716,851,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.072N17.384E783_Europe%2FWarsaw
+145,Sportovní areál Zvičina,Overture,CZ,Královéhradecký kraj,Zvičina,50.4585,15.6947,0,0,2,1,2.3,1.6,1,http://www.zvicina.org/,498,667,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.459N15.695E582_Europe%2FWarsaw
+146,SWAM Jahodná,OSM,SK,Košický kraj,Vyšný Klátov,48.7674,21.1288,0,0,6,0,2.2,0.5,0,http://www.jahodna.sk,571,707,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.767N21.129E639_Europe%2FWarsaw
+147,Jasenská dolina - stredisko Kašová,OSM,SK,Žilinský kraj,Horné Jaseno,49.0099,19.0096,0,1,4,0,2.2,1.0,7,,541,672,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.010N19.010E606_Europe%2FWarsaw
+148,Ski centrum Drozdovo,OSM,SK,Banskobystrický kraj,Bukovina,48.4264,18.5509,0,0,3,0,2.2,0.4,0,,671,759,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.426N18.551E715_Europe%2FWarsaw
+149,Stacja Narciarska Skolnity,OSM,PL,Śląskie,Na Blejch,49.6507,18.8545,0,1,0,1,2.2,1.1,4,http://www.skolnity.pl/,466,658,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.651N18.855E562_Europe%2FWarsaw
+150,Samoty,OSM,CZ,Plzeňský kraj,Železná Ruda,49.1324,13.2387,0,0,3,0,2.2,1.1,0,http://www.samoty.com/,780,901,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.132N13.239E840_Europe%2FWarsaw
+151,Skiareál Rejdice,OSM,CZ,Liberecký kraj,Rejdice,50.7354,15.3647,0,1,1,0,2.2,1.4,0,http://rejdice.cz/,675,835,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.735N15.365E755_Europe%2FWarsaw
+152,Resort Levočská dolina,OSM,SK,Prešovský kraj,Levočská dolina,49.0668,20.6133,0,0,3,0,2.2,1.1,3,http://levocskadolina.sk/,628,866,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.067N20.613E747_Europe%2FWarsaw
+153,Aldrov - Prezidentský expres,OSM,CZ,Liberecký kraj,Vítkovice,50.6814,15.5187,0,1,0,0,2.1,0.8,0,http://www.skialdrov.cz/,652,765,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.681N15.519E708_Europe%2FWarsaw
+154,Stacja narciarska Suche,OSM,PL,Małopolskie,Suche,49.3326,19.9831,0,1,1,0,2.1,1.4,1,,792,920,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.333N19.983E856_Europe%2FWarsaw
+155,Ski centrum Nižná - Uhliská,OSM,SK,Žilinský kraj,Nižná,49.2973,19.5296,0,0,3,0,2.1,1.3,0,,595,845,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.297N19.530E720_Europe%2FWarsaw
+156,Stok Lastoczka,miejscowość,PL,Śląskie,Lastoczka,49.491,18.9702,0,0,4,0,2.1,0.7,0,,670,846,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.491N18.970E758_Europe%2FWarsaw
+157,Ośrodek Narciarski Raj u Rzetelskiego,Overture,PL,Lubelskie,Międzydworze,50.7785,22.6267,0,1,4,1,2.1,0.4,6,http://www.rzetelski.com.pl/,259,309,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.779N22.627E284_Europe%2FWarsaw
+158,Stacja Narciarska Czarny Groń,OSM,PL,Małopolskie,Potrójna,49.773,19.3917,0,2,0,1,2.1,0.7,8,https://www.czarnygron.pl/narty/tiger-snowpark,586,800,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.773N19.392E693_Europe%2FWarsaw
+159,Skiareál Větrný vrch,OSM,CZ,Pardubický kraj,Velká Morava,50.1331,16.7936,0,0,2,0,2.1,0.8,0,http://www.arealvetrnyvrch.cz/,654,806,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.133N16.794E730_Europe%2FWarsaw
+160,Lyžařský vlek Lánov / Lyžařský oddíl TJ Lánov,Overture,CZ,Královéhradecký kraj,Lánov,50.6282,15.6633,0,0,2,0,2.1,0.7,0,,482,601,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.628N15.663E541_Europe%2FWarsaw
+161,Ski Areal Petrikov,Overture,CZ,Olomoucký kraj,Petříkov,50.2005,17.0413,0,0,4,0,2.1,0.7,0,http://www.kaste.cz/,779,950,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.200N17.041E864_Europe%2FWarsaw
+162,Szwajcaria Bałtowska,OSM,PL,Świętokrzyskie,Zarzecze,51.0128,21.5487,0,1,3,1,2.1,0.5,4,http://www.szwajcariabaltowska.pl/,146,198,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/51.013N21.549E172_Europe%2FWarsaw
+163,Skiareál – Ladečka,Overture,CZ,Ústecký kraj,Ladečka,50.8758,14.556,0,0,4,0,2.1,0.7,0,http://www.timski.cz,453,572,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.876N14.556E512_Europe%2FWarsaw
+164,Skiareál Karolinka,Overture,CZ,Zlínský kraj,Kortiše,49.3466,18.2539,0,1,1,1,2.1,0.8,2,http://www.skikarolinka.cz/,494,694,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.347N18.254E594_Europe%2FWarsaw
+165,Skiaeral Mosty U Jablunkova,Overture,CZ,Moravskoslezský kraj,Mosty u Jablunkova,49.5251,18.7635,0,1,2,0,2.1,0.7,3,http://www.skimosty.cz/,523,671,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.525N18.764E597_Europe%2FWarsaw
+166,Stok Rejkovo,miejscowość,SK,Banskobystrický kraj,Rejkovo,48.6632,19.9275,0,0,1,0,2.0,1.2,0,,406,674,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.663N19.927E540_Europe%2FWarsaw
+167,Henryk Ski,OSM,PL,Małopolskie,Krynica-Zdrój,49.4212,20.9488,0,2,1,1,2.0,1.0,0,http://henryk-ski.pl/,602,808,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.421N20.949E705_Europe%2FWarsaw
+168,Lyžařský areál Kobyla,OSM,CZ,Jihočeský kraj,Zadov,49.0638,13.6302,0,1,1,2,2.0,0.7,2,,953,1109,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.064N13.630E1031_Europe%2FWarsaw
+169,Monínec,OSM,CZ,Středočeský kraj,Moninec,49.5461,14.5164,0,1,3,1,2.0,1.2,3,http://www.moninec.cz/,481,702,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.546N14.516E591_Europe%2FWarsaw
+170,Ski areál Ostružna,Overture,CZ,Olomoucký kraj,Ostružná,50.1878,17.0418,0,0,2,2,2.0,0.8,0,http://www.ostruzna.cz/vyziti-zima,742,819,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.188N17.042E780_Europe%2FWarsaw
+171,Ski Areal – Labská,Overture,CZ,Královéhradecký kraj,Labská,50.7178,15.5767,0,1,2,0,2.0,1.5,0,,718,1044,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.718N15.577E881_Europe%2FWarsaw
+172,Ski Tále,OSM,SK,Banskobystrický kraj,Bystrá,48.8657,19.59,0,0,6,0,2.0,0.7,0,,657,863,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.866N19.590E760_Europe%2FWarsaw
+173,Ski Zábava Hruštín,OSM,SK,Žilinský kraj,Kozinská,49.2937,19.2536,0,0,3,0,1.9,1.6,0,,932,1131,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.294N19.254E1031_Europe%2FWarsaw
+174,Malá Morávka - Kopřivná,OSM,CZ,Moravskoslezský kraj,Malá Morávka,50.033,17.3027,0,1,1,1,1.9,1.1,0,,702,881,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.033N17.303E791_Europe%2FWarsaw
+175,Ski Králiky,OSM,SK,Banskobystrický kraj,Králiky,48.7359,19.0162,0,1,2,0,1.9,0.8,1,http://skikraliky.sk/,812,934,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.736N19.016E873_Europe%2FWarsaw
+176,Jasenská dolina - stredisko Lehota,OSM,SK,Žilinský kraj,Horné Jaseno,49.0086,19.0273,0,0,1,0,1.9,0.7,0,,585,750,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.009N19.027E667_Europe%2FWarsaw
+177,Stok Na Kępkach,miejscowość,PL,Śląskie,Na Kępkach,49.6276,19.2575,0,0,1,0,1.9,0.7,0,,563,762,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.628N19.258E662_Europe%2FWarsaw
+178,Lyžiarske Stredisko Hlobišov,Overture,SK,Banskobystrický kraj,Hronec,48.779,19.5761,0,0,1,0,1.9,1.1,0,http://www.skihlobisov.sk/,580,798,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.779N19.576E689_Europe%2FWarsaw
+179,Krahule,OSM,SK,Banskobystrický kraj,Krahule,48.7273,18.9461,0,1,4,0,1.9,0.8,0,http://www.skikrahule.sk/,891,1053,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.727N18.946E972_Europe%2FWarsaw
+180,Stacja Narciarska Świniorka,OSM,PL,Śląskie,Upłaz,49.6853,18.9049,0,1,2,1,1.9,0.5,7,http://www.skidolina.pl/,492,690,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.685N18.905E591_Europe%2FWarsaw
+181,Stok Klękowie,miejscowość,PL,Śląskie,Klękowie,49.7815,19.2233,0,0,2,1,1.9,1.3,0,,452,746,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.782N19.223E599_Europe%2FWarsaw
+182,Polana Szymoszkowa,OSM,PL,Małopolskie,Szymaszkowa,49.2974,19.9254,0,2,0,0,1.9,0.8,4,http://www.szymoszkowa.pl/,861,1122,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.297N19.925E991_Europe%2FWarsaw
+183,Stok Poráč,miejscowość,SK,Košický kraj,Poráč,48.876,20.742,0,0,2,0,1.9,0.6,0,,606,784,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.876N20.742E695_Europe%2FWarsaw
+184,Pezinská Baba,OSM,SK,Bratislavský kraj,Slnečné údolie,48.3486,17.1951,0,0,5,0,1.8,0.5,0,www.lkbaba.sk,435,601,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.349N17.195E518_Europe%2FWarsaw
+185,Stok Jáchymov,miejscowość,CZ,Karlovarský kraj,Jáchymov,50.3612,12.9175,0,0,1,0,1.8,1.0,0,,705,899,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.361N12.918E802_Europe%2FWarsaw
+186,Sport Arena Myślenice,OSM,PL,Małopolskie,Gruszczyn,49.8051,19.9457,0,2,1,0,1.8,1.8,2,,296,603,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.805N19.946E449_Europe%2FWarsaw
+187,Stok Nemce,miejscowość,SK,Banskobystrický kraj,Nemce,48.7862,19.1851,0,0,3,0,1.8,0.9,0,,474,632,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.786N19.185E553_Europe%2FWarsaw
+188,Ski resort Jimramov,Overture,CZ,Kraj Vysočina,Nový Jimramov,49.6317,16.1849,0,0,2,1,1.8,0.9,0,https://www.leram.cz/,536,626,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.632N16.185E581_Europe%2FWarsaw
+189,Stok Łabajów do Dolin,miejscowość,PL,Śląskie,Łabajów do Dolin,49.6034,18.8298,0,1,1,0,1.8,0.8,0,,706,942,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.603N18.830E824_Europe%2FWarsaw
+190,Ski resort Petříkovice,Overture,CZ,Královéhradecký kraj,Petříkovice,50.5985,15.9865,0,0,2,0,1.7,1.2,0,http://www.petrikovice.cz,438,572,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.599N15.986E505_Europe%2FWarsaw
+191,Stacja narciarska Rybno,OSM,PL,Podlaskie,Rybno,53.1171,22.1812,0,0,4,1,1.7,0.5,7,http://www.rybno.pl/,110,135,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/53.117N22.181E122_Europe%2FWarsaw
+192,Stacja Narciarska Kazimierz Dolny,OSM,PL,Lubelskie,Bochotnica,51.3362,21.9796,0,0,4,1,1.7,0.4,6,http://www.stacjakazimierz.pl/,147,186,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/51.336N21.980E166_Europe%2FWarsaw
+193,Ski Podjavorník,OSM,SK,Trenčiansky kraj,Kržeľ,49.2968,18.3386,0,0,3,0,1.7,0.8,1,http://www.holidayinfo.sk/sk/SkiPodjavornik,605,851,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.297N18.339E728_Europe%2FWarsaw
+194,Stok Šimandlův Dvůr,miejscowość,CZ,Plzeňský kraj,Šimandlův Dvůr,49.2136,13.2937,0,0,2,0,1.7,0.9,0,,818,903,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.214N13.294E860_Europe%2FWarsaw
+195,Vernár - Studničky,OSM,SK,Prešovský kraj,Vernár,48.9242,20.2552,0,0,4,0,1.7,0.8,0,,807,999,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.924N20.255E903_Europe%2FWarsaw
+196,Ski Komáří vížka,Overture,CZ,Ústecký kraj,Horní Krupka,50.7045,13.8687,0,0,3,0,1.7,0.4,0,http://www.skikomarivizka.cz/,650,763,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.705N13.869E706_Europe%2FWarsaw
+197,Stok Rówienka,miejscowość,PL,Małopolskie,Rówienka,49.404,20.3285,0,0,3,0,1.7,0.6,4,,498,589,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.404N20.328E543_Europe%2FWarsaw
+198,Ostoja Koninki Stacja Narciarska,Overture,PL,Małopolskie,Hucisko,49.5796,20.0776,0,1,1,0,1.7,1.4,0,http://stoknarciarski.ostojakoninki.pl/,662,959,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.580N20.078E810_Europe%2FWarsaw
+199,Všesportovní areál Obří sud Javorník,Overture,CZ,Liberecký kraj,Javorník,50.6974,15.0752,0,1,0,0,1.7,0.9,0,http://www.areal-obrisud.cz/,520,649,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.697N15.075E584_Europe%2FWarsaw
+200,Ski areal Vurmovka,Overture,CZ,Liberecký kraj,Jestřabí v Krkonoších,50.6858,15.5083,0,0,2,0,1.7,0.6,0,http://mujweb.cz/vurmovka/,743,835,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.686N15.508E789_Europe%2FWarsaw
+201,Ski areál Miroslav,Overture,CZ,Olomoucký kraj,Lipová-lázně,50.2177,17.1231,0,1,2,0,1.7,0.8,0,,576,746,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.218N17.123E661_Europe%2FWarsaw
+202,Ośrodek Narciarski Kurza Góra,OSM,PL,Warmińsko-Mazurskie,Stary Kurzętnik,53.398,19.5895,0,0,1,5,1.7,0.6,0,,98,143,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/53.398N19.590E120_Europe%2FWarsaw
+203,Sport areál Klíny,Overture,CZ,Ústecký kraj,Rašov,50.6298,13.5684,0,1,1,1,1.7,0.7,0,http://www.kliny.cz/,590,721,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.630N13.568E655_Europe%2FWarsaw
+204,Ski Mojtín,Overture,SK,Trenčiansky kraj,Mojtín,48.9801,18.4098,0,0,4,0,1.7,0.8,0,,688,922,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.980N18.410E805_Europe%2FWarsaw
+205,Lopušná dolina,OSM,SK,Prešovský kraj,Lučivná,49.0371,20.1605,0,0,5,0,1.7,0.7,2,http://www.lopusnadolina.sk/,770,919,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.037N20.160E844_Europe%2FWarsaw
+206,Góra Kamieńsk,OSM,PL,Łódzkie,Huby Ruszczyńskie,51.228,19.4335,0,1,1,1,1.6,0.4,0,,214,327,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/51.228N19.433E270_Europe%2FWarsaw
+207,Stok Tatarska,miejscowość,PL,Podkarpackie,Tatarska,49.7744,22.7612,0,2,0,1,1.6,0.6,0,,198,347,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.774N22.761E272_Europe%2FWarsaw
+208,Ski centrum Mraznica,OSM,SK,Košický kraj,Ráztoky,48.8541,20.5587,0,0,3,2,1.6,0.6,0,,675,973,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.854N20.559E824_Europe%2FWarsaw
+209,Stok Kasárne,miejscowość,SK,Žilinský kraj,Kasárne,49.3262,18.378,0,0,4,2,1.6,0.6,0,,904,1066,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.326N18.378E985_Europe%2FWarsaw
+210,Stok U Gachów,miejscowość,PL,Małopolskie,U Gachów,49.5024,20.0666,0,0,1,1,1.6,0.8,2,,685,782,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.502N20.067E733_Europe%2FWarsaw
+211,Salamandra Resort,OSM,SK,Banskobystrický kraj,Horná Roveň,48.4535,18.86,0,1,1,0,1.6,1.4,0,,584,849,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.453N18.860E716_Europe%2FWarsaw
+212,Lyžařský areál Aš,Overture,CZ,Karlovarský kraj,Aš,50.2341,12.2074,0,0,2,0,1.6,0.7,1,http://www.strediskoas.estranky.cz/,661,752,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.234N12.207E706_Europe%2FWarsaw
+213,Skiareal Orlicke Zahori,Overture,CZ,Královéhradecký kraj,Orlické Záhoří,50.2857,16.4439,0,1,0,0,1.6,1.6,0,http://www.skioz.cz/,735,1030,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.286N16.444E882_Europe%2FWarsaw
+214,Mosorny Groń,OSM,PL,Małopolskie,Policzne,49.6181,19.5588,0,1,0,0,1.5,1.3,2,http://www.pkl.pl/mosorny-gron/mosorny-gron.html,716,1035,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.618N19.559E875_Europe%2FWarsaw
+215,Snowpark Lučivná,OSM,SK,Prešovský kraj,Lučivná,49.0459,20.1492,0,0,3,1,1.5,0.6,0,http://www.snowpark.sk/,763,869,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.046N20.149E816_Europe%2FWarsaw
+216,Ski resort Proud,Overture,CZ,Ústecký kraj,Pyšná,50.5502,13.4359,0,0,2,0,1.5,0.4,2,http://www.skipysna.cz/,635,739,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.550N13.436E687_Europe%2FWarsaw
+217,Snowhill Mariánské Lázně,OSM,CZ,Karlovarský kraj,Mariánské Lázně,49.973,12.716,1,0,2,0,1.5,0.8,0,https://www.snowhill.cz,661,763,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.973N12.716E712_Europe%2FWarsaw
+218,Skiareál Černá Říčka,OSM,CZ,Liberecký kraj,Desná,50.7799,15.3256,0,0,1,1,1.5,0.6,0,http://www.cerna-ricka.cz/,697,778,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.780N15.326E737_Europe%2FWarsaw
+219,Strachan Ski Centrum,Overture,SK,Prešovský kraj,Ždiar,49.279,20.2332,0,1,2,1,1.5,0.9,1,http://www.skicentrumstrachan.sk/,984,1127,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.279N20.233E1055_Europe%2FWarsaw
+220,Winterpol Karpacz Biały Jar,OSM,PL,Dolnośląskie,Karpacz Górny,50.7703,15.7335,0,1,0,1,1.5,0.9,1,,730,805,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.770N15.733E767_Europe%2FWarsaw
+221,Stok Záskalí,miejscowość,CZ,Liberecký kraj,Záskalí,50.6819,15.0913,0,0,1,0,1.5,0.6,0,,453,518,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.682N15.091E485_Europe%2FWarsaw
+222,Kubašok,OSM,SK,Prešovský kraj,Spišské Bystré,48.9817,20.2473,0,0,5,0,1.5,0.6,0,http://www.kubasok.sk/,704,814,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.982N20.247E759_Europe%2FWarsaw
+223,Stok Medvedie,miejscowość,SK,Prešovský kraj,Medvedie,49.405,21.6306,0,0,3,0,1.4,0.6,0,,395,530,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.405N21.631E462_Europe%2FWarsaw
+224,SKI Krušetnica,OSM,SK,Žilinský kraj,Krušetnica,49.3729,19.3466,0,1,2,0,1.4,0.8,0,http://www.pohodakrusetnica.sk/,659,810,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.373N19.347E734_Europe%2FWarsaw
+225,Nové Hamry - Nad kostelem,OSM,CZ,Karlovarský kraj,Nové Hamry,50.3648,12.7205,0,0,3,0,1.4,0.5,0,,728,824,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.365N12.720E776_Europe%2FWarsaw
+226,Skipark Filipovice,OSM,CZ,Olomoucký kraj,Filipovice,50.1545,17.166,0,1,2,0,1.4,0.8,0,http://www.skipark-filipovice.cz,672,881,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.154N17.166E776_Europe%2FWarsaw
+227,Stok Podlas,miejscowość,PL,Małopolskie,Podlas,49.9036,19.9935,0,0,5,1,1.4,0.4,2,,274,325,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.904N19.994E299_Europe%2FWarsaw
+228,Stok Szczęśniakówka,miejscowość,PL,Małopolskie,Szczęśniakówka,49.5633,19.7916,0,1,1,1,1.4,0.8,1,,605,748,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.563N19.792E676_Europe%2FWarsaw
+229,Stok Vrbno pod Pradědem,miejscowość,CZ,Moravskoslezský kraj,Vrbno pod Pradědem,50.107,17.374,0,0,1,1,1.4,1.4,0,,625,901,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.107N17.374E763_Europe%2FWarsaw
+230,Snowpark Sachova studánka,Overture,CZ,Zlínský kraj,Mšadla,49.4157,18.3409,0,0,3,1,1.4,0.6,0,,627,743,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.416N18.341E685_Europe%2FWarsaw
+231,Stok Rozhled,miejscowość,CZ,Ústecký kraj,Rozhled,50.8596,14.5776,0,0,1,0,1.4,1.4,0,,509,640,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.860N14.578E574_Europe%2FWarsaw
+232,Ski Areál Kozákov,Overture,CZ,Liberecký kraj,Vrchy,50.5946,15.2694,0,0,1,1,1.4,0.5,1,,634,723,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.595N15.269E678_Europe%2FWarsaw
+233,Churáňov - Zadov,OSM,CZ,Jihočeský kraj,Zadov,49.0716,13.6257,0,1,1,0,1.4,1.1,0,https://zadov.skischool.shop/leto/pujcovna-leto/,895,1087,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.072N13.626E991_Europe%2FWarsaw
+234,Ski Nezdice,OSM,CZ,Plzeňský kraj,Nezdice na Šumavě,49.167,13.613,0,0,1,0,1.3,0.5,0,,665,758,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.167N13.613E711_Europe%2FWarsaw
+235,Ski centrum Grúniky,OSM,SK,Žilinský kraj,Sihelné,49.5145,19.3747,0,0,3,0,1.3,0.9,3,,833,968,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.514N19.375E900_Europe%2FWarsaw
+236,Vaňkův kopec,OSM,CZ,Moravskoslezský kraj,Horní Lhota,49.8557,18.0598,0,0,3,2,1.3,0.4,5,http://vankuvkopec.cz/,321,397,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.856N18.060E359_Europe%2FWarsaw
+237,Skiarena Karlov - Olomoučák,OSM,CZ,Moravskoslezský kraj,Karlov pod Pradědem,50.0242,17.2688,0,1,0,0,1.3,0.8,0,,761,939,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.024N17.269E850_Europe%2FWarsaw
+238,Wyciąg narciarski Niedźwiadek,Overture,PL,Małopolskie,Klin,49.3288,20.1039,0,0,4,0,1.3,0.5,3,,912,989,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.329N20.104E950_Europe%2FWarsaw
+239,Stok Gierdawy,miejscowość,PL,Podlaskie,Gierdawy,54.2068,22.9742,0,0,6,2,1.3,0.4,0,,193,239,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/54.207N22.974E216_Europe%2FWarsaw
+240,Ski areál Brněnka,Overture,CZ,Olomoucký kraj,Vernířovice,50.0485,17.1312,0,0,2,0,1.3,1.3,2,http://www.brnenka.net,617,732,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.048N17.131E674_Europe%2FWarsaw
+241,Ski Cigeľ,OSM,SK,Trenčiansky kraj,Cigeľ,48.7001,18.6543,0,0,2,0,1.3,0.4,0,,594,781,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.700N18.654E687_Europe%2FWarsaw
+242,Stacja Narciarska Kamienica,Overture,PL,Dolnośląskie,Bolesławów,50.2513,16.89,0,1,3,0,1.3,0.4,0,http://www.snkamienica.pl,587,688,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.251N16.890E637_Europe%2FWarsaw
+243,Lyžařské středisko Bambuch,Overture,CZ,Zlínský kraj,Pluskovec,49.3588,18.2975,0,0,3,0,1.3,0.7,0,http://bambuchovi.cz/,524,711,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.359N18.297E617_Europe%2FWarsaw
+244,Stok Lužná,miejscowość,CZ,Zlínský kraj,Lužná,49.2347,18.0134,0,0,2,0,1.3,0.4,0,,460,650,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.235N18.013E555_Europe%2FWarsaw
+245,SKI Ráztoka,Overture,SK,Trenčiansky kraj,Ráztoka,49.2901,18.2869,0,0,2,1,1.3,0.7,0,https://www.skiraztoka.sk,625,828,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.290N18.287E726_Europe%2FWarsaw
+246,Stok Narciarski Mareszka,Overture,PL,Podkarpackie,Świerzowa Ruska,49.5392,21.4154,0,0,1,0,1.3,0.7,0,http://www.mareszkaski.pl/,451,527,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.539N21.415E489_Europe%2FWarsaw
+247,Ski areal Kubova Hut,Overture,CZ,Jihočeský kraj,Kubova Huť,48.982,13.7667,0,0,3,0,1.3,0.5,1,http://www.ski-kubovka.com/,987,1093,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.982N13.767E1040_Europe%2FWarsaw
+248,Kolej Baba,OSM,PL,Śląskie,Na Myto,49.5601,19.3436,0,1,1,0,1.3,0.7,2,,684,832,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.560N19.344E758_Europe%2FWarsaw
+249,Ski areál Bedřichov,Overture,CZ,Liberecký kraj,Bedřichov,50.7882,15.1387,0,0,6,0,1.9,0.5,0,http://www.penzion-vales.cz/,709,807,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.788N15.139E758_Europe%2FWarsaw
+250,Košútka,OSM,SK,Banskobystrický kraj,Slanec,48.5583,19.5356,0,0,3,0,1.3,0.5,1,http://www.kosutka.sk/,509,711,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.558N19.536E610_Europe%2FWarsaw
+251,Snowpark Moravská Bouda,Overture,CZ,Královéhradecký kraj,Odrodzenie,50.7631,15.6019,0,0,2,0,1.3,1.3,1,https://www.parks.cz/snowpark/snowparks-moravska-bouda,1020,1257,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.763N15.602E1138_Europe%2FWarsaw
+252,Sportareál České Petrovice,Overture,CZ,Pardubický kraj,České Petrovice,50.1176,16.6027,0,0,3,0,1.3,0.5,2,http://www.ceskepetrovice.com/,638,727,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.118N16.603E682_Europe%2FWarsaw
+253,Skiareál Rališka Horní Bečva,Overture,CZ,Zlínský kraj,Janinova Louka,49.4135,18.3121,0,1,5,0,1.2,0.5,0,https://www.raliska.cz/,603,774,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.413N18.312E688_Europe%2FWarsaw
+254,Wyciąg narciarski UFO,Overture,PL,Małopolskie,Olczański Wierch,49.3351,20.0939,0,1,6,0,1.2,0.4,0,https://www.ufo-ski.pl/,881,950,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.335N20.094E915_Europe%2FWarsaw
+255,Skiarena Fačkovské Sedlo,Overture,SK,Trenčiansky kraj,Kľačno,48.9068,18.664,0,0,2,0,1.2,0.4,1,http://www.snowski.sk/stredisko/96-fackovske-sedlo-klak,431,525,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.907N18.664E478_Europe%2FWarsaw
+256,Ski Resort Palenica,Overture,PL,Małopolskie,Groń Wyżni,49.4219,20.4797,0,1,0,1,1.2,1.2,1,http://www.pkl.pl/,454,696,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.422N20.480E575_Europe%2FWarsaw
+257,Ośrodek Narciarski Niestachów,OSM,PL,Świętokrzyskie,Niestachów,50.8348,20.7375,0,0,3,2,1.2,0.4,3,http://www.niestachow.pl/,276,343,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.835N20.738E309_Europe%2FWarsaw
+258,Ośrodek Narciarski Trzepowo,OSM,PL,Pomorskie,Trzepowo,54.1806,18.2754,0,0,3,2,1.2,0.7,1,,188,217,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/54.181N18.275E202_Europe%2FWarsaw
+259,Stok Mokrišovci,miejscowość,SK,Trenčiansky kraj,Mokrišovci,48.9029,18.3262,0,0,4,0,1.2,0.6,0,,749,839,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.903N18.326E794_Europe%2FWarsaw
+260,Centrum Szkoleń Narciarskich NOSAL,OSM,PL,Małopolskie,Bystre Dolne,49.2829,19.9852,0,0,5,0,1.2,0.3,4,,916,956,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.283N19.985E936_Europe%2FWarsaw
+261,Vojšín Malá Lehota,OSM,SK,Banskobystrický kraj,Malá Lehota,48.4863,18.5919,0,0,1,0,1.2,1.1,0,,597,777,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.486N18.592E687_Europe%2FWarsaw
+262,Ski Areál Zlatá Olešnice,Overture,CZ,Liberecký kraj,Zlatá Olešnice,50.7118,15.3567,0,0,1,0,1.2,0.6,0,https://www.skiarealzlataolesnice.cz/,522,644,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.712N15.357E583_Europe%2FWarsaw
+263,Stok Dolní Údolí,miejscowość,CZ,Olomoucký kraj,Dolní Údolí,50.2384,17.3498,0,0,3,0,1.2,0.6,0,,512,629,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.238N17.350E570_Europe%2FWarsaw
+264,Stok Řeka,miejscowość,CZ,Moravskoslezský kraj,Řeka,49.6115,18.5798,0,0,2,0,1.6,1.2,0,,527,930,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.611N18.580E728_Europe%2FWarsaw
+265,Ski Příčná Zlaté Hory,Overture,CZ,Olomoucký kraj,Zlaté Hory,50.2411,17.3874,0,1,0,0,1.2,0.6,0,http://www.ski-pricna.cz/,492,670,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.241N17.387E581_Europe%2FWarsaw
+266,Ski areál Duncan - Svoboda nad Úpou,Overture,CZ,Královéhradecký kraj,Svoboda nad Úpou,50.6336,15.7985,0,0,3,0,1.2,0.7,0,,582,645,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.634N15.799E613_Europe%2FWarsaw
+267,"Ski areál Razula, Velké Karlovice",Overture,CZ,Zlínský kraj,Leskové,49.3652,18.3555,0,0,1,0,1.2,1.2,1,http://www.razula.cz/,589,771,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.365N18.355E680_Europe%2FWarsaw
+268,Stok Malenovice,miejscowość,CZ,Moravskoslezský kraj,Malenovice,49.5626,18.4204,0,0,3,0,1.2,0.5,0,,606,770,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.563N18.420E688_Europe%2FWarsaw
+269,Arłamów,OSM,PL,Podkarpackie,Jamna Górna,49.5896,22.6254,0,0,2,0,1.2,0.9,3,https://www.arlamow.pl/kompleks-narciarski/,512,585,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.590N22.625E548_Europe%2FWarsaw
+270,Skiareál Turek Roman - Štědrákova Lhota Jeseníky,Overture,CZ,Olomoucký kraj,Štědrákova Lhota,50.0229,16.8642,0,0,2,0,1.2,0.4,0,http://www.skiarealturek.cz/,499,628,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.023N16.864E563_Europe%2FWarsaw
+271,Ski Areál Detoa,Overture,CZ,Liberecký kraj,Na Křížku,50.7592,15.2947,0,0,3,0,1.1,0.5,0,http://www.skidetoa.cz/,520,651,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.759N15.295E585_Europe%2FWarsaw
+272,Stok Ramzová,miejscowość,CZ,Olomoucký kraj,Ramzová,50.1985,17.0591,0,0,2,1,1.1,0.5,0,http://www.ramzovar3r.cz/,764,856,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.199N17.059E810_Europe%2FWarsaw
+273,Ski resort Stupava,Overture,CZ,Zlínský kraj,Stupava,49.1212,17.254,0,0,3,1,1.1,0.4,1,http://www.stupava.cz,356,439,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.121N17.254E397_Europe%2FWarsaw
+274,Ski centrum Bílé Karpaty,Overture,CZ,Zlínský kraj,Škrátová,48.9523,17.803,0,0,2,0,1.1,0.6,1,https://areal-lopata.cz/,614,747,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.952N17.803E680_Europe%2FWarsaw
+275,Lyžařský areál Krajka,Overture,CZ,Karlovarský kraj,Za tratí,50.3391,12.4929,0,0,1,0,1.1,1.1,0,http://www.lkkraslice.cz/,540,683,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.339N12.493E611_Europe%2FWarsaw
+276,Stok Brčálník,miejscowość,CZ,Plzeňský kraj,Brčálník,49.1933,13.2277,0,0,1,0,1.1,0.5,0,,817,916,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.193N13.228E866_Europe%2FWarsaw
+277,Ski areál Zlatník,Overture,CZ,Moravskoslezský kraj,Zlatník,49.537,18.5025,0,0,2,0,1.1,0.4,2,,647,744,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.537N18.503E695_Europe%2FWarsaw
+278,Klepki – Malinczany,OSM,PL,Śląskie,Malinczany,49.6342,18.9243,0,1,1,1,1.1,0.6,0,,511,595,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.634N18.924E553_Europe%2FWarsaw
+279,Ski Centrum Oáza,OSM,CZ,Olomoucký kraj,Kociánov,50.0746,17.0816,0,0,3,0,1.1,0.5,2,,499,621,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.075N17.082E560_Europe%2FWarsaw
+280,Stok Hartmanice,miejscowość,CZ,Plzeňský kraj,Hartmanice,49.165,13.4549,0,0,1,0,1.1,0.6,0,,713,847,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.165N13.455E780_Europe%2FWarsaw
+281,Nové Hamry - U řeky,OSM,CZ,Karlovarský kraj,Nové Hamry,50.3601,12.7144,0,0,2,0,1.1,0.7,0,,701,816,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.360N12.714E758_Europe%2FWarsaw
+282,Stok Błociska,miejscowość,PL,Małopolskie,Błociska,49.2962,20.0709,0,0,1,0,1.1,0.6,0,,879,932,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.296N20.071E905_Europe%2FWarsaw
+283,Ski areál Kašperky,OSM,CZ,Plzeňský kraj,Kašperské Hory,49.1382,13.564,0,0,2,0,1.1,0.4,0,http://www.skikasperky.cz/,710,790,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.138N13.564E750_Europe%2FWarsaw
+284,Stacja Narciarska KarolinkaSKI,Overture,PL,Śląskie,Orawcowa,49.5019,18.9807,0,0,3,0,1.5,0.6,0,http://karolinkaski.pl/,690,762,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.502N18.981E726_Europe%2FWarsaw
+285,Stok Kotlina,miejscowość,CZ,Ústecký kraj,Kotlina,50.4227,13.1374,0,0,2,0,1.1,0.6,0,,672,776,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.423N13.137E724_Europe%2FWarsaw
+286,Stacja Narciarska Sabat Krajno,OSM,PL,Świętokrzyskie,Pogorzele,50.8953,20.8574,0,0,2,1,1.1,0.6,1,,341,417,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.895N20.857E379_Europe%2FWarsaw
+287,SKI Krpáčovo,OSM,SK,Banskobystrický kraj,Krpáčovo,48.8674,19.5473,0,0,2,0,1.1,0.4,0,,680,764,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.867N19.547E722_Europe%2FWarsaw
+288,Stok Pętna,miejscowość,PL,Małopolskie,Pętna,49.5505,21.2338,0,1,0,0,1.1,1.1,1,,532,786,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.550N21.234E659_Europe%2FWarsaw
+289,Fajtův kopec,OSM,CZ,Kraj Vysočina,Velké Meziříčí,49.3611,16.0276,0,0,1,3,1.1,0.3,4,http://www.skivm.cz/,493,546,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.361N16.028E519_Europe%2FWarsaw
+290,Ski centrum Zdobnice,Overture,CZ,Královéhradecký kraj,Zdobnice,50.2341,16.4051,0,0,6,0,1.1,0.6,0,http://www.skizdobnice.cz/,612,728,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.234N16.405E670_Europe%2FWarsaw
+291,Wyciąg u Kuby,Overture,PL,Małopolskie,Budzów Wierch,49.3126,20.038,0,0,5,0,1.1,0.3,3,,837,889,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.313N20.038E863_Europe%2FWarsaw
+292,Pasieki,OSM,PL,Śląskie,Solisko,49.6293,18.8699,0,0,2,1,1.1,0.5,0,,512,617,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.629N18.870E564_Europe%2FWarsaw
+293,Zagroń,OSM,PL,Śląskie,Za Groń,49.5713,18.9057,0,1,1,1,1.0,0.9,0,,548,683,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.571N18.906E615_Europe%2FWarsaw
+294,SKI AREÁL Sedloňov,Overture,CZ,Královéhradecký kraj,Sedloňov,50.3375,16.3126,0,0,3,1,1.0,0.5,1,http://www.skisedlonov.cz/,645,693,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.337N16.313E669_Europe%2FWarsaw
+295,SKI Harusák,Overture,CZ,Kraj Vysočina,Radňovice,49.5715,16.0491,0,1,0,0,1.0,0.5,2,http://www.skiharusak.cz/,642,739,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.572N16.049E690_Europe%2FWarsaw
+296,Skiareál Bukovka,Overture,CZ,Liberecký kraj,Antonínov,50.7716,15.242,0,0,2,0,1.0,0.7,0,http://skiareal-bukovka.cz/,572,705,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.772N15.242E638_Europe%2FWarsaw
+297,Stok Palenica,miejscowość,PL,Śląskie,Palenica,49.7021,18.851,0,1,0,0,1.0,1.0,0,,429,665,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.702N18.851E547_Europe%2FWarsaw
+298,Stok Hampejz,miejscowość,CZ,Liberecký kraj,Hampejz,50.7019,15.3098,0,0,1,0,1.0,0.5,0,,420,534,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.702N15.310E477_Europe%2FWarsaw
+299,Skiareál Klepáčov,Overture,CZ,Olomoucký kraj,Klepáčov,50.0089,17.1418,0,0,5,0,1.0,0.5,0,http://klepacov.cz,736,853,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.009N17.142E794_Europe%2FWarsaw
+300,Pěnkavčí vrch,Overture,CZ,Královéhradecký kraj,Spálený Mlýn,50.6972,15.7891,0,0,2,0,1.0,1.0,0,,955,1055,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.697N15.789E1005_Europe%2FWarsaw
+301,Skitatry Zadná Lopušná dolina,OSM,SK,Prešovský kraj,Lučivná,49.0336,20.154,0,0,1,1,1.0,0.6,4,http://www.lopusnadolina.sk/,797,1015,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.034N20.154E906_Europe%2FWarsaw
+302,Stok Karlov (Karlov) 1,miejscowość,CZ,Plzeňský kraj,Karlov,49.1652,13.431,0,0,1,0,1.0,1.0,0,,687,786,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.165N13.431E736_Europe%2FWarsaw
+303,Dzikowiec (Boguszów-Gorce),miejscowość,PL,Dolnośląskie,Glinik,50.7224,16.2149,0,1,1,1,1.0,0.5,4,,589,805,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.722N16.215E697_Europe%2FWarsaw
+304,Skiareál Potůčky,OSM,CZ,Karlovarský kraj,Potůčky,50.4177,12.7306,0,0,1,1,1.0,0.5,0,,732,813,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.418N12.731E772_Europe%2FWarsaw
+305,Ski areál Olešnice na Moravě,OSM,CZ,Jihomoravský kraj,Olešnice,49.5574,16.4088,0,0,2,1,1.0,0.5,1,,562,651,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.557N16.409E606_Europe%2FWarsaw
+306,Július,OSM,SK,Košický kraj,Brdárka,48.783,20.345,0,0,2,0,1.0,0.8,0,http://www.julius.sk/,480,691,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.783N20.345E585_Europe%2FWarsaw
+307,Stok Wieżyca,miejscowość,PL,Pomorskie,Wieżyca,54.2325,18.1027,0,0,7,6,1.0,0.3,5,,178,245,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/54.233N18.103E211_Europe%2FWarsaw
+308,Ski Branná,OSM,CZ,Olomoucký kraj,Branná,50.1539,17.0017,0,1,2,0,1.0,0.4,0,https://www.skibranna.cz/,641,729,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.154N17.002E685_Europe%2FWarsaw
+309,Ski Drienica,Overture,SK,Prešovský kraj,Drienica,49.141,21.1217,0,0,4,0,1.0,0.3,0,http://www.skidrienica.sk/,553,736,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.141N21.122E644_Europe%2FWarsaw
+310,Stok Nový Smokovec,miejscowość,SK,Prešovský kraj,Nový Smokovec,49.1409,20.2104,0,0,2,0,1.0,0.9,0,,1014,1140,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.141N20.210E1077_Europe%2FWarsaw
+311,Stok Poruba,miejscowość,SK,Trenčiansky kraj,Poruba,48.8502,18.5761,0,0,1,0,0.9,0.9,0,,478,686,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.850N18.576E582_Europe%2FWarsaw
+312,Kokava - Línia,OSM,SK,Banskobystrický kraj,Línia,48.5907,19.7325,0,0,5,1,0.9,0.4,0,,754,807,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.591N19.733E780_Europe%2FWarsaw
+313,Podstolice ski,Overture,PL,Małopolskie,Snoza,49.9517,19.9941,0,0,2,0,0.9,0.4,3,http://www.podstolice-ski.pl/,291,340,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.952N19.994E315_Europe%2FWarsaw
+314,Ski Ostružná - Řetězárna,OSM,CZ,Olomoucký kraj,Ostružná,50.1915,17.0326,0,0,1,0,0.9,0.4,0,,832,928,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.191N17.033E880_Europe%2FWarsaw
+315,Kraslice - Saporo,OSM,CZ,Karlovarský kraj,U Kamenného potoka,50.3182,12.4977,0,0,1,0,0.9,0.9,0,,585,737,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.318N12.498E661_Europe%2FWarsaw
+316,Stok Klin,miejscowość,PL,Małopolskie,Klin,49.3185,20.1016,0,0,2,0,0.9,0.5,0,,919,1015,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.319N20.102E967_Europe%2FWarsaw
+317,Szklana Góra Ski,OSM,PL,Małopolskie,Na Potoku,49.8106,19.79,0,1,0,2,0.9,0.8,2,http://www.szklanagora.pl/,378,546,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.811N19.790E462_Europe%2FWarsaw
+318,Stok Český Jiřetín,miejscowość,CZ,Ústecký kraj,Český Jiřetín,50.7032,13.5429,0,0,4,0,2.1,0.6,0,,631,789,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.703N13.543E710_Europe%2FWarsaw
+319,Látky - Prašivá,OSM,SK,Banskobystrický kraj,Mláky,48.5963,19.6613,0,0,3,0,0.9,0.7,0,,939,1033,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.596N19.661E986_Europe%2FWarsaw
+320,Skiareál Filip,Overture,CZ,Liberecký kraj,Jelení kout,50.7287,15.253,0,0,2,0,0.9,0.4,1,http://www.lvfilip.cz,576,665,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.729N15.253E620_Europe%2FWarsaw
+321,Kompleks Wyciągów Narciarskich Górnik,Overture,PL,Dolnośląskie,Sokolec,50.6613,16.4611,0,0,5,0,0.9,0.5,0,http://nartyrzeczka.com/,735,849,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.661N16.461E792_Europe%2FWarsaw
+322,Stok Parník,miejscowość,CZ,Pardubický kraj,Parník,49.9075,16.4272,0,0,2,0,0.9,0.8,1,,400,551,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.907N16.427E475_Europe%2FWarsaw
+323,Stok Teplice nad Metují,miejscowość,CZ,Královéhradecký kraj,Teplice nad Metují,50.5895,16.1577,0,0,1,0,0.9,0.5,0,,505,623,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.590N16.158E564_Europe%2FWarsaw
+324,Stok Rzeczka,miejscowość,PL,Dolnośląskie,Rzeczka,50.676,16.4428,0,0,1,1,0.9,0.5,0,,611,724,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.676N16.443E667_Europe%2FWarsaw
+325,Ski Kladky,Overture,CZ,Olomoucký kraj,Ošíkov,49.6562,16.8261,0,0,2,0,0.9,0.7,0,http://www.lyzovanikladky.cz/,505,604,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.656N16.826E554_Europe%2FWarsaw
+326,Skiareál Hlinsko,Overture,CZ,Pardubický kraj,Kouty,49.7527,15.8998,0,0,3,1,0.9,0.4,0,,557,643,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.753N15.900E600_Europe%2FWarsaw
+327,Stok Kamenná Porúbka,miejscowość,SK,Žilinský kraj,Kamenná Porúbka,49.0246,19.5607,0,0,2,0,0.9,0.3,0,,758,884,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.025N19.561E821_Europe%2FWarsaw
+328,Ski Resort Luka Nad Jihlavou,Overture,CZ,Kraj Vysočina,Luka nad Jihlavou,49.3647,15.7076,0,1,1,0,0.9,0.6,0,https://www.skiluka.cz/,468,546,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.365N15.708E507_Europe%2FWarsaw
+329,Stok Dlouhoňovice,miejscowość,CZ,Pardubický kraj,Dlouhoňovice,50.0666,16.4362,0,0,1,0,0.9,0.6,0,,430,470,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.067N16.436E450_Europe%2FWarsaw
+330,CISOWA - stacja narciarska,OSM,PL,Śląskie,Stara Wieś,50.4522,19.7267,0,0,2,0,0.8,0.4,4,http://www.cisowa.pl/,351,411,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.452N19.727E381_Europe%2FWarsaw
+331,Makovica,OSM,SK,Prešovský kraj,Nižná Polianka,49.397,21.4004,0,0,1,0,0.8,0.8,0,http://www.makovica.sk/,383,563,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.397N21.400E473_Europe%2FWarsaw
+332,Stok Pogorzałki,miejscowość,PL,Małopolskie,Pogorzałki,49.8726,20.8992,0,0,2,0,0.8,0.4,3,,397,440,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.873N20.899E418_Europe%2FWarsaw
+333,Skiland Stará Myjava,OSM,SK,Trenčiansky kraj,"Stará Myjava, chaty",48.8202,17.6036,0,0,3,0,0.8,0.4,4,,475,554,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.820N17.604E514_Europe%2FWarsaw
+334,Lyžařský vlek Stráň Čistá Voda,OSM,CZ,Královéhradecký kraj,Čerstvá Voda,50.6877,15.5738,0,0,1,0,0.8,0.8,0,,669,807,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.688N15.574E738_Europe%2FWarsaw
+335,Stok Bystre,miejscowość,PL,Podkarpackie,Bystre,49.3128,22.2688,0,0,1,0,0.8,0.8,0,,481,702,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.313N22.269E591_Europe%2FWarsaw
+336,Ski park Liptovká Teplička,OSM,SK,Prešovský kraj,Liptovská Teplička,48.9751,20.0994,0,0,3,0,0.8,0.5,0,,874,968,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.975N20.099E921_Europe%2FWarsaw
+337,Witów-Ski,OSM,PL,Małopolskie,Witów,49.3201,19.8186,0,1,0,0,0.8,0.8,0,http://www.witow-ski.pl,832,974,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.320N19.819E903_Europe%2FWarsaw
+338,Luisino údolí,OSM,CZ,Královéhradecký kraj,Strážná hůra,50.6612,15.6321,0,0,2,0,0.8,0.5,0,www.levnevleky.cz,626,732,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.661N15.632E679_Europe%2FWarsaw
+339,"Ośrodek Narciarski ""Nart-Sport""",OSM,PL,Lubelskie,Rąblów,51.3054,22.0875,0,0,4,2,0.8,0.3,5,http://www.nartsport.pl/,156,194,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/51.305N22.087E175_Europe%2FWarsaw
+340,Lyžařský Areál Zborov,Overture,CZ,Olomoucký kraj,Zborov,49.9397,16.8359,0,0,2,0,0.8,0.4,0,http://www.skiareal-zborov.cz/,518,594,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.940N16.836E556_Europe%2FWarsaw
+341,Stok Rybnica Leśna,miejscowość,PL,Dolnośląskie,Rybnica Leśna,50.687,16.2768,0,0,4,0,0.8,0.4,1,,785,851,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.687N16.277E818_Europe%2FWarsaw
+342,SKI AREÁL KLÍNEK Předklášteří,Overture,CZ,Jihomoravský kraj,Předklášteří,49.3437,16.3998,0,0,1,0,0.8,0.5,0,http://www.vlekpredklasteri.cz,299,403,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.344N16.400E351_Europe%2FWarsaw
+343,Złoty Groń,OSM,PL,Śląskie,Pod Złotym Groniem,49.5688,18.9145,0,1,2,1,0.8,0.8,0,http://www.zlotygron.pl/,555,698,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.569N18.915E626_Europe%2FWarsaw
+344,Ski areál Dolní Dvůr,OSM,CZ,Královéhradecký kraj,Sluneční Stráň,50.6557,15.6554,0,0,3,1,0.8,0.3,0,http://www.skifamily.cz/,568,644,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.656N15.655E606_Europe%2FWarsaw
+345,Stok Visalaje,miejscowość,CZ,Moravskoslezský kraj,Visalaje,49.5162,18.53,0,0,1,1,0.8,0.4,0,,717,780,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.516N18.530E748_Europe%2FWarsaw
+346,Skipark Hraběšice,Overture,CZ,Olomoucký kraj,Hraběšice,49.9823,17.0815,0,0,1,1,0.8,0.6,0,http://www.skiparkhrabesice.cz/,530,667,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.982N17.081E598_Europe%2FWarsaw
+347,Stok Závada pod Čiernym vrchom,miejscowość,SK,Trenčiansky kraj,Závada pod Čiernym vrchom,48.8388,18.3412,0,0,1,0,0.8,0.8,0,,552,704,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.839N18.341E628_Europe%2FWarsaw
+348,Poniwiec,OSM,PL,Śląskie,Rastoki,49.6882,18.7856,0,1,1,0,0.8,0.8,0,http://poniwiec.pl/,603,828,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.688N18.786E715_Europe%2FWarsaw
+349,Stok Nová Ves nad Nisou,miejscowość,CZ,Liberecký kraj,Nová Ves nad Nisou,50.7212,15.2249,0,0,1,0,0.8,0.5,0,,638,717,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.721N15.225E677_Europe%2FWarsaw
+350,Wyciąg Narciarski U Pyrnicki,Overture,PL,Małopolskie,Poronin,49.3393,20.0137,0,0,1,0,0.8,0.8,1,https://upyrnicki.com/,757,903,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.339N20.014E830_Europe%2FWarsaw
+351,Malta Ski,Overture,PL,Wielkopolskie,Malta Wołkowyska,52.3994,16.9793,0,0,4,0,0.7,0.2,2,http://www.maltaski.pl/,58,80,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/52.399N16.979E69_Europe%2FWarsaw
+352,Lesko SKI,Overture,PL,Podkarpackie,Weremień,49.4447,22.3154,0,0,1,1,0.7,0.7,1,http://leskoski.pl,413,533,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.445N22.315E473_Europe%2FWarsaw
+353,Ski Areál Čerťák,Overture,CZ,Moravskoslezský kraj,Lesní mlýn,49.9978,17.3287,0,1,0,2,0.7,0.7,0,http://www.certak.cz,682,819,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.998N17.329E750_Europe%2FWarsaw
+354,Skiareál Potštát,Overture,CZ,Olomoucký kraj,Michalov,49.6289,17.6604,0,0,1,1,0.7,0.4,2,http://www.skipotstat.cz/,465,533,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.629N17.660E499_Europe%2FWarsaw
+355,Stok Ostravice,miejscowość,CZ,Moravskoslezský kraj,Ostravice,49.5305,18.39,0,0,1,1,0.7,0.4,1,,461,568,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.531N18.390E514_Europe%2FWarsaw
+356,Stok Klínové Boudy,miejscowość,CZ,Královéhradecký kraj,Klínové Boudy,50.6994,15.6491,0,0,5,0,1.8,0.7,0,,1070,1297,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.699N15.649E1183_Europe%2FWarsaw
+357,Stok Ochodnica,miejscowość,SK,Žilinský kraj,Ochodnica,49.3431,18.7966,0,0,1,0,0.7,0.7,0,,393,599,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.343N18.797E496_Europe%2FWarsaw
+358,Ski Armáda,Overture,CZ,Moravskoslezský kraj,Dolní Lomná,49.5421,18.6855,0,1,0,0,0.7,0.7,0,,484,670,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.542N18.686E577_Europe%2FWarsaw
+359,Lyžařský areál Světlý vrch,OSM,CZ,Liberecký kraj,Albrechtice v Jizerských horách,50.7625,15.2871,0,0,2,0,0.7,0.4,1,http://www.svetlyvrch.cz/,632,704,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.763N15.287E668_Europe%2FWarsaw
+360,Siglany,OSM,PL,Śląskie,Pasieki,49.6384,18.863,0,0,2,0,0.7,0.5,2,http://www.siglany.wisla.pl/,503,599,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.638N18.863E551_Europe%2FWarsaw
+361,Ski Javorovica,Overture,SK,Žilinský kraj,Liptovský Ján,49.0304,19.667,0,0,3,0,0.7,0.7,0,,671,935,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.030N19.667E803_Europe%2FWarsaw
+362,Stok Bobliwo,OSM,PL,Lubelskie,Górecko,50.901,23.0536,0,0,1,0,0.7,0.7,1,https://www.facebook.com/HotelGosciniecNaStoku,205,261,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.901N23.054E233_Europe%2FWarsaw
+363,Ski Mlynky Biele Vody,OSM,SK,Košický kraj,Biele vody,48.8658,20.3942,0,0,2,0,0.7,0.5,0,,790,880,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.866N20.394E835_Europe%2FWarsaw
+364,Ski Areál Mezihoří,Overture,CZ,Ústecký kraj,Mezihoří,50.5363,13.3647,0,0,2,0,0.7,0.4,0,,675,744,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.536N13.365E709_Europe%2FWarsaw
+365,Stok Štědrákova Lhota,miejscowość,CZ,Olomoucký kraj,Štědrákova Lhota,50.0273,16.8611,0,0,3,0,1.1,0.4,0,,555,699,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.027N16.861E627_Europe%2FWarsaw
+366,Ski areál Kvasejovice,Overture,CZ,Středočeský kraj,Matějov,49.5684,14.48,0,0,2,0,0.7,0.5,0,,498,569,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.568N14.480E533_Europe%2FWarsaw
+367,Lyžařský Vlek Pohoří u Malečova,Overture,CZ,Ústecký kraj,Pohoří,50.6218,14.1359,0,0,3,0,0.7,0.4,0,,460,551,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.622N14.136E505_Europe%2FWarsaw
+368,Ski Slopes Mrakotin,Overture,CZ,Kraj Vysočina,Mrákotín,49.185,15.3829,0,0,2,0,0.7,0.4,0,,538,588,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.185N15.383E563_Europe%2FWarsaw
+369,Ski areál Janova hora,OSM,CZ,Liberecký kraj,Vítkovice,50.6958,15.5346,0,0,2,1,0.7,0.4,1,,641,767,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.696N15.535E704_Europe%2FWarsaw
+370,Ski areál Chmelná,OSM,CZ,Jihočeský kraj,Vinná,48.9301,14.2759,0,0,0,1,0.7,0.4,0,http://www.skiklubchmelna.cz/,555,608,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.930N14.276E581_Europe%2FWarsaw
+371,Ski Lucifer,Overture,CZ,Liberecký kraj,Josefův Důl,50.791,15.2141,0,0,3,0,0.8,0.5,0,,611,739,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.791N15.214E675_Europe%2FWarsaw
+372,Panorama SKI Karpatka,Overture,PL,Dolnośląskie,Płóczki,50.7806,15.7511,0,0,3,2,0.6,0.3,0,http://www.karpacz-ski.pl/,598,687,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.781N15.751E642_Europe%2FWarsaw
+373,Dębowiec Bielsko Biała. Stacja Narciarska,Overture,PL,Śląskie,Dębowiec,49.7837,19.0158,0,1,0,1,0.6,0.6,1,,417,522,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.784N19.016E469_Europe%2FWarsaw
+374,SKI Obidová,Overture,CZ,Moravskoslezský kraj,Zlatník,49.5321,18.4979,0,0,2,0,0.6,0.3,0,http://obidova.cz/,650,750,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.532N18.498E700_Europe%2FWarsaw
+375,"Ośrodek Wypoczynkowy i Stacja Narciarska ""Pod Starym Groniem”",Overture,PL,Śląskie,Malina,49.7168,18.92,0,0,1,0,0.6,0.6,0,http://www.starygron.com/,417,558,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.717N18.920E487_Europe%2FWarsaw
+376,Stok Wisła,miejscowość,PL,Śląskie,Wisła,49.6543,18.874,0,0,2,0,0.6,0.5,0,,459,551,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.654N18.874E505_Europe%2FWarsaw
+377,Stok Slezský Kočov,miejscowość,CZ,Moravskoslezský kraj,Slezský Kočov,49.9797,17.4455,0,0,1,0,0.6,0.6,0,,551,646,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.980N17.445E598_Europe%2FWarsaw
+378,Stok Guntramovice,miejscowość,CZ,Moravskoslezský kraj,Guntramovice,49.7921,17.5597,0,0,1,0,0.6,0.6,0,,585,702,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.792N17.560E643_Europe%2FWarsaw
+379,Stok Tošovice,miejscowość,CZ,Moravskoslezský kraj,Tošovice,49.6929,17.8419,0,0,5,0,0.6,0.3,0,,390,438,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.693N17.842E414_Europe%2FWarsaw
+380,Lyžařský areál Němčičky u Břeclavi,OSM,CZ,Jihomoravský kraj,Němčičky,48.93,16.8338,0,0,1,1,0.6,0.3,0,,196,248,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.930N16.834E222_Europe%2FWarsaw
+381,Stok Stříbrnice,miejscowość,CZ,Olomoucký kraj,Stříbrnice,50.18,16.892,0,0,2,0,1.0,0.6,0,,688,892,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.180N16.892E790_Europe%2FWarsaw
+382,Stok Kežmarok,miejscowość,SK,Prešovský kraj,Kežmarok,49.1451,20.4381,0,0,3,0,0.6,0.3,0,,656,705,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.145N20.438E680_Europe%2FWarsaw
+383,Debrník,OSM,CZ,Plzeňský kraj,Debrník,49.1279,13.2359,0,0,1,0,0.6,0.6,0,,806,900,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.128N13.236E853_Europe%2FWarsaw
+384,Ski Kvilda,Overture,CZ,Jihočeský kraj,Kvilda,49.0161,13.5773,0,0,3,1,0.6,0.3,0,http://www.skikvilda.cz/,1045,1090,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.016N13.577E1067_Europe%2FWarsaw
+385,Stok Pohronská Polhora (Pohronská Polhora) 1,miejscowość,SK,Banskobystrický kraj,Pohronská Polhora,48.7133,19.857,0,0,1,0,0.6,0.6,0,,611,825,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.713N19.857E718_Europe%2FWarsaw
+386,Skiareál Šerlišský Mlýn,Overture,CZ,Královéhradecký kraj,Zieleniec,50.3253,16.3691,0,0,1,0,0.6,0.6,0,http://www.skidestne.cz/,873,967,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.325N16.369E920_Europe%2FWarsaw
+387,SKIAREÁL Horní Albeřice,Overture,CZ,Královéhradecký kraj,Horní Albeřice,50.6928,15.8429,0,0,1,0,0.6,0.6,0,,750,854,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.693N15.843E802_Europe%2FWarsaw
+388,Stok Ruczaj,miejscowość,PL,Dolnośląskie,Ruczaj,50.7944,15.5005,0,0,2,0,0.6,0.6,0,,1144,1272,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.794N15.501E1208_Europe%2FWarsaw
+389,Mezivodi SKI,Overture,CZ,Moravskoslezský kraj,Salajka,49.4243,18.4029,0,0,2,0,0.6,0.5,0,https://skimezivodi.cz,618,736,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.424N18.403E677_Europe%2FWarsaw
+390,Ski areál Hlubočky,Overture,CZ,Olomoucký kraj,Hlubočky,49.6269,17.4081,0,0,3,0,0.6,0.5,1,http://skiarealhlubocky.cz/kontakt/,293,367,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.627N17.408E330_Europe%2FWarsaw
+391,Wyciag Gubalowka,Overture,PL,Małopolskie,Gubałówka,49.3076,19.9368,0,0,4,0,0.6,0.3,0,http://www.nagubalowce.pl/,1052,1115,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.308N19.937E1083_Europe%2FWarsaw
+392,SKI BRODOK,Overture,SK,Košický kraj,Poráč,48.8688,20.7303,0,0,1,0,0.6,0.6,0,,680,793,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.869N20.730E736_Europe%2FWarsaw
+393,Stok Bialoně,miejscowość,CZ,Moravskoslezský kraj,Bialoně,49.5546,18.8367,0,0,3,1,0.6,0.5,1,,448,557,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.555N18.837E502_Europe%2FWarsaw
+394,Stok Lachy,miejscowość,PL,Małopolskie,Lachy,49.3639,20.0363,0,0,1,0,0.6,0.6,1,,790,908,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.364N20.036E849_Europe%2FWarsaw
+395,Stok Podgórze,miejscowość,PL,Świętokrzyskie,Podgórze,50.9342,20.9377,0,0,2,1,0.6,0.6,0,,302,391,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.934N20.938E346_Europe%2FWarsaw
+396,Wyciągi Narciarskie w Gogołowie Gogołów-Narty.pl,Overture,PL,Podkarpackie,Dział,49.8387,21.5228,0,0,3,0,0.6,0.5,2,http://www.gogolow-narty.pl/,354,447,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.839N21.523E400_Europe%2FWarsaw
+397,Toko Land,Overture,PL,Małopolskie,Tatary,49.3515,19.9949,0,0,2,0,0.6,0.4,0,http://www.toko-land.wczasywpolsce.pl/,737,851,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.352N19.995E794_Europe%2FWarsaw
+398,Stok Palkovice,miejscowość,CZ,Moravskoslezský kraj,Palkovice,49.6252,18.3156,0,0,2,0,0.6,0.4,2,,342,445,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.625N18.316E393_Europe%2FWarsaw
+399,Stok Lopušná,miejscowość,SK,Žilinský kraj,Lopušná,49.2743,18.8144,0,0,2,0,0.6,0.6,0,,546,636,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.274N18.814E591_Europe%2FWarsaw
+400,Ski Areál Opálená,Overture,CZ,Moravskoslezský kraj,Stanovec,49.5543,18.315,0,0,2,1,0.6,0.4,2,http://www.areal-opalena.cz/,557,662,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.554N18.315E609_Europe%2FWarsaw
+401,Vlek Černá Voda,Overture,CZ,Královéhradecký kraj,Mostowice,50.2445,16.4925,0,0,1,0,0.6,0.6,1,https://www.penzioncernavoda.cz/,702,801,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.245N16.492E751_Europe%2FWarsaw
+402,Stok Konská,miejscowość,SK,Žilinský kraj,Konská,49.1253,19.7317,0,0,2,0,0.6,0.5,0,,795,904,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.125N19.732E849_Europe%2FWarsaw
+403,Stok Loučná pod Klínovcem,miejscowość,CZ,Ústecký kraj,Loučná pod Klínovcem,50.4181,12.9852,0,0,2,0,0.6,0.4,0,,863,933,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.418N12.985E898_Europe%2FWarsaw
+404,Vlek Vraclávek,Overture,CZ,Moravskoslezský kraj,Hošťálkovy,50.1239,17.5437,0,0,1,0,0.5,0.5,0,http://www.vlek-vraclavek.cz/,503,626,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.124N17.544E564_Europe%2FWarsaw
+405,Stok Morávka,miejscowość,CZ,Moravskoslezský kraj,Morávka,49.5902,18.5189,0,0,1,0,0.5,0.5,0,,508,651,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.590N18.519E579_Europe%2FWarsaw
+406,Stok Temný Důl,miejscowość,CZ,Královéhradecký kraj,Temný Důl,50.6815,15.782,0,0,1,0,0.5,0.5,0,,677,752,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.681N15.782E714_Europe%2FWarsaw
+407,Lyžařský Areál Skalka,Overture,CZ,Moravskoslezský kraj,Vřesina,49.8169,18.1385,0,0,2,2,0.5,0.2,2,http://skalkaostrava.com/,250,301,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.817N18.139E275_Europe%2FWarsaw
+408,Ski Resort Mezibori,Overture,CZ,Ústecký kraj,Meziboří,50.6279,13.5927,0,0,1,0,0.5,0.5,0,,573,701,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.628N13.593E637_Europe%2FWarsaw
+409,Stok Przegibek,miejscowość,PL,Śląskie,Przegibek,49.4196,19.045,0,0,1,0,0.5,0.3,2,,988,1018,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.420N19.045E1003_Europe%2FWarsaw
+410,Ski Areál Tj Radegast,Overture,CZ,Moravskoslezský kraj,Zlatník,49.5335,18.5154,0,0,1,0,0.5,0.5,0,https://www.visalaje.cz,675,786,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.533N18.515E730_Europe%2FWarsaw
+411,Lázeňský vrch,Overture,CZ,Olomoucký kraj,Lipová-lázně,50.2242,17.141,0,0,2,0,0.5,0.4,0,http://www.lazenskyvrch.cz/,502,600,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.224N17.141E551_Europe%2FWarsaw
+412,Stok Štós,miejscowość,SK,Košický kraj,Štós,48.7049,20.7982,0,0,1,0,0.5,0.5,0,,431,581,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.705N20.798E506_Europe%2FWarsaw
+413,Stok Vaculov,miejscowość,CZ,Zlínský kraj,Vaculov,49.3743,18.0962,0,0,1,0,0.5,0.5,0,,787,819,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.374N18.096E803_Europe%2FWarsaw
+414,Stok Węgier,miejscowość,PL,Małopolskie,Węgier,49.5366,20.0079,0,0,1,0,0.5,0.5,0,,726,793,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.537N20.008E759_Europe%2FWarsaw
+415,Wyciąg narciarski Zadział,Overture,PL,Małopolskie,Robów,49.5026,20.0325,0,0,1,0,0.5,0.5,0,https://nowytarg-zadzial.webcamera.pl/,640,714,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.503N20.032E677_Europe%2FWarsaw
+416,Stok Jacnia,miejscowość,PL,Lubelskie,Jacnia,50.5738,23.1842,0,0,2,1,0.5,0.5,0,,254,311,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.574N23.184E282_Europe%2FWarsaw
+417,Stok Niżny Koniec,miejscowość,PL,Małopolskie,Niżny Koniec,49.5053,21.2165,0,0,1,0,0.5,0.5,0,,457,515,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.505N21.216E486_Europe%2FWarsaw
+418,Stacja Narciarska w Kamiannej KAMIANNASKI,Overture,PL,Małopolskie,Kamianna,49.522,20.9318,0,0,3,0,0.5,0.4,1,http://kamiannaski.pl/,575,651,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.522N20.932E613_Europe%2FWarsaw
+419,Cieniawa-Ski,Overture,PL,Małopolskie,Za Górą,49.621,20.826,0,0,2,0,0.5,0.5,0,http://www.cieniawa-ski.pl/,445,541,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.621N20.826E493_Europe%2FWarsaw
+420,Kokuszka. ski station,Overture,PL,Małopolskie,Smydy,49.4571,20.7105,0,0,1,0,0.5,0.5,0,,421,553,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.457N20.710E487_Europe%2FWarsaw
+421,Pradědova aréna,OSM,CZ,Moravskoslezský kraj,Karlova Studánka,50.0771,17.3118,0,0,1,0,0.5,0.5,0,http://www.pradedovaarena.cz/,783,884,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.077N17.312E833_Europe%2FWarsaw
+422,Stok Kusikowa,miejscowość,PL,Małopolskie,Kusikowa,49.7312,19.8195,0,0,1,1,0.5,0.5,0,,504,626,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.731N19.820E565_Europe%2FWarsaw
+423,Stok Korolówka,miejscowość,PL,Małopolskie,Korolówka,49.781,19.3173,0,0,1,0,0.5,0.5,1,,650,732,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.781N19.317E691_Europe%2FWarsaw
+424,Ski Areál Sobotín,Overture,CZ,Olomoucký kraj,Sobotín,50.0151,17.0788,0,0,2,2,0.5,0.3,0,,424,486,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.015N17.079E455_Europe%2FWarsaw
+425,Stok Horný Vadičov,miejscowość,SK,Žilinský kraj,Horný Vadičov,49.2841,18.898,0,0,2,1,0.5,0.5,0,,542,634,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.284N18.898E588_Europe%2FWarsaw
+426,Lyžařský areál Vernířovice,OSM,CZ,Olomoucký kraj,Vernířovice,50.0286,17.1284,0,0,1,0,0.5,0.5,0,http://www.vernirovice.webz.cz/,508,608,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.029N17.128E558_Europe%2FWarsaw
+427,Stok Nová Lhota,miejscowość,CZ,Jihomoravský kraj,Nová Lhota,48.852,17.6033,0,0,1,0,0.5,0.5,1,,596,684,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.852N17.603E640_Europe%2FWarsaw
+428,Ski resort Troják,Overture,CZ,Zlínský kraj,V Selcoch,49.3552,17.8114,0,0,2,0,1.0,0.5,0,http://www.trojak.cz/,509,592,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.355N17.811E550_Europe%2FWarsaw
+429,SKI areál Mariánská Hora,Overture,CZ,Liberecký kraj,Mariánská Hora,50.7704,15.2793,0,0,1,0,0.5,0.5,0,,680,735,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.770N15.279E707_Europe%2FWarsaw
+430,Stok Chvatimech,miejscowość,SK,Banskobystrický kraj,Chvatimech,48.7815,19.5449,0,0,1,0,0.5,0.5,0,,538,622,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.782N19.545E580_Europe%2FWarsaw
+431,SKI Libín,Overture,CZ,Jihočeský kraj,"Libínské Sedlo, Perlovice a Volovice",48.9734,13.9905,0,0,2,1,0.5,0.2,2,http://www.skilibin.cz/,854,896,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.973N13.991E875_Europe%2FWarsaw
+432,skipark Kálnica,Overture,SK,Trenčiansky kraj,Kálnica,48.7536,17.9351,0,0,1,0,0.5,0.5,2,http://www.skiparkkalnica.sk/,249,345,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.754N17.935E297_Europe%2FWarsaw
+433,Góra Czterech Wiatrów G4W,OSM,PL,Warmińsko-Mazurskie,Miejski Las,53.8573,21.3288,0,0,2,0,0.5,0.2,0,http://g4w.pl/,129,167,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/53.857N21.329E148_Europe%2FWarsaw
+434,Stok Frymburk,miejscowość,CZ,Jihočeský kraj,Frymburk,48.6591,14.1754,0,0,2,2,0.5,0.5,0,,722,839,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.659N14.175E780_Europe%2FWarsaw
+435,Stok Frýdlant,miejscowość,CZ,Liberecký kraj,Frýdlant,50.9153,15.0729,0,0,1,0,0.5,0.5,0,,312,378,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.915N15.073E345_Europe%2FWarsaw
+436,Stok Františkov (Františkov) 1,miejscowość,CZ,Liberecký kraj,Františkov,50.7226,15.4913,0,0,1,1,0.5,0.5,0,,776,878,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.723N15.491E827_Europe%2FWarsaw
+437,Stok Kamieniec,miejscowość,PL,Dolnośląskie,Kamieniec,50.8927,15.3363,0,0,2,0,0.5,0.5,0,,591,1024,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.893N15.336E807_Europe%2FWarsaw
+438,Stok Vitálišovce,miejscowość,SK,Žilinský kraj,Vitálišovce,49.0886,19.6458,0,0,1,0,0.5,0.5,0,,637,740,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.089N19.646E688_Europe%2FWarsaw
+439,Stok Radiměř,miejscowość,CZ,Pardubický kraj,Radiměř,49.7016,16.3839,0,0,1,0,0.5,0.5,0,,556,635,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.702N16.384E595_Europe%2FWarsaw
+440,Stok Vysoká,miejscowość,CZ,Kraj Vysočina,Vysoká,49.5636,15.6321,0,0,1,0,0.5,0.5,0,,512,580,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.564N15.632E546_Europe%2FWarsaw
+441,Lyžařský areál Čeřínek,Overture,CZ,Kraj Vysočina,Hutě,49.3737,15.4308,0,0,2,0,0.5,0.5,1,http://www.skicerinek.cz/,669,757,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.374N15.431E713_Europe%2FWarsaw
+442,Ski Kocourov,Overture,CZ,Plzeňský kraj,Kocourov,49.3605,13.3909,0,0,1,0,0.5,0.5,1,http://www.skikocourov.cz/,489,596,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.361N13.391E542_Europe%2FWarsaw
+443,Stok Hodonín,miejscowość,CZ,Jihomoravský kraj,Hodonín,49.5096,16.4054,0,0,2,0,0.5,0.5,0,,512,610,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.510N16.405E561_Europe%2FWarsaw
+444,Stok Strání,miejscowość,CZ,Zlínský kraj,Strání,48.8903,17.7013,0,0,1,0,0.5,0.5,0,,438,538,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.890N17.701E488_Europe%2FWarsaw
+445,Pierścienica – Kielce,OSM,PL,Świętokrzyskie,Stadion,50.8404,20.6025,0,0,2,1,0.5,0.5,1,,301,354,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.840N20.602E327_Europe%2FWarsaw
+446,Kačenčina sjezdovka,OSM,CZ,Královéhradecký kraj,Olešnice v Orlických horách,50.3712,16.336,0,0,2,0,0.5,0.3,0,,670,732,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.371N16.336E701_Europe%2FWarsaw
+447,Stok Podhradie,miejscowość,SK,Trenčiansky kraj,Podhradie,48.6618,18.6287,0,0,2,0,0.5,0.5,0,,595,756,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.662N18.629E675_Europe%2FWarsaw
+448,Gubałówka,OSM,PL,Zachodniopomorskie,Osiedle Gubałówka,53.4859,14.5231,0,0,1,0,0.5,0.3,0,,96,107,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/53.486N14.523E101_Europe%2FWarsaw
+449,Kompleks Narciarski Biały Krzyż,OSM,PL,Śląskie,Biały Krzyż,49.6666,18.9612,0,0,3,0,0.5,0.3,2,https://youtube.com/@kompleksbialykrzyz,882,925,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.667N18.961E903_Europe%2FWarsaw
+450,SKI centrum Demänová,OSM,SK,Žilinský kraj,Demänová,49.0528,19.5848,0,0,2,0,0.5,0.5,0,,641,687,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.053N19.585E664_Europe%2FWarsaw
+451,Ski Látky,OSM,SK,Banskobystrický kraj,Paseky,48.5857,19.6389,0,0,2,0,0.5,0.4,0,,838,907,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.586N19.639E872_Europe%2FWarsaw
+452,Wyciągi Wojtek,OSM,PL,Małopolskie,Madziarowa,49.6162,19.5124,0,0,2,0,0.5,0.3,1,,657,736,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.616N19.512E696_Europe%2FWarsaw
+453,Wyciągi Baca,OSM,PL,Małopolskie,Barańcowa,49.6168,19.5142,0,0,2,0,0.5,0.4,1,,653,735,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.617N19.514E694_Europe%2FWarsaw
+454,Stok narciarski w Stobiernej,OSM,PL,Podkarpackie,Stobierna,50.0301,21.495,0,0,1,0,0.5,0.3,0,,269,300,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.030N21.495E284_Europe%2FWarsaw
+455,Ski centrum Dedinky,OSM,SK,Košický kraj,Dedinky,48.8647,20.3893,0,1,1,0,0.5,0.5,0,,804,1059,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.865N20.389E931_Europe%2FWarsaw
+456,Aldrov - Jizerka,OSM,CZ,Liberecký kraj,Vítkovice,50.6822,15.5302,0,0,1,0,0.5,0.5,0,http://www.skialdrov.cz/,593,672,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.682N15.530E632_Europe%2FWarsaw
+457,Skiareal ŠANOV,Overture,CZ,Pardubický kraj,Šanov,50.0467,16.7607,0,0,2,0,0.5,0.5,0,http://skiarealsanov.cz/,592,705,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.047N16.761E648_Europe%2FWarsaw
+458,Bedřichovka - rekreační areál,Overture,CZ,Královéhradecký kraj,Lasówka,50.2969,16.4379,0,0,1,0,0.5,0.5,0,http://www.bedrichovka.cz/,742,848,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.297N16.438E795_Europe%2FWarsaw
+459,Żółwik,OSM,PL,Dolnośląskie,Karpacz Górny,50.78,15.7281,0,1,1,4,0.5,0.3,1,https://www.karpacz.pl/zolwik-pl/l,774,829,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.780N15.728E801_Europe%2FWarsaw
+460,Lyžařský areál Svah Zlín,OSM,CZ,Zlínský kraj,Lazy,49.2173,17.6676,0,0,1,2,0.5,0.2,0,http://www.svahzlin.cz,285,342,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.217N17.668E313_Europe%2FWarsaw
+461,Ski areál Šacberk,OSM,CZ,Kraj Vysočina,Zborná,49.4364,15.5799,0,0,1,1,0.5,0.4,4,https://www.sacberk.cz/,541,610,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.436N15.580E575_Europe%2FWarsaw
+462,Stok Bieńkowski Wierch,miejscowość,PL,Małopolskie,Bieńkowski Wierch,49.3404,20.0856,0,0,1,0,0.4,0.4,0,,897,949,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.340N20.086E923_Europe%2FWarsaw
+463,Stacja Narciarska u Steni,Overture,PL,Małopolskie,Fiskowa Dolina,49.3453,20.0687,0,0,1,0,0.4,0.4,0,,912,980,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.345N20.069E946_Europe%2FWarsaw
+464,Ski lift Czerwienneski,Overture,PL,Małopolskie,Pałki,49.3818,19.9383,0,0,1,0,0.4,0.4,1,http://www.czerwienneski.pl/,795,882,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.382N19.938E838_Europe%2FWarsaw
+465,U ŻURA - wyciągi narciarskie,Overture,PL,Małopolskie,Żur,49.5804,19.9134,0,0,1,1,0.4,0.3,1,http://www.chabowka.com/,496,539,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.580N19.913E517_Europe%2FWarsaw
+466,Stok Jarek,miejscowość,PL,Małopolskie,Jarek,49.4484,20.4351,0,0,1,0,0.4,0.4,1,,425,513,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.448N20.435E469_Europe%2FWarsaw
+467,Ski areál Bavorák,OSM,CZ,Liberecký kraj,Kořenov,50.7605,15.3625,0,0,1,0,0.4,0.4,1,,765,816,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.761N15.363E790_Europe%2FWarsaw
+468,Skiareál Mýtiny,OSM,CZ,Liberecký kraj,Údolí naděje,50.7704,15.387,0,0,1,0,0.4,0.4,0,,633,716,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.770N15.387E674_Europe%2FWarsaw
+469,Lyžařský vlek Křemežské louky,OSM,CZ,Jihočeský kraj,Krasetín,48.8865,14.2976,0,0,1,0,0.4,0.4,0,,611,678,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.886N14.298E644_Europe%2FWarsaw
+470,Stok Kalatówki,miejscowość,PL,Małopolskie,Kalatówki,49.2577,19.9638,0,0,1,0,0.4,0.4,0,,1201,1291,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.258N19.964E1246_Europe%2FWarsaw
+471,Ski Areal Stará Ves,Overture,CZ,Moravskoslezský kraj,Žďárský Potok,49.9708,17.2261,0,0,2,0,0.4,0.4,0,http://www.severkajeseniky.cz/skiareal.html,680,763,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.971N17.226E721_Europe%2FWarsaw
+472,Stok Františkov (Františkov) 2,miejscowość,CZ,Olomoucký kraj,Františkov,50.1323,17.0158,0,0,1,0,0.4,0.4,0,,553,640,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.132N17.016E596_Europe%2FWarsaw
+473,Ski Areal Nella,Overture,CZ,Královéhradecký kraj,Bartošovice v Orlických horách,50.1607,16.5513,0,0,1,0,0.4,0.4,0,http://www.skibartosovice.cz/,575,637,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.161N16.551E606_Europe%2FWarsaw
+474,Stok Rokytnice v Orlických horách,miejscowość,CZ,Královéhradecký kraj,Rokytnice v Orlických horách,50.1674,16.4719,0,0,1,0,0.4,0.4,0,,569,625,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.167N16.472E597_Europe%2FWarsaw
+475,Ski areál Na Špičáku,Overture,CZ,Královéhradecký kraj,Dříš,50.3057,16.3419,0,0,1,0,0.4,0.4,0,,652,730,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.306N16.342E691_Europe%2FWarsaw
+476,Stok Jedlová v Orlických horách,miejscowość,CZ,Královéhradecký kraj,Jedlová v Orlických horách,50.2904,16.3498,0,0,1,1,0.4,0.4,1,,610,671,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.290N16.350E640_Europe%2FWarsaw
+477,Stok Karlštejn,miejscowość,CZ,Kraj Vysočina,Karlštejn,49.714,16.0544,0,0,1,0,0.4,0.4,0,,670,749,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.714N16.054E709_Europe%2FWarsaw
+478,Lyžařský vlek OVAZ Výprachtice,Overture,CZ,Pardubický kraj,Čenkovice,50.0,16.672,0,0,2,0,0.4,0.4,0,https://www.ski-boardschool.cz/,707,769,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.000N16.672E738_Europe%2FWarsaw
+479,Stok Čenkovice,miejscowość,CZ,Pardubický kraj,Čenkovice,50.0068,16.6852,0,0,1,0,0.4,0.4,0,,718,791,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.007N16.685E754_Europe%2FWarsaw
+480,Skiareál Radvanice,Overture,CZ,Královéhradecký kraj,Radvanice,50.5677,16.0412,0,0,1,0,0.4,0.4,0,http://www.vlekradvanice.cz/,577,662,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.568N16.041E619_Europe%2FWarsaw
+481,Stok Wilcza Poręba,miejscowość,PL,Dolnośląskie,Wilcza Poręba,50.7692,15.7642,0,0,1,1,0.4,0.4,0,,612,656,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.769N15.764E634_Europe%2FWarsaw
+482,Stacja Narciarska Nowy Gierałtów,Overture,PL,Dolnośląskie,Nowy Gierałtów,50.2978,16.9684,0,0,1,0,0.4,0.4,0,http://www.wild-cat.pl/,630,725,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.298N16.968E677_Europe%2FWarsaw
+483,Stok Světlá,miejscowość,CZ,Zlínský kraj,Světlá,49.3481,18.362,0,0,1,0,0.4,0.4,0,,621,721,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.348N18.362E671_Europe%2FWarsaw
+484,Skiareál Hluboká,Overture,CZ,Pardubický kraj,Hluboká,49.7888,15.7879,0,0,1,1,0.4,0.4,1,http://skihluboka.cz/,522,578,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.789N15.788E550_Europe%2FWarsaw
+485,Stok Zděchov,miejscowość,CZ,Zlínský kraj,Zděchov,49.2583,18.072,0,0,1,0,0.4,0.4,0,,525,584,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.258N18.072E554_Europe%2FWarsaw
+486,Stok Amerika,miejscowość,CZ,Královéhradecký kraj,Amerika,50.4091,16.1929,0,0,1,0,0.4,0.4,0,,492,560,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.409N16.193E526_Europe%2FWarsaw
+487,Stok Břestové,miejscowość,CZ,Moravskoslezský kraj,Břestové,49.465,18.3417,0,0,1,1,0.4,0.3,2,,664,738,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.465N18.342E701_Europe%2FWarsaw
+488,Stok Bystrička,miejscowość,SK,Žilinský kraj,Bystrička,49.0525,18.8655,0,0,1,0,0.4,0.4,0,,567,668,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.053N18.866E617_Europe%2FWarsaw
+489,Ski Rusava,Overture,CZ,Zlínský kraj,Rusava,49.3452,17.6915,0,0,1,0,0.4,0.4,0,http://www.rusavaski.cz,382,456,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.345N17.692E419_Europe%2FWarsaw
+490,Stok Podkopná Lhota,miejscowość,CZ,Zlínský kraj,Podkopná Lhota,49.3174,17.8562,0,0,1,0,0.4,0.4,0,,448,513,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.317N17.856E480_Europe%2FWarsaw
+491,Ski Areal Bystre,Overture,CZ,Pardubický kraj,Hamry,49.641,16.372,0,0,1,0,0.4,0.4,1,http://skibystre.cz/,529,607,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.641N16.372E568_Europe%2FWarsaw
+492,Stok Osvětimany,miejscowość,CZ,Zlínský kraj,Osvětimany,49.0682,17.2545,0,0,3,0,0.4,0.4,0,,293,377,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.068N17.255E335_Europe%2FWarsaw
+493,Skipark Filipov,Overture,CZ,Jihomoravský kraj,Javorník,48.8502,17.5406,0,0,2,1,0.4,0.4,0,https://www.skiparkfilipov.cz/,347,440,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.850N17.541E393_Europe%2FWarsaw
+494,Ski resort Křemešník,Overture,CZ,Kraj Vysočina,Křemešník,49.4019,15.3213,0,0,1,0,0.4,0.4,1,https://www.skikremesnik.cz/,721,765,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.402N15.321E743_Europe%2FWarsaw
+495,Lyžařský areál Brtnice,Overture,CZ,Kraj Vysočina,Brtnice,49.3046,15.6615,0,0,1,0,0.4,0.4,0,,556,612,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.305N15.662E584_Europe%2FWarsaw
+496,Stok Tisá,miejscowość,CZ,Ústecký kraj,Tisá,50.7764,14.0302,0,0,1,0,0.4,0.4,0,,525,576,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.776N14.030E550_Europe%2FWarsaw
+497,Stok Prácheň,miejscowość,CZ,Liberecký kraj,Prácheň,50.7684,14.4996,0,0,1,0,0.4,0.4,0,,501,576,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.768N14.500E538_Europe%2FWarsaw
+498,Stok Zbraslav,miejscowość,CZ,Jihomoravský kraj,Zbraslav,49.2253,16.3108,0,0,2,0,0.4,0.2,0,,393,431,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.225N16.311E412_Europe%2FWarsaw
+499,Lyžiarske stredisko Strelníky,Overture,SK,Banskobystrický kraj,Strelníky,48.716,19.4049,0,0,2,0,0.4,0.4,0,,690,761,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.716N19.405E725_Europe%2FWarsaw
+500,Stok Horná Lehota,miejscowość,SK,Banskobystrický kraj,Horná Lehota,48.8409,19.5562,0,0,1,0,0.4,0.4,0,,574,623,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.841N19.556E598_Europe%2FWarsaw
+501,Stok Podskole,miejscowość,PL,Śląskie,Podskole,49.7392,18.9981,0,0,1,0,0.4,0.4,0,,1042,1114,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.739N18.998E1078_Europe%2FWarsaw
+502,Stok Kolonie,miejscowość,CZ,Ústecký kraj,Kolonie,50.6272,13.3845,0,0,1,0,0.4,0.4,0,,547,605,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.627N13.384E576_Europe%2FWarsaw
+503,Stok Šukačka,miejscowość,CZ,Plzeňský kraj,Šukačka,49.2239,13.2671,0,0,1,0,0.4,0.4,0,,884,957,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.224N13.267E920_Europe%2FWarsaw
+504,Stok Sruby,miejscowość,CZ,Plzeňský kraj,Sruby,49.1711,13.2268,0,0,2,0,0.4,0.3,0,,950,995,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.171N13.227E972_Europe%2FWarsaw
+505,Stok Přimda,miejscowość,CZ,Plzeňský kraj,Přimda,49.6826,12.6713,0,0,2,0,0.4,0.4,0,,660,810,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.683N12.671E735_Europe%2FWarsaw
+506,Stok Heľpa,miejscowość,SK,Banskobystrický kraj,Heľpa,48.8725,19.9715,0,0,1,0,0.4,0.4,0,,744,812,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.873N19.971E778_Europe%2FWarsaw
+507,Ski Centrum Ziar-Dolinky,Overture,SK,Žilinský kraj,Žiar,49.134,19.6814,0,0,1,0,0.4,0.4,0,http://www.ziardolinky.sk/,806,878,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.134N19.681E842_Europe%2FWarsaw
+508,Stok Witów,miejscowość,PL,Małopolskie,Witów,49.3329,19.8214,0,0,2,0,0.4,0.3,0,,818,862,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.333N19.821E840_Europe%2FWarsaw
+509,Stok Šoltýska,miejscowość,SK,Banskobystrický kraj,Šoltýska,48.5852,19.7571,0,0,1,0,0.4,0.4,0,,658,768,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.585N19.757E713_Europe%2FWarsaw
+510,Stok Línia,miejscowość,SK,Banskobystrický kraj,Línia,48.5949,19.7305,0,0,1,0,0.4,0.4,0,,648,745,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.595N19.730E696_Europe%2FWarsaw
+511,Stok Pohronská Polhora (Pohronská Polhora) 2,miejscowość,SK,Banskobystrický kraj,Pohronská Polhora,48.753,19.8503,0,0,1,0,0.4,0.4,0,,785,884,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.753N19.850E834_Europe%2FWarsaw
+512,SławicSki Raj,OSM,PL,Małopolskie,Rzeczyska,50.3145,20.0875,0,0,2,0,0.4,0.4,1,,274,334,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.315N20.087E304_Europe%2FWarsaw
+513,Górka Środulska,OSM,PL,Śląskie,Środula,50.2918,19.1675,0,0,3,0,0.4,0.3,1,,272,287,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.292N19.168E279_Europe%2FWarsaw
+514,Tumlin Sport Ski,OSM,PL,Świętokrzyskie,Tumlin-Podgród,50.9581,20.5663,0,0,1,0,0.4,0.4,0,,299,375,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.958N20.566E337_Europe%2FWarsaw
+515,Telegraf Kielce,OSM,PL,Świętokrzyskie,Pod Telegrafem,50.8402,20.6417,0,0,2,0,0.4,0.4,1,,315,395,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.840N20.642E355_Europe%2FWarsaw
+516,Nálepkovo - Krečno,OSM,SK,Košický kraj,Nálepkovo,48.8349,20.6199,0,0,1,0,0.4,0.4,0,http://www.nalepkovo.sk/lyziarsky-vlek-krecno.php,527,629,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.835N20.620E578_Europe%2FWarsaw
+517,Skiareál Hartman,OSM,CZ,Královéhradecký kraj,Olešnice v Orlických horách,50.3777,16.3149,0,0,1,0,0.4,0.4,0,http://www.skihartman.cz/,626,708,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.378N16.315E667_Europe%2FWarsaw
+518,Ośrodek narciarski „Za Groniem”,OSM,PL,Śląskie,Barania,49.5971,19.0807,0,0,1,0,0.4,0.4,1,,570,652,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.597N19.081E611_Europe%2FWarsaw
+519,Športcentrum Oščadnica,OSM,SK,Žilinský kraj,Oščadnica,49.4322,18.8833,0,0,1,0,0.4,0.4,0,http://www.sportcentrumoscadnica.sk/,458,555,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.432N18.883E506_Europe%2FWarsaw
+520,Prkenný Důl - Bret,OSM,CZ,Královéhradecký kraj,Prkenný Důl,50.6414,15.9052,0,1,1,0,0.4,0.2,0,,529,606,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.641N15.905E567_Europe%2FWarsaw
+521,Ski-TMG Remata,OSM,SK,Trenčiansky kraj,Remata,48.7518,18.802,0,0,1,0,0.4,0.4,0,,507,575,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.752N18.802E541_Europe%2FWarsaw
+522,Stok narciarski – Chodzież,OSM,PL,Wielkopolskie,Chodzież,52.982,16.9397,0,0,2,0,0.4,0.4,0,,76,126,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/52.982N16.940E101_Europe%2FWarsaw
+523,Stok Myślęcinek,miejscowość,PL,Kujawsko-Pomorskie,Myślęcinek,53.1688,18.0338,0,0,2,0,0.4,0.2,3,,71,80,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/53.169N18.034E75_Europe%2FWarsaw
+524,Stok Nowy Świat,miejscowość,PL,Małopolskie,Nowy Świat,49.7829,20.888,0,0,1,0,0.4,0.4,1,,284,359,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.783N20.888E321_Europe%2FWarsaw
+525,Javorník na Šumavě,OSM,CZ,Jihočeský kraj,Javorník,49.1377,13.6607,0,0,2,0,0.4,0.4,1,,971,1040,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.138N13.661E1005_Europe%2FWarsaw
+526,Zochova chata,OSM,SK,Bratislavský kraj,Lokalita B,48.3783,17.2769,0,0,2,1,0.4,0.3,0,,442,489,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.378N17.277E465_Europe%2FWarsaw
+527,ski areál Padák,OSM,CZ,Středočeský kraj,Příbram,49.6702,14.0068,0,0,1,0,0.3,0.3,1,,538,584,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.670N14.007E561_Europe%2FWarsaw
+528,Stok Smoleń,miejscowość,PL,Śląskie,Smoleń,50.4423,19.6798,0,0,2,0,0.3,0.3,0,,418,456,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.442N19.680E437_Europe%2FWarsaw
+529,Šibeniční vrch,OSM,CZ,Středočeský kraj,Mnichovice,49.9379,14.721,0,0,1,1,0.3,0.2,2,http://www.sibenicnivrch.cz,394,413,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.938N14.721E403_Europe%2FWarsaw
+530,Stok Náchod,miejscowość,CZ,Královéhradecký kraj,Náchod,50.4155,16.1876,0,0,1,0,0.3,0.3,0,,365,430,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.416N16.188E397_Europe%2FWarsaw
+531,Stok Bedřichov,miejscowość,CZ,Liberecký kraj,Bedřichov,50.7977,15.1412,0,0,3,0,0.3,0.2,0,,748,765,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.798N15.141E756_Europe%2FWarsaw
+532,Stok Ruskovce,miejscowość,SK,Trenčiansky kraj,Ruskovce,48.743,18.197,0,0,1,0,0.3,0.3,0,,219,250,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.743N18.197E234_Europe%2FWarsaw
+533,Wyciąg Narciarski Kartasiówka W Rusi K/Olsztyna,Overture,PL,Warmińsko-Mazurskie,Ruś,53.6966,20.4807,0,0,3,0,0.3,0.3,0,,108,140,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/53.697N20.481E124_Europe%2FWarsaw
+534,Stok Orlické Záhoří,miejscowość,CZ,Královéhradecký kraj,Orlické Záhoří,50.2803,16.4497,0,0,1,0,0.3,0.3,0,,775,845,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.280N16.450E810_Europe%2FWarsaw
+535,Stacja Narciarstwa Biegowego Spalona,Overture,PL,Dolnośląskie,Spalona,50.2798,16.536,0,0,1,0,0.3,0.3,0,http://www.spalona.com.pl/,744,794,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.280N16.536E769_Europe%2FWarsaw
+536,Stok Tetřeví Boudy,miejscowość,CZ,Královéhradecký kraj,Tetřeví Boudy,50.6678,15.6935,0,0,1,0,0.3,0.3,0,,977,1026,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.668N15.694E1001_Europe%2FWarsaw
+537,Stok Machůzky,miejscowość,CZ,Zlínský kraj,Machůzky,49.364,18.3175,0,0,1,0,0.3,0.3,0,,584,635,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.364N18.317E609_Europe%2FWarsaw
+538,Stok Krásná,miejscowość,CZ,Moravskoslezský kraj,Krásná,49.5447,18.4511,0,0,1,0,0.3,0.3,0,,1234,1306,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.545N18.451E1270_Europe%2FWarsaw
+539,Stok Benecko,miejscowość,CZ,Liberecký kraj,Benecko,50.6612,15.5621,0,0,1,0,0.3,0.3,0,,850,908,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.661N15.562E879_Europe%2FWarsaw
+540,Ski Areal Hromovka,Overture,CZ,Královéhradecký kraj,Bedřichov,50.7271,15.6007,0,0,1,0,0.3,0.1,0,,739,758,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.727N15.601E748_Europe%2FWarsaw
+541,Stok Malá Úpa,miejscowość,CZ,Královéhradecký kraj,Malá Úpa,50.7243,15.792,0,0,1,0,0.3,0.3,0,,976,1030,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.724N15.792E1003_Europe%2FWarsaw
+542,Policska sjezdovka,Overture,CZ,Pardubický kraj,Dolní Předměstí,49.7024,16.2602,0,0,1,0,0.3,0.3,0,,575,617,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.702N16.260E596_Europe%2FWarsaw
+543,Stok Martinské Údolí,miejscowość,CZ,Liberecký kraj,Martinské Údolí,50.7634,15.3743,0,0,1,0,0.3,0.3,0,,741,759,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.763N15.374E750_Europe%2FWarsaw
+544,Skiareál – Benecko,Overture,CZ,Liberecký kraj,Benecko,50.6544,15.549,0,0,1,0,0.3,0.3,0,,631,709,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.654N15.549E670_Europe%2FWarsaw
+545,Stok Pec pod Sněžkou,miejscowość,CZ,Královéhradecký kraj,Pec pod Sněžkou,50.7185,15.7406,2,0,4,1,1.0,0.1,0,,849,1571,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.718N15.741E1210_Europe%2FWarsaw
+546,Bieliczak wyciąg narciarski w Bielicach,Overture,PL,Dolnośląskie,Bielice,50.2729,17.0031,0,0,1,1,0.3,0.3,1,https://www.bieliczak.com.pl/wyciag-narciarski,694,779,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.273N17.003E736_Europe%2FWarsaw
+547,Ski resort Struhy,Overture,CZ,Liberecký kraj,Benátky,50.587,15.1757,0,0,1,0,0.3,0.3,1,http://www.klturnov.cz/,269,305,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.587N15.176E287_Europe%2FWarsaw
+548,Stok Syrákov,miejscowość,CZ,Zlínský kraj,Syrákov,49.2699,17.9011,0,0,1,0,0.3,0.3,1,,447,513,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.270N17.901E480_Europe%2FWarsaw
+549,Stok Trhová Kamenice,miejscowość,CZ,Pardubický kraj,Trhová Kamenice,49.7831,15.8073,0,0,1,0,0.3,0.3,0,,560,596,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.783N15.807E578_Europe%2FWarsaw
+550,Lyžařský svah – Pozděchov,Overture,CZ,Zlínský kraj,Pozděchov,49.2202,17.9631,0,0,2,0,0.3,0.3,0,,563,626,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.220N17.963E594_Europe%2FWarsaw
+551,Stok U Macurov,miejscowość,SK,Žilinský kraj,U Macurov,49.3698,18.8106,0,0,1,0,0.3,0.3,0,,439,519,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.370N18.811E479_Europe%2FWarsaw
+552,Stok Odrodzenie,miejscowość,CZ,Královéhradecký kraj,Odrodzenie,50.7578,15.632,0,0,1,0,0.3,0.3,1,,1112,1158,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.758N15.632E1135_Europe%2FWarsaw
+553,Stacja Narciarska Rusin-Ski,Overture,PL,Małopolskie,Wierch Kurucowy,49.3527,20.091,0,0,1,0,0.3,0.3,0,http://www.rusin-ski.pl/,878,920,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.353N20.091E899_Europe%2FWarsaw
+554,Stok Michlova Huť,miejscowość,CZ,Jihočeský kraj,Michlova Huť,49.015,13.7133,0,0,1,0,0.3,0.3,0,,917,960,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.015N13.713E938_Europe%2FWarsaw
+555,Greguška Ski – Pod lesom,OSM,SK,Prešovský kraj,Nová Lesná,49.1287,20.2531,0,0,2,0,0.3,0.3,0,,792,834,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.129N20.253E813_Europe%2FWarsaw
+556,Ski Park Rajcza,OSM,PL,Śląskie,Ryłki,49.5034,19.1064,0,0,1,0,0.3,0.3,1,http://skipark24.pl/,500,556,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.503N19.106E528_Europe%2FWarsaw
+557,"Ośrodek Narciarski ""NartRaj""",OSM,PL,Lubelskie,Podgórze,51.148,23.4221,0,0,2,0,0.3,0.3,1,,218,247,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/51.148N23.422E232_Europe%2FWarsaw
+558,"Stok Narciarski ""Biała Góra""",OSM,PL,Lubelskie,Justynówka,50.4791,23.4781,0,0,1,0,0.3,0.3,0,,260,296,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.479N23.478E278_Europe%2FWarsaw
+559,Stok Hojsova Stráž,miejscowość,CZ,Plzeňský kraj,Hojsova Stráž,49.2125,13.1854,0,0,1,0,0.3,0.3,0,,789,839,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.212N13.185E814_Europe%2FWarsaw
+560,Stok Světce,miejscowość,CZ,Plzeňský kraj,Světce,49.7968,12.6159,0,0,1,0,0.3,0.3,0,,486,547,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.797N12.616E516_Europe%2FWarsaw
+561,Stok Horní Vltavice,miejscowość,CZ,Jihočeský kraj,Horní Vltavice,48.9515,13.7565,0,0,1,0,0.3,0.3,0,,800,892,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.952N13.757E846_Europe%2FWarsaw
+562,Stok Suchá,miejscowość,CZ,Karlovarský kraj,Suchá,50.375,12.9584,0,0,1,0,0.3,0.3,0,,844,919,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.375N12.958E881_Europe%2FWarsaw
+563,Stok Hora Svaté Kateřiny,miejscowość,CZ,Ústecký kraj,Hora Svaté Kateřiny,50.6088,13.4351,0,0,1,0,0.3,0.3,0,,583,663,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.609N13.435E623_Europe%2FWarsaw
+564,Stok Svahová,miejscowość,CZ,Ústecký kraj,Svahová,50.5512,13.4145,0,0,1,0,0.3,0.3,0,,704,766,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.551N13.415E735_Europe%2FWarsaw
+565,Stok Bystra Górna,miejscowość,PL,Śląskie,Bystra Górna,49.7569,19.0016,0,0,1,0,0.3,0.3,0,,960,1005,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.757N19.002E982_Europe%2FWarsaw
+566,Stok Mláky,miejscowość,SK,Banskobystrický kraj,Mláky,48.5996,19.6731,0,0,1,0,0.3,0.3,0,,950,997,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.600N19.673E973_Europe%2FWarsaw
+567,Stok Milówki,miejscowość,PL,Śląskie,Milówki,49.5548,19.1732,0,0,1,0,0.3,0.3,0,,775,830,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.555N19.173E802_Europe%2FWarsaw
+568,Skiareál Pernink nádraží,Overture,CZ,Karlovarský kraj,Pernink,50.3644,12.7751,0,0,1,0,0.3,0.3,0,http://www.arealpernink.cz/,858,904,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.364N12.775E881_Europe%2FWarsaw
+569,Ski resort Velflink,Overture,CZ,Karlovarský kraj,Pernink,50.36,12.7835,0,0,2,0,0.3,0.3,0,http://skiarealpernink.cz/,830,890,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.360N12.784E860_Europe%2FWarsaw
+570,Stok Kouty,miejscowość,CZ,Kraj Vysočina,Kouty,49.6422,15.3059,0,0,1,0,0.3,0.3,0,,595,656,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.642N15.306E625_Europe%2FWarsaw
+571,Stok Dědkov,miejscowość,CZ,Kraj Vysočina,Dědkov,49.4245,15.91,0,0,1,0,0.3,0.3,0,,604,656,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.425N15.910E630_Europe%2FWarsaw
+572,Stok Rajnochovice,miejscowość,CZ,Zlínský kraj,Rajnochovice,49.3687,17.7839,0,0,1,0,0.3,0.3,0,,673,720,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.369N17.784E696_Europe%2FWarsaw
+573,Ski Resort Chotouň,Overture,CZ,Středočeský kraj,Chotouň,49.8993,14.5136,0,0,2,1,0.3,0.3,0,http://www.vlekychotoun.cz/,360,391,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.899N14.514E375_Europe%2FWarsaw
+574,Stok Mariánská Hora,miejscowość,CZ,Liberecký kraj,Mariánská Hora,50.7702,15.2863,0,0,1,0,0.3,0.3,0,,718,761,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.770N15.286E739_Europe%2FWarsaw
+575,Lyžařský areál Hradiště,Overture,CZ,Jihočeský kraj,Hradiště,49.0352,15.0857,0,0,1,0,0.3,0.3,0,http://www.zkopcedolu.cz/hradiste,564,607,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.035N15.086E585_Europe%2FWarsaw
+576,Stok Waberloch,miejscowość,CZ,Liberecký kraj,Waberloch,50.7658,15.2695,0,0,1,0,0.3,0.3,0,,550,620,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.766N15.270E585_Europe%2FWarsaw
+577,Sjezdovka Dobrá Voda,Overture,CZ,Liberecký kraj,Dobrá Voda,50.7095,15.161,0,1,0,0,0.3,0.3,0,,560,619,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.709N15.161E589_Europe%2FWarsaw
+578,Stok Ždiar,miejscowość,SK,Prešovský kraj,Ždiar,49.2695,20.2475,0,0,1,0,0.3,0.3,0,,910,965,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.270N20.247E937_Europe%2FWarsaw
+579,Švýcárna,OSM,CZ,Olomoucký kraj,Bělá,50.1005,17.2132,0,0,1,0,0.3,0.3,0,,1269,1306,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.100N17.213E1287_Europe%2FWarsaw
+580,Wyciąg narciarski Lipki,Overture,PL,Małopolskie,Osiedle Kasprusie,49.2915,19.9443,0,0,2,0,0.3,0.2,3,,831,844,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.291N19.944E837_Europe%2FWarsaw
+581,Ośrodek Narciarski Potoczki,Overture,PL,Małopolskie,Potoczki,49.3374,19.9527,0,0,1,0,0.3,0.3,0,,921,972,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.337N19.953E946_Europe%2FWarsaw
+582,Stok Dąbrówka-Młynek,miejscowość,PL,Podlaskie,Dąbrówka-Młynek,54.1073,22.9742,0,0,1,0,0.2,0.2,0,,145,173,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/54.107N22.974E159_Europe%2FWarsaw
+583,Stacja Narciarska POD WANGIEM,Overture,PL,Dolnośląskie,Karpacz Górny,50.7758,15.7283,0,0,1,0,0.2,0.2,0,http://www.podwangiem-ski.pl/,778,819,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.776N15.728E798_Europe%2FWarsaw
+584,Stok Kadłuby,miejscowość,PL,Śląskie,Kadłuby,49.551,18.928,0,0,1,0,0.2,0.2,0,,638,690,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.551N18.928E664_Europe%2FWarsaw
+585,Stok Ostružná,miejscowość,CZ,Olomoucký kraj,Ostružná,50.1961,17.0504,0,0,1,0,0.2,0.2,0,,749,779,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.196N17.050E764_Europe%2FWarsaw
+586,Ski resort Ještěd,Overture,CZ,Liberecký kraj,Horní Hanychov,50.7375,15.0034,0,0,1,0,0.2,0.2,0,http://www.skijested.cz,581,616,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.737N15.003E598_Europe%2FWarsaw
+587,Stok Kozińce,miejscowość,PL,Śląskie,Kozińce,49.6174,18.8819,0,0,1,0,0.2,0.2,0,,564,587,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.617N18.882E575_Europe%2FWarsaw
+588,Stok Chotěboř,miejscowość,CZ,Kraj Vysočina,Chotěboř,49.7223,15.6825,0,0,1,0,0.2,0.2,0,,479,510,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.722N15.682E494_Europe%2FWarsaw
+589,Stok Glinica,miejscowość,PL,Dolnośląskie,Glinica,50.7266,16.3386,0,0,1,0,0.2,0.2,0,,518,549,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.727N16.339E533_Europe%2FWarsaw
+590,Stok Karlov (Karlov) 2,miejscowość,CZ,Olomoucký kraj,Karlov,49.8156,17.252,0,0,1,0,0.2,0.2,1,,563,611,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.816N17.252E587_Europe%2FWarsaw
+591,Stok Rejdice,miejscowość,CZ,Liberecký kraj,Rejdice,50.7436,15.3597,0,0,1,0,0.2,0.2,0,,852,889,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.744N15.360E870_Europe%2FWarsaw
+592,Stok Lány,miejscowość,SK,Trenčiansky kraj,Lány,49.1054,18.452,0,0,1,0,0.2,0.2,1,,315,352,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.105N18.452E333_Europe%2FWarsaw
+593,Skiaréna Písek,OSM,CZ,Jihočeský kraj,Václavské Předměstí,49.3061,14.1259,0,0,1,0,0.2,0.2,1,,387,446,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.306N14.126E416_Europe%2FWarsaw
+594,Skiareál Nižbor,OSM,CZ,Středočeský kraj,Nižbor,49.9955,14.0005,0,0,0,1,0.2,0.2,0,,306,349,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.995N14.001E327_Europe%2FWarsaw
+595,Sękowa Ski,Overture,PL,Małopolskie,Sękowa,49.6103,21.2049,0,0,1,0,0.2,0.2,1,,349,369,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.610N21.205E359_Europe%2FWarsaw
+596,Skiareál Jizerský kopec,OSM,CZ,Liberecký kraj,Polubný,50.7742,15.3597,0,0,1,0,0.2,0.2,0,http://www.jizersky-kopec.webnode.cz/,753,795,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.774N15.360E774_Europe%2FWarsaw
+597,Stok Rekreačné stredisko Sigord,miejscowość,SK,Prešovský kraj,Rekreačné stredisko Sigord,48.953,21.3544,0,0,2,0,0.2,0.2,0,,437,473,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.953N21.354E455_Europe%2FWarsaw
+598,Capital Ski Sp. z o.o.,Overture,PL,Mazowieckie,Osiedle Szosa Krakowska,52.2053,20.957,0,1,1,0,0.2,0.2,2,http://www.capitalski.pl/,109,122,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/52.205N20.957E115_Europe%2FWarsaw
+599,Stok Rumburk,miejscowość,CZ,Ústecký kraj,Rumburk,50.9541,14.5656,0,0,1,0,0.2,0.2,0,,395,422,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.954N14.566E408_Europe%2FWarsaw
+600,Stok Karpacz Górny,miejscowość,PL,Dolnośląskie,Karpacz Górny,50.7813,15.7388,0,0,1,2,0.2,0.1,1,,709,727,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.781N15.739E718_Europe%2FWarsaw
+601,Stacja narciarska- Gromadzyń,Overture,PL,Podkarpackie,Osiedle Fabryczne,49.4228,22.6008,0,1,5,0,0.2,0.2,1,http://ustrzyki-narty.pl/,488,651,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.423N22.601E569_Europe%2FWarsaw
+602,Stok Dolní Maxov,miejscowość,CZ,Liberecký kraj,Dolní Maxov,50.779,15.2446,0,0,1,0,0.2,0.2,0,,594,630,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.779N15.245E612_Europe%2FWarsaw
+603,Stok Studená,miejscowość,CZ,Jihočeský kraj,Studená,49.1927,15.2936,0,0,1,0,0.2,0.2,0,,634,670,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.193N15.294E652_Europe%2FWarsaw
+604,Stok Eduard,miejscowość,CZ,Karlovarský kraj,Eduard,50.382,12.8914,0,0,1,0,0.2,0.2,0,,881,918,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.382N12.891E899_Europe%2FWarsaw
+605,Sport Dolina,OSM,PL,Śląskie,Sucha Góra,50.4028,18.8585,0,0,2,0,0.2,0.2,0,http://sportdolina.pl/,311,314,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.403N18.858E312_Europe%2FWarsaw
+606,Stok Pyzówka,miejscowość,PL,Małopolskie,Pyzówka,49.5124,19.9417,0,0,1,0,0.2,0.2,0,,693,713,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.512N19.942E703_Europe%2FWarsaw
+607,Stok Antałówka nad Koleją,miejscowość,PL,Małopolskie,Antałówka nad Koleją,49.2995,19.964,0,0,1,0,0.2,0.2,1,,840,862,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.300N19.964E851_Europe%2FWarsaw
+608,Beskidek,OSM,PL,Śląskie,Zagrody,49.7167,19.0169,0,0,0,1,0.2,0.1,0,,531,549,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.717N19.017E540_Europe%2FWarsaw
+609,Ski areál – Hrad Osek,Overture,CZ,Ústecký kraj,Hrad Osek,50.6254,13.678,0,0,1,0,0.2,0.2,0,,383,435,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.625N13.678E409_Europe%2FWarsaw
+610,Stok Krasovice,miejscowość,CZ,Středočeský kraj,Krasovice,49.6567,14.8897,0,0,1,0,0.2,0.2,0,,475,503,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.657N14.890E489_Europe%2FWarsaw
+611,Stok Bublava,miejscowość,CZ,Karlovarský kraj,Bublava,50.383,12.5098,0,0,1,0,0.2,0.2,0,,799,845,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.383N12.510E822_Europe%2FWarsaw
+612,Stok Popelná,miejscowość,CZ,Jihočeský kraj,Popelná,49.1003,13.5978,0,0,1,0,0.2,0.2,0,,876,917,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.100N13.598E896_Europe%2FWarsaw
+613,Stok Tartaczna,miejscowość,PL,Lubelskie,Tartaczna,51.9708,22.7894,0,0,1,0,0.1,0.1,1,,144,147,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/51.971N22.789E145_Europe%2FWarsaw
+614,Stok Modrava,miejscowość,CZ,Plzeňský kraj,Modrava,49.024,13.4939,0,0,2,0,0.1,0.1,0,,981,1020,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.024N13.494E1000_Europe%2FWarsaw
+615,Stok Dolní Halže,miejscowość,CZ,Ústecký kraj,Dolní Halže,50.409,13.0783,0,0,1,0,0.1,0.1,0,,844,861,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.409N13.078E852_Europe%2FWarsaw
+616,Vysoké Žibřidovice,OSM,CZ,Olomoucký kraj,Vysoké Žibřidovice,50.1184,16.9165,0,0,1,0,0.1,0.1,0,,569,572,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.118N16.916E570_Europe%2FWarsaw
+617,Stok Lubina,miejscowość,CZ,Moravskoslezský kraj,Lubina,49.5398,18.1977,0,1,0,1,0.0,0.0,0,,426,485,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.540N18.198E455_Europe%2FWarsaw
+618,Stok narciarski Szopowe,OSM,PL,Lubelskie,Szopowe,50.5158,23.0628,0,0,1,2,0.0,0.0,0,,283,310,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.516N23.063E296_Europe%2FWarsaw
+619,Relax Center Plejsy,OSM,SK,Košický kraj,Krompachy,48.8949,20.8921,0,1,7,0,0.0,0.0,0,,481,906,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.895N20.892E693_Europe%2FWarsaw
+620,Lyžiarske stredisko Soblahov – Ostrý vrch,OSM,SK,Trenčiansky kraj,Šipkov,48.8457,18.1036,0,0,1,0,0.0,0.0,0,,489,578,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.846N18.104E533_Europe%2FWarsaw
+621,Čechy,OSM,SK,Nitriansky kraj,Čechy,48.0275,18.3717,0,0,0,1,0.0,0.0,0,,158,183,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.028N18.372E170_Europe%2FWarsaw
+622,Stok narciarski Dolina Szczęścia,OSM,PL,Dolnośląskie,Szklarska Poręba,50.8343,15.5268,0,0,3,0,0.0,0.0,0,,651,692,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.834N15.527E671_Europe%2FWarsaw
+623,Przy Górze,OSM,PL,Dolnośląskie,Huta Barbara,50.599,16.5525,0,0,1,0,0.0,0.0,0,,458,514,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.599N16.552E486_Europe%2FWarsaw
+624,Vyšné Krátke,OSM,SK,Žilinský kraj,Ľubochňa,49.0917,19.1435,0,0,2,0,0.0,0.0,0,,500,654,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.092N19.143E577_Europe%2FWarsaw
+625,Cypisek,OSM,PL,Śląskie,Na Myto,49.565,19.3499,0,0,2,0,0.0,0.0,0,,644,694,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.565N19.350E669_Europe%2FWarsaw
+626,Lyžiarsky vlek Olešná - Potôčky,OSM,SK,Žilinský kraj,Olešná,49.4366,18.6557,0,0,1,0,0.0,0.0,0,,518,586,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.437N18.656E552_Europe%2FWarsaw
+627,SKI Bukovina Turzovka,OSM,SK,Žilinský kraj,Dlhá nad Kysucou,49.3965,18.6408,0,0,2,0,0.0,0.0,0,,510,625,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.397N18.641E567_Europe%2FWarsaw
+628,COS OPO Zakopane,OSM,PL,Małopolskie,Pod Skocznią,49.2786,19.9649,0,2,0,0,0.0,0.0,0,,899,1039,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.279N19.965E969_Europe%2FWarsaw
+629,Family Park DIMBO,OSM,PL,Małopolskie,Czarny Potok,49.4053,20.9322,0,0,4,1,0.0,0.0,0,,587,628,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.405N20.932E607_Europe%2FWarsaw
+630,Holý diel,OSM,SK,Žilinský kraj,Višňové,49.1441,18.7925,0,0,1,0,0.0,0.0,0,,745,821,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/49.144N18.793E783_Europe%2FWarsaw
+631,sjezdovka Severka,OSM,CZ,Královéhradecký kraj,Dolní Brusnice,50.4491,15.7234,0,0,1,0,0.0,0.0,0,,427,511,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.449N15.723E469_Europe%2FWarsaw
+632,Hanušovice - Vysoká,OSM,CZ,Olomoucký kraj,Vysoká,50.1202,16.8828,0,0,1,0,0.0,0.0,0,,730,809,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/50.120N16.883E769_Europe%2FWarsaw
+633,Ski Blanc Ostrý Grúň,OSM,SK,Banskobystrický kraj,Ostrý Grúň,48.5547,18.6748,0,0,1,0,0.0,0.0,0,http://www.skiblanc.sk/,434,522,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.555N18.675E478_Europe%2FWarsaw
+634,Lyžařský areál Rohy,OSM,CZ,Jihočeský kraj,Borovští Uhlíři,48.8937,14.2117,0,0,1,0,0.0,0.0,0,,785,868,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.894N14.212E826_Europe%2FWarsaw
+635,Strážný,OSM,CZ,Jihočeský kraj,Strážný,48.9121,13.7191,0,0,2,0,0.0,0.0,0,,831,890,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.912N13.719E860_Europe%2FWarsaw
+636,Ski Arlberg,OSM,AT,Vorarlberg,Zürs,47.1788,10.1832,18,42,22,10,396.3,8.5,2,https://www.skiarlberg.at,1246,2800,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.179N10.183E2023_Europe%2FWarsaw
+637,SkiWelt Wilder Kaiser Brixental,OSM,AT,Tirol,Brixen im Thale,47.4689,12.2394,17,32,18,13,239.5,5.3,15,http://www.skiwelt.at,607,1875,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.469N12.239E1241_Europe%2FWarsaw
+638,Skicircus Saalbach-Hinterglemm Leogang Fieberbrunn,OSM,AT,Salzburg,Eibing,47.3947,12.6123,30,22,21,9,231.4,7.4,6,http://www.leoganger-bergbahnen.at,784,2091,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.395N12.612E1437_Europe%2FWarsaw
+639,KitzSki,OSM,AT,Tirol,Bärenbichl,47.38,12.366,13,28,8,14,209.8,5.8,2,,762,1992,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.380N12.366E1377_Europe%2FWarsaw
+640,Serfaus-Fiss-Ladis,OSM,AT,Tirol,Sankt Zeno,47.0545,10.5754,11,17,9,11,180.3,5.1,13,https://www.serfaus-fiss-ladis.at,1222,2818,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.054N10.575E2020_Europe%2FWarsaw
+641,Zillertal Arena,OSM,AT,Tirol,Moseltretalm,47.2432,12.0385,14,17,11,13,126.3,3.6,0,,571,2500,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.243N12.039E1535_Europe%2FWarsaw
+642,Mayrhofen – Hippach,OSM,AT,Tirol,Stein,47.1703,11.7959,11,17,13,13,119.5,4.4,0,http://www.mayrhofen.at/,615,2471,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.170N11.796E1543_Europe%2FWarsaw
+643,Silvretta Montafon,OSM,AT,Vorarlberg,Garfrescha,47.0004,9.9756,10,18,4,5,119.1,4.4,0,,690,2423,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.000N9.976E1556_Europe%2FWarsaw
+644,Ischgl – Silvretta Arena,Overture,AT,Tirol,Idalpe,46.9762,10.3144,7,17,4,2,114.9,4.4,2,http://www.ischgl.com,1349,2868,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.976N10.314E2108_Europe%2FWarsaw
+645,Hintertuxer Gletscher,OSM,AT,Tirol,Hintertux,47.0905,11.6639,7,6,9,1,108.6,3.8,0,http://www.hintertuxergletscher.at/,1484,3251,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.090N11.664E2367_Europe%2FWarsaw
+646,Sölden,OSM,AT,Tirol,Hochsölden,46.9541,10.9601,9,13,8,7,108.2,5.1,12,https://www.soelden.com/linktree.html,1344,3250,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.954N10.960E2297_Europe%2FWarsaw
+647,"Snow Space Salzburg (Flachau, Wagrain, St. Johann)",OSM,AT,Salzburg,Fürbach,47.3271,13.3029,12,15,13,10,92.1,4.9,22,,668,1983,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.327N13.303E1325_Europe%2FWarsaw
+648,Hochfügen - Zillertal,OSM,AT,Tirol,Holzalm Hochleger,47.2618,11.8191,6,11,12,6,88.2,3.1,3,,551,2375,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.262N11.819E1463_Europe%2FWarsaw
+649,Damüls – Mellau – Faschina,Overture,AT,Vorarlberg,Oberdamüls,47.3048,9.8766,2,13,2,9,86.2,4.9,0,https://www.damuels-mellau.at/,690,2030,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.305N9.877E1360_Europe%2FWarsaw
+650,Hochkönig,OSM,AT,Salzburg,Dienten am Hochkönig,47.3839,12.9918,7,8,11,2,83.2,4.0,1,http://www.hinterthal-info.at/,801,1890,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.384N12.992E1345_Europe%2FWarsaw
+651,Ski Gastein – Stubnerkogel/Schlossalm,OSM,AT,Salzburg,Hundsdorf,47.1466,13.0778,7,7,3,8,79.2,7.3,1,,840,2292,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.147N13.078E1566_Europe%2FWarsaw
+652,Obertauern,OSM,AT,Salzburg,Obertauern,47.2541,13.5563,4,17,6,1,75.9,3.0,8,http://www.bergbahnen-obertauern.com/,1623,2315,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.254N13.556E1969_Europe%2FWarsaw
+653,Nassfeld,OSM,AT,Kärnten,Sonnenalpe Naßfeld,46.5715,13.2641,6,8,9,6,74.9,4.8,3,,612,2004,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.572N13.264E1308_Europe%2FWarsaw
+654,Schladming – Planai & Hochwurzen,OSM,AT,Steiermark,Katastralgemeinde Oberhaus,47.3707,13.7458,8,9,4,5,71.1,4.4,3,,739,1903,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.371N13.746E1321_Europe%2FWarsaw
+655,Ski Juwel Alpbachtal Wildschönau,OSM,AT,Tirol,Inneralpbach,47.3849,11.9627,7,6,7,1,70.7,5.3,0,https://www.skijuwel.com/,802,2032,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.385N11.963E1417_Europe%2FWarsaw
+656,Bad Kleinkirchheim,OSM,AT,Kärnten,Aigen,46.8171,13.779,4,8,10,5,69.7,5.8,1,http://www.badkleinkirchheim.com/,1012,2142,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.817N13.779E1577_Europe%2FWarsaw
+657,Stubaier Gletscher,OSM,AT,Tirol,Mutterberg,46.9909,11.1039,5,7,7,6,68.6,10.5,0,http://www.stubaier-gletscher.com,1357,3213,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.991N11.104E2285_Europe%2FWarsaw
+658,Obergurgl-Hochgurgl,OSM,AT,Tirol,Obergurgl,46.8603,11.0433,11,7,6,2,67.7,2.1,16,,1783,3024,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.860N11.043E2403_Europe%2FWarsaw
+659,Wildkogel,OSM,AT,Salzburg,Neukirchen am Großvenediger,47.2838,12.2806,5,4,7,2,66.8,5.3,0,http://www.wildkogel-arena.at,815,2129,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.284N12.281E1472_Europe%2FWarsaw
+660,Schmittenhöhe Zell am See,OSM,AT,Salzburg,Schmitten,47.3256,12.7589,9,10,6,3,64.8,3.4,13,,759,1964,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.326N12.759E1361_Europe%2FWarsaw
+661,Hochoetz-Kühtai,OSM,AT,Tirol,Marlstein,47.2149,10.9828,3,12,7,4,60.7,2.7,12,http://www.kuehtai.info/,806,2510,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.215N10.983E1658_Europe%2FWarsaw
+662,Nauders am Reschenpass,OSM,AT,Tirol,Fuhrmannsloch,46.8663,10.544,1,7,4,9,57.2,3.5,0,https://www.nauders.com/,1341,2734,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.866N10.544E2037_Europe%2FWarsaw
+663,Großarltal-Dorfgastein,OSM,AT,Salzburg,Hubdörfl,47.2371,13.1565,6,8,5,2,54.8,3.4,0,https://www.grossarltal.info/,847,2026,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.237N13.156E1436_Europe%2FWarsaw
+664,Katschberg-Aineck,OSM,AT,Salzburg,Katschberg,47.0561,13.6411,4,4,10,2,53.2,4.3,2,,1047,2209,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.056N13.641E1628_Europe%2FWarsaw
+665,Kals-Matrei,OSM,AT,Tirol,Seblas,46.9889,12.5867,3,6,4,3,52.5,4.1,0,,927,2425,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.989N12.587E1676_Europe%2FWarsaw
+666,Brandnertal – Brand/ Bürserberg,OSM,AT,Vorarlberg,Brand,47.1215,9.7315,4,4,3,0,49.7,3.6,1,https://www.brandnertal.at,886,1973,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.121N9.732E1429_Europe%2FWarsaw
+667,Zauchensee-Flachauwinkl,OSM,AT,Salzburg,Zauchensee,47.2897,13.4445,3,6,5,0,43.5,3.4,0,https://zauchensee.at/onlineshop,1003,2175,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.290N13.444E1589_Europe%2FWarsaw
+668,See,OSM,AT,Tirol,Winkl,47.0694,10.4894,3,2,1,4,41.0,4.1,6,https://www.see.at/,1036,2576,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.069N10.489E1806_Europe%2FWarsaw
+669,Skiregion Dachstein West,OSM,AT,Salzburg,Riedlkaralm,47.5488,13.4762,4,9,5,7,40.9,3.6,3,,743,1614,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.549N13.476E1178_Europe%2FWarsaw
+670,Gerlitzen Alpe,OSM,AT,Kärnten,Schönfeldsiedlung,46.6952,13.9123,2,7,5,6,39.5,2.2,0,http://gerlitzen.com,523,1908,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.695N13.912E1215_Europe%2FWarsaw
+671,Kreischberg,OSM,AT,Steiermark,Konradgut,47.072,14.0538,3,3,4,2,39.0,2.3,0,https://webmark.manova.at/t/seilbahnen/polls/kuso/language_selector?u=262558.QKMZT&fit=fb,863,2116,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.072N14.054E1489_Europe%2FWarsaw
+672,Sonnenkopf,OSM,AT,Vorarlberg,Danöfen,47.1098,10.0626,1,4,3,4,38.9,6.5,1,,997,2293,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.110N10.063E1645_Europe%2FWarsaw
+673,Hochzeiger,OSM,AT,Tirol,Jerzens,47.1561,10.7802,1,4,4,0,37.4,3.9,1,,1467,2486,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.156N10.780E1976_Europe%2FWarsaw
+674,Shuttleberg Flachauwinkl-Kleinarl,OSM,AT,Salzburg,Kleinarl,47.2897,13.3337,0,7,1,1,37.2,5.0,0,http://www.shuttleberg.com/,988,1923,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.290N13.334E1455_Europe%2FWarsaw
+675,Großglockner Heiligenblut,OSM,AT,Kärnten,Untertauern,47.058,12.859,6,1,5,1,37.1,3.5,1,,1234,2921,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.058N12.859E2077_Europe%2FWarsaw
+676,Dachstein Krippenstein,OSM,AT,Oberösterreich,Lahn,47.5067,13.6486,5,1,2,3,37.1,7.4,0,,546,2855,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.507N13.649E1700_Europe%2FWarsaw
+677,Tauplitz / Bad Mitterndorf,OSM,AT,Steiermark,Brentenmöser,47.5877,13.9825,1,4,9,4,36.8,3.2,0,,833,1964,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.588N13.982E1398_Europe%2FWarsaw
+678,Kappl,OSM,AT,Tirol,Egg,47.075,10.3516,1,3,2,6,36.8,2.3,10,http://www.kappl.com/de/familienskigebiet-kappl-oesterreich,1172,2647,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.075N10.352E1909_Europe%2FWarsaw
+679,Skigebiet Hinterstoder,OSM,AT,Oberösterreich,Hinterstoder,47.6764,14.1668,2,2,7,8,35.8,2.9,3,http://www.hiwu.at/,588,1986,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.676N14.167E1287_Europe%2FWarsaw
+680,Kitzsteinhorn,OSM,AT,Salzburg,Enzingerboden,47.2003,12.6821,7,5,5,1,35.3,2.4,4,https://www.kitzsteinhorn.at/,902,3028,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.200N12.682E1965_Europe%2FWarsaw
+681,St. Johann in Tirol,OSM,AT,Tirol,Berglehen,47.4994,12.4281,5,2,2,4,35.1,2.5,0,,664,1600,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.499N12.428E1132_Europe%2FWarsaw
+682,Diedamskopf,OSM,AT,Vorarlberg,Halde,47.3334,10.0299,2,2,3,3,34.9,4.9,0,http://www.diedamskopf.at/,837,2059,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.333N10.030E1448_Europe%2FWarsaw
+683,Turracher Höhe,OSM,AT,Steiermark,Turracher Höhe,46.921,13.8602,1,6,6,2,34.2,2.4,0,http://Www.chaletherzundhirsch.com/,1388,2190,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.921N13.860E1789_Europe%2FWarsaw
+684,Galtür,OSM,AT,Tirol,Wirl,46.9659,10.1628,2,3,3,1,33.5,4.9,8,http://www.galtuer.com/,1625,2297,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.966N10.163E1961_Europe%2FWarsaw
+685,Lienz - Zettersfeld,OSM,AT,Tirol,Lampitze,46.8518,12.7715,2,4,4,0,33.0,4.0,1,,681,2272,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.852N12.771E1476_Europe%2FWarsaw
+686,Pitztaler Gletscher,OSM,AT,Tirol,Mittelberg,46.9193,10.8726,2,1,2,1,32.5,6.7,0,http://www.pitztaler-gletscher.at,1715,3423,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.919N10.873E2569_Europe%2FWarsaw
+687,Steinplatte Waidring - Skigebiet / Funpark,Overture,AT,Salzburg,Mühlau,47.6191,12.575,1,7,0,0,32.5,3.2,0,https://www.mitterer.at/de/urlaub-in-waidring/winterurlaub-tirol.php,771,1852,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.619N12.575E1311_Europe%2FWarsaw
+688,Kaunertaler Gletscher,OSM,AT,Tirol,Radurschalpe,46.8639,10.709,3,2,3,1,32.1,3.2,1,http://www.kaunertaler-gletscher.at/,2149,3109,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.864N10.709E2629_Europe%2FWarsaw
+689,Hauser Kaibling,OSM,AT,Steiermark,Katastralgemeinde Oberhaus,47.3653,13.7684,3,6,4,0,31.0,3.1,0,,723,2000,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.365N13.768E1361_Europe%2FWarsaw
+690,Gargellen,OSM,AT,Vorarlberg,Gargellen,46.9704,9.9156,1,3,4,0,30.7,3.0,1,http://www.montafon.at/skigebiet-gargellen,1408,2276,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.970N9.916E1842_Europe%2FWarsaw
+691,Heuberg Arena/Walmendingerhorn,OSM,AT,Vorarlberg,Rohr,47.3338,10.1492,2,4,7,2,30.4,2.8,0,http://www.das-hoechste.de/winter/skigebiete/walmendingerhorn,1068,1937,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.334N10.149E1502_Europe%2FWarsaw
+692,Großeck-Speiereck,OSM,AT,Salzburg,Sonndörfl,47.1254,13.6491,2,4,3,2,29.4,6.0,0,,1080,2344,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.125N13.649E1712_Europe%2FWarsaw
+693,Reiteralm,OSM,AT,Steiermark,Preunegg,47.3712,13.5982,2,4,6,1,28.7,2.6,0,https://www.reiteralm.at/,769,1858,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.371N13.598E1313_Europe%2FWarsaw
+694,Golm,OSM,AT,Vorarlberg,Grabs,47.0698,9.8541,3,4,1,1,28.4,3.3,0,http://www.golm.at,649,2110,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.070N9.854E1379_Europe%2FWarsaw
+695,Axamer Lizum,OSM,AT,Tirol,Axamer Lizum,47.1952,11.2907,2,3,4,1,28.0,4.1,0,http://www.axamer-lizum.at,916,2336,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.195N11.291E1626_Europe%2FWarsaw
+696,Berwang,OSM,AT,Tirol,Berwang,47.4146,10.7505,3,4,6,2,27.7,2.8,2,https://www.berwang.tirol,1043,1744,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.415N10.751E1393_Europe%2FWarsaw
+697,Schlick 2000,OSM,AT,Tirol,Medraz,47.147,11.3029,3,3,3,5,27.2,2.3,0,,1006,2237,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.147N11.303E1621_Europe%2FWarsaw
+698,Mölltaler Gletscher,OSM,AT,Kärnten,Kolm-Saigurn,47.0316,13.012,1,5,2,0,26.8,2.9,0,https://www.gopass.travel/,2103,3088,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.032N13.012E2595_Europe%2FWarsaw
+699,Goldeck,OSM,AT,Kärnten,Schwaig,46.7683,13.4535,1,2,2,3,26.5,4.8,0,http://www.sportberg-goldeck.com/,541,2121,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.768N13.454E1331_Europe%2FWarsaw
+700,Riesneralm - Donnersbachwald,OSM,AT,Steiermark,Donnersbachwald,47.3755,14.1046,0,3,1,4,26.0,5.5,0,http://www.riesneralm.at/,966,1820,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.376N14.105E1393_Europe%2FWarsaw
+701,Lachtal,OSM,AT,Steiermark,Lachtal,47.2605,14.3638,0,2,6,2,25.3,2.1,0,https://webmark.manova.at/t/seilbahnen/polls/kuso/language_selector?u=262559.VZQTB&fit=fb,1572,2204,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.261N14.364E1888_Europe%2FWarsaw
+702,Sillian - Hochpustertal,OSM,AT,Tirol,Kuenz,46.7707,12.4042,2,3,2,0,25.1,3.8,1,http://www.hochpustertal-ski.at/,1079,2403,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.771N12.404E1741_Europe%2FWarsaw
+703,Kasberg Grünau - Almtal,OSM,AT,Oberösterreich,Grünau im Almtal,47.8242,13.992,2,1,7,3,24.7,3.2,0,http://www.kasberg.at/,614,1601,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.824N13.992E1107_Europe%2FWarsaw
+704,Loser-Altaussee,OSM,AT,Steiermark,Hagan Lodges - Lodges Sandling,47.6624,13.7412,1,2,5,2,24.7,5.1,0,,851,1772,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.662N13.741E1311_Europe%2FWarsaw
+705,Schönfeld Liftgesellschaft,Overture,AT,Kärnten,Schönfeld,46.9731,13.7524,0,2,7,2,24.6,3.1,0,,1460,2174,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.973N13.752E1817_Europe%2FWarsaw
+706,Seilbahnen Faschina,Overture,AT,Vorarlberg,Faschina,47.2697,9.8944,0,2,2,2,24.4,4.9,2,http://www.seilbahnen-faschina.at/,1138,2007,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.270N9.894E1572_Europe%2FWarsaw
+707,Brunnalm / St. Jakob,OSM,AT,Tirol,Feistritz,46.8971,12.3616,1,3,2,1,23.5,4.5,0,,1313,2687,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.897N12.362E2000_Europe%2FWarsaw
+708,Fanningberg,OSM,AT,Salzburg,Am Sand,47.1666,13.6757,0,2,3,0,23.4,3.5,0,,1479,2096,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.167N13.676E1787_Europe%2FWarsaw
+709,Lermoos - Grubigstein,OSM,AT,Tirol,Lermoos,47.3895,10.8648,3,4,1,2,23.2,3.1,0,,986,2055,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.389N10.865E1520_Europe%2FWarsaw
+710,Laterns-Gapfohl,OSM,AT,Vorarlberg,Schmitten,47.2746,9.7498,0,2,4,1,22.8,6.0,0,,1036,1774,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.275N9.750E1405_Europe%2FWarsaw
+711,Almenwelt Lofer,OSM,AT,Salzburg,Faistau,47.6025,12.6599,2,3,3,3,22.6,2.2,1,,627,1687,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.602N12.660E1157_Europe%2FWarsaw
+712,Bödele,OSM,AT,Vorarlberg,Weißtanne,47.41,9.82,0,1,10,1,22.3,3.5,0,http://www.boedele.info/,700,1459,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.410N9.820E1079_Europe%2FWarsaw
+713,Skigebiet Arthurhaus,miejscowość,AT,Salzburg,Arthurhaus,47.4065,13.1546,0,0,4,1,22.2,7.6,0,,574,1746,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.407N13.155E1160_Europe%2FWarsaw
+714,Wurzeralm,OSM,AT,Oberösterreich,Spital am Pyhrn,47.6405,14.2844,0,2,3,3,22.1,3.7,0,http://www.hiwu.at/wurzeralm,803,1862,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.641N14.284E1332_Europe%2FWarsaw
+715,Hochkar,OSM,AT,Niederösterreich,Katastralgemeinde Lassing,47.7157,14.9173,0,6,1,2,22.0,1.3,0,http://www.hochkar.com,1376,1792,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.716N14.917E1584_Europe%2FWarsaw
+716,Stuhleck - Semmering,OSM,AT,Steiermark,Katastralgemeinde Spital am Semmering,47.594,15.7664,0,4,7,1,21.7,4.7,1,http://www.stuhleck.at/,777,1769,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.594N15.766E1273_Europe%2FWarsaw
+717,Werfenweng,OSM,AT,Salzburg,Zaglau,47.4636,13.2869,2,2,5,0,21.6,2.7,0,,893,1826,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.464N13.287E1359_Europe%2FWarsaw
+718,Niederau (Wildschönau),OSM,AT,Tirol,Marchbach,47.4384,12.096,1,1,7,2,21.1,2.1,0,,827,1565,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.438N12.096E1196_Europe%2FWarsaw
+719,Ifen,OSM,AT,Vorarlberg,Wäldele,47.3508,10.1244,2,1,1,0,21.0,3.4,0,,1236,2025,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.351N10.124E1630_Europe%2FWarsaw
+720,Fageralm,OSM,AT,Salzburg,Winkl,47.3566,13.5351,1,0,4,1,19.6,3.4,0,http://www.skiamade.com,933,1858,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.357N13.535E1395_Europe%2FWarsaw
+721,Raurisertal,OSM,AT,Salzburg,Rauris,47.2237,12.9679,3,1,4,4,19.4,3.3,0,,926,2180,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.224N12.968E1553_Europe%2FWarsaw
+722,Rifflsee,OSM,AT,Tirol,Mittelberg,46.9623,10.856,1,3,2,0,19.1,2.0,0,,1672,2801,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.962N10.856E2236_Europe%2FWarsaw
+723,Venet,OSM,AT,Tirol,Spils,47.148,10.6201,1,3,3,1,18.8,4.8,1,,767,2206,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.148N10.620E1486_Europe%2FWarsaw
+724,Buchensteinwand (Pillersee),OSM,AT,Tirol,Flecken,47.4886,12.5861,0,2,4,2,18.6,4.7,0,,853,1452,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.489N12.586E1152_Europe%2FWarsaw
+725,Aflenzer Bürgeralm,OSM,AT,Steiermark,Katastralgemeinde Aflenz Kurort,47.5677,15.228,0,1,6,0,18.4,7.5,0,,852,1800,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.568N15.228E1326_Europe%2FWarsaw
+726,Präbichl,OSM,AT,Steiermark,Katastralgemeinde Vordernberg,47.5189,14.9584,0,3,3,2,18.3,2.0,0,,1072,1797,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.519N14.958E1434_Europe%2FWarsaw
+727,Ehrwalder Almbahn,OSM,AT,Tirol,Lische,47.3847,10.9731,1,3,2,0,17.6,2.4,0,https://www.almbahn.at/,1109,1925,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.385N10.973E1517_Europe%2FWarsaw
+728,Hochficht-Böhmerwald,OSM,AT,Oberösterreich,Holzschlag,48.7388,13.894,2,3,2,2,17.6,2.3,1,,856,1332,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.739N13.894E1094_Europe%2FWarsaw
+729,Bergeralm,OSM,AT,Tirol,Pirchet,47.073,11.4525,2,1,2,2,17.6,3.2,16,http://www.bergeralm.net,1064,2179,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.073N11.453E1621_Europe%2FWarsaw
+730,Spieljoch - Fügen,OSM,AT,Tirol,Hinterberg,47.33,11.8048,3,2,2,4,17.5,3.3,0,http://www.spieljochbahn.at,602,2050,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.330N11.805E1326_Europe%2FWarsaw
+731,Sportgastein,OSM,AT,Salzburg,Sportgastein,47.0581,13.078,2,0,1,0,15.5,4.4,0,,1574,2645,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.058N13.078E2109_Europe%2FWarsaw
+732,Oberstdorf Kleinwalsertal Bergbahnen,Overture,AT,Vorarlberg,Zwerwald,47.3469,10.195,1,1,3,0,15.5,3.6,3,https://www.ok-ski.com/,1059,1950,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.347N10.195E1504_Europe%2FWarsaw
+733,Hochkössen - Unterberghorn,OSM,AT,Tirol,Kranebittau,47.6397,12.4274,1,3,5,0,15.1,4.1,0,,611,1685,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.640N12.427E1148_Europe%2FWarsaw
+734,Klippitztörl,OSM,AT,Kärnten,Almhüttendorf Moselebauer,46.953,14.6903,0,2,3,1,15.1,1.6,0,https://www.klippitz.at/winter/,1468,1816,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.953N14.690E1642_Europe%2FWarsaw
+735,Christlum,OSM,AT,Tirol,Christium Siedlung,47.507,11.6789,0,4,4,1,14.6,1.8,0,http://www.christlum.at/,942,1744,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.507N11.679E1343_Europe%2FWarsaw
+736,Intreff - Fuschlberger,Overture,AT,Salzburg,Anzenbergalm,47.7161,13.2459,0,1,2,1,14.5,2.4,0,http://www.gaissauhintersee.at,730,1458,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.716N13.246E1094_Europe%2FWarsaw
+737,Planneralm,OSM,AT,Steiermark,Planneralm,47.4023,14.2054,0,2,2,3,14.5,1.4,0,https://www.planneralm.at/,1587,1955,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.402N14.205E1771_Europe%2FWarsaw
+738,Ramsau am Dachstein,OSM,AT,Steiermark,Schildlehen,47.4233,13.6337,1,0,7,2,14.5,1.5,0,http://www.skiamade.com,1130,1494,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.423N13.634E1312_Europe%2FWarsaw
+739,Lackenhof - Ötscher,OSM,AT,Niederösterreich,Katastralgemeinde Lackenhof,47.8601,15.1596,0,3,4,1,14.4,2.7,0,,812,1430,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.860N15.160E1121_Europe%2FWarsaw
+740,Glungezer,OSM,AT,Tirol,Stiftalm Hochleger,47.2382,11.5378,2,1,2,1,14.2,2.9,0,https://www.glungezerbahn.at/,940,2304,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.238N11.538E1622_Europe%2FWarsaw
+741,Weißsee Gletscherwelt,OSM,AT,Salzburg,Enzingerboden,47.1409,12.6259,3,2,4,0,13.8,3.2,0,http://www.weissee.at/,1477,2579,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.141N12.626E2028_Europe%2FWarsaw
+742,Filzmoos-Neuberg,OSM,AT,Salzburg,Filzmoos,47.4358,13.5016,1,2,4,0,13.8,2.3,1,http://www.skiamade.com/de/winter/skiregionen/salzburger-sportwelt/filzmoos,966,1585,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.436N13.502E1275_Europe%2FWarsaw
+743,Seefeld - Rosshütte,OSM,AT,Tirol,Lehenwald,47.3348,11.218,2,3,2,5,13.7,2.1,4,https://www.seefeld.com,1232,2058,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.335N11.218E1645_Europe%2FWarsaw
+744,Grebenzen,OSM,AT,Steiermark,Katastralgemeinde St. Lambrecht,47.0571,14.3259,1,1,5,1,13.5,1.9,0,http://www.grebenzen.at/,1004,1869,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.057N14.326E1436_Europe%2FWarsaw
+745,Galsterberg,OSM,AT,Steiermark,Katastralgemeinde Pruggern,47.3903,13.8657,1,1,2,1,13.2,2.4,0,,682,1977,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.390N13.866E1329_Europe%2FWarsaw
+746,Unterberg,OSM,AT,Niederösterreich,Annental,47.9365,15.8295,0,0,4,1,12.7,2.1,0,https://www.schigebiet-unterberg.at,675,1336,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.937N15.829E1005_Europe%2FWarsaw
+747,Koralpe,OSM,AT,Kärnten,Goding,46.8009,14.9479,0,1,4,0,12.5,2.2,0,http://www.koralpe-kaernten.at/,1515,2068,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.801N14.948E1791_Europe%2FWarsaw
+748,Radstadt-Altenmarkt,OSM,AT,Salzburg,Altenmarkt im Pongau,47.3603,13.4484,3,2,2,1,12.5,2.7,0,http://www.radstadt-altenmarkt.at/,853,1567,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.360N13.448E1210_Europe%2FWarsaw
+749,Hochrindl,OSM,AT,Kärnten,Hochrindl - Kegel,46.8564,13.9833,0,1,5,1,12.4,1.7,4,https://www.hochrindl.at,1462,1838,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.856N13.983E1650_Europe%2FWarsaw
+750,Zöblen-Schattwald,OSM,AT,Tirol,Schattwald,47.5043,10.461,0,2,2,0,12.3,1.9,0,,1072,1566,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.504N10.461E1319_Europe%2FWarsaw
+751,Muttereralm - Mutters/Götzens,OSM,AT,Tirol,Neu Götzens,47.2156,11.334,2,1,1,2,12.3,3.0,0,,888,1827,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.216N11.334E1357_Europe%2FWarsaw
+752,Maiskogel,OSM,AT,Salzburg,Werkssiedlung,47.2652,12.7279,1,1,2,0,12.2,2.1,0,,763,1726,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.265N12.728E1244_Europe%2FWarsaw
+753,Ehrwald Wettersteinbahnen,OSM,AT,Tirol,Lähngraben Umgebung,47.4055,10.9377,0,2,1,0,12.1,1.5,5,,1001,1490,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.406N10.938E1245_Europe%2FWarsaw
+754,Annaberg,OSM,AT,Niederösterreich,Sägemühle,47.8819,15.3646,0,2,3,2,11.9,2.8,0,,745,1292,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.882N15.365E1018_Europe%2FWarsaw
+755,Ankogel Mallnitz,OSM,AT,Kärnten,Stappitz,47.0303,13.1993,2,0,3,1,11.8,2.9,0,,1269,2633,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.030N13.199E1951_Europe%2FWarsaw
+756,Patscherkofel,OSM,AT,Tirol,Patsch,47.2135,11.4368,1,0,2,2,11.8,2.8,1,https://www.patscherkofelbahn.at/,1005,1964,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.214N11.437E1484_Europe%2FWarsaw
+757,Feuerkogel,OSM,AT,Oberösterreich,Kohlstatt,47.8121,13.7268,2,1,4,2,11.5,3.3,0,https://www.bbds.at/de,465,1676,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.812N13.727E1070_Europe%2FWarsaw
+758,Gurtis/Bazora,OSM,AT,Vorarlberg,Bazora,47.195,9.6285,0,0,3,0,11.4,3.0,0,,635,1394,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.195N9.629E1014_Europe%2FWarsaw
+759,Mariazeller Bürgeralpe,OSM,AT,Steiermark,Sankt Sebastian,47.7825,15.3237,1,2,3,0,11.3,2.9,0,,869,1265,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.782N15.324E1067_Europe%2FWarsaw
+760,Elferlifte Neustift (Stubaital),OSM,AT,Tirol,Obergasse,47.1006,11.3226,1,0,2,0,11.0,5.7,0,,977,2047,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.101N11.323E1512_Europe%2FWarsaw
+761,Weinebene,OSM,AT,Kärnten,Glashütten,46.8343,15.0076,0,0,6,2,11.0,1.3,0,http://www.weinebene.at/,1595,1852,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.834N15.008E1723_Europe%2FWarsaw
+762,Petzen,OSM,AT,Kärnten,Unterort/Podkraj,46.5251,14.7755,1,1,3,0,10.6,1.8,0,,634,1913,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.525N14.775E1273_Europe%2FWarsaw
+763,Fendels,OSM,AT,Tirol,Fendels,47.047,10.6879,1,1,4,0,10.3,2.7,0,,903,2269,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.047N10.688E1586_Europe%2FWarsaw
+764,Dreiländereck - Arnoldstein,OSM,AT,Kärnten,Seltschach,46.5282,13.7213,0,1,6,0,10.3,2.7,0,,688,1547,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.528N13.721E1117_Europe%2FWarsaw
+765,Golzentipp/Obertilliach,OSM,AT,Tirol,Obertilliach,46.723,12.6192,1,0,4,0,10.2,1.5,0,,1431,2226,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.723N12.619E1828_Europe%2FWarsaw
+766,Graukogel,OSM,AT,Salzburg,Katastralgemeinde Badgastein,47.1116,13.1559,0,2,1,0,10.2,2.7,0,http://www.skiamade.com,1073,2011,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.112N13.156E1542_Europe%2FWarsaw
+767,Gemeindealpe Mitterbach,OSM,AT,Niederösterreich,Mitterbach am Erlaufsee,47.8093,15.2649,0,2,2,0,10.2,5.2,0,http://www.gemeindealpe.at/,804,1623,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.809N15.265E1213_Europe%2FWarsaw
+768,Salzstiegl,OSM,AT,Steiermark,Katastralgemeinde Hirschegg-Piber,47.061,14.8726,0,0,5,1,9.7,1.1,0,,1290,1712,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.061N14.873E1501_Europe%2FWarsaw
+769,Hochhäderich,OSM,AT,Vorarlberg,Bolgenach,47.487,9.9875,0,1,4,2,9.6,1.6,0,http://www.skischule-hochhaederich.at/,1216,1514,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.487N9.988E1365_Europe%2FWarsaw
+770,Biberwier - Marienberg,OSM,AT,Tirol,Biberwier,47.3513,10.8947,0,2,3,1,9.6,1.5,0,,1013,1844,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.351N10.895E1428_Europe%2FWarsaw
+771,Vent,OSM,AT,Tirol,Vent,46.8627,10.9048,0,2,2,0,9.6,2.3,0,http://www.vent.at/,1881,2644,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.863N10.905E2262_Europe%2FWarsaw
+772,Heutal,OSM,AT,Salzburg,Heutal,47.6639,12.6322,0,0,3,1,9.5,1.5,0,http://www.heutal.com/,957,1540,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.664N12.632E1248_Europe%2FWarsaw
+773,Karwendel Bergbahn,OSM,AT,Tirol,Pertisau,47.4252,11.698,1,0,3,1,9.5,3.1,0,,932,1490,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.425N11.698E1211_Europe%2FWarsaw
+774,Schetteregg,OSM,AT,Vorarlberg,Schetteregg,47.4134,9.9776,0,1,5,0,9.4,1.3,0,https://linktr.ee/schetteregg?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAdGRleASXmhRleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAadbU-9muoQqQodDWykDUq-XX649neCub9SwFiir7PK2A0I4SynN5LllX8GRdA_aem_Hg7WO1TUlzUKpsvHesYn2Q,1064,1344,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.413N9.978E1204_Europe%2FWarsaw
+775,Füssener Jöchle-Grän,OSM,AT,Tirol,Haller,47.508,10.5794,1,1,2,1,9.4,3.8,0,,1154,1871,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.508N10.579E1512_Europe%2FWarsaw
+776,Mönichkirchen - Mariensee,OSM,AT,Niederösterreich,Tränktörl,47.519,16.0038,0,3,1,1,9.3,2.6,0,,860,1422,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.519N16.004E1141_Europe%2FWarsaw
+777,Karkogel – Abtenau,OSM,AT,Salzburg,Fischbachreit,47.5527,13.3548,1,0,4,0,8.8,1.9,0,,713,1205,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.553N13.355E959_Europe%2FWarsaw
+778,Rieseralm,OSM,AT,Steiermark,Sankt Wolfgang,47.0926,14.6077,0,0,5,0,8.7,1.1,0,http://www.rieseralm.at/,1321,1622,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.093N14.608E1471_Europe%2FWarsaw
+779,Seefeld - Gschwandtkopf,OSM,AT,Tirol,Seefeld in Tirol,47.3163,11.1744,0,1,8,1,8.6,1.3,0,,1179,1495,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.316N11.174E1337_Europe%2FWarsaw
+780,Hahnenkamm Höfen,OSM,AT,Tirol,Holz,47.4755,10.6547,1,1,0,0,8.5,3.0,0,,916,1884,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.475N10.655E1400_Europe%2FWarsaw
+781,Semmering Hirschenkogel,OSM,AT,Niederösterreich,Europadorf,47.6267,15.8323,1,1,0,0,8.5,1.4,12,http://www.semmering.com/,987,1327,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.627N15.832E1157_Europe%2FWarsaw
+782,Flattnitz,OSM,AT,Kärnten,Flattnitz,46.9403,14.0124,0,0,1,1,8.4,2.7,0,,1383,1827,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.940N14.012E1605_Europe%2FWarsaw
+783,Hoch-Imst in Tirol,OSM,AT,Tirol,Hochimst,47.25,10.6953,2,0,1,1,8.2,2.4,0,,1047,2034,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.250N10.695E1540_Europe%2FWarsaw
+784,Monte Popolo - Eben im Pongau,OSM,AT,Salzburg,Edtsiedlung,47.4038,13.4154,0,1,1,1,8.0,2.4,0,https://www.snow-space.com/kontakt,855,1602,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.404N13.415E1228_Europe%2FWarsaw
+785,Tannheim - Neunerköpfle,OSM,AT,Tirol,Schmieden,47.4893,10.5374,1,1,4,0,7.9,1.6,0,,1098,1806,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.489N10.537E1452_Europe%2FWarsaw
+786,Gerlosstein / Hainzenberg,OSM,AT,Tirol,Innerberg,47.2047,11.9088,1,2,1,2,7.8,2.0,0,,922,1830,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.205N11.909E1376_Europe%2FWarsaw
+787,Brunnalm - Hohe Veitsch,OSM,AT,Steiermark,Katastralgemeinde Großveitsch,47.6358,15.4218,0,1,3,1,7.8,1.1,0,http://www.brunnalm-hoheveitsch.at/,1058,1437,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.636N15.422E1247_Europe%2FWarsaw
+788,Nordkette,OSM,AT,Tirol,Hungerburg,47.3014,11.3852,2,2,0,1,7.7,2.5,0,http://www.austria.info/us/vacation-in-austria/dine-fine-in-alpine-sunshine-2285321.html,862,2288,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.301N11.385E1575_Europe%2FWarsaw
+789,Rangger Köpfl,OSM,AT,Tirol,Stiglreith,47.2406,11.2091,3,0,2,0,7.7,1.7,0,,844,1932,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.241N11.209E1388_Europe%2FWarsaw
+790,Königsberg - Hollenstein,OSM,AT,Niederösterreich,Sattel,47.7868,14.7973,0,0,5,0,7.6,1.7,0,,682,1056,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.787N14.797E869_Europe%2FWarsaw
+791,Postalm,OSM,AT,Salzburg,Labenbergalm,47.651,13.4275,0,1,4,1,7.6,2.5,0,http://www.postalm.ski/,1161,1452,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.651N13.428E1306_Europe%2FWarsaw
+792,Sonntag Stein,OSM,AT,Vorarlberg,Unterpartnomalpe,47.2274,9.928,1,1,0,1,7.5,1.8,0,,893,1759,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.227N9.928E1326_Europe%2FWarsaw
+793,Rofan Seilbahn,OSM,AT,Tirol,Neumaurach,47.4354,11.7607,1,2,0,0,7.4,3.0,0,,976,1862,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.435N11.761E1419_Europe%2FWarsaw
+794,Niederalpl,OSM,AT,Steiermark,Niederalpl Ort,47.6829,15.3808,0,1,3,1,7.3,1.9,0,,1053,1418,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.683N15.381E1235_Europe%2FWarsaw
+795,Kellerjoch,OSM,AT,Tirol,Grafenast,47.3214,11.724,0,1,2,2,7.0,2.7,0,http://www.kellerjochbahn.at/,849,1896,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.321N11.724E1372_Europe%2FWarsaw
+796,Heidialm,OSM,AT,Kärnten,Falkertsee,46.8671,13.8282,0,0,3,0,6.9,1.3,0,,1854,2125,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.867N13.828E1989_Europe%2FWarsaw
+797,Puchis Welt in Puchberg,OSM,AT,Niederösterreich,Losenheim,47.7911,15.8285,0,1,1,0,6.9,1.3,0,,767,1211,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.791N15.829E989_Europe%2FWarsaw
+798,Zahmer Kaiser,OSM,AT,Tirol,Durchholzen,47.6323,12.2858,0,1,5,0,6.8,2.7,0,,683,1061,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.632N12.286E872_Europe%2FWarsaw
+799,Gaberl,OSM,AT,Steiermark,Gaberl,47.1061,14.9223,0,0,2,0,6.8,1.7,0,,1297,1549,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.106N14.922E1423_Europe%2FWarsaw
+800,Raggal,OSM,AT,Vorarlberg,Raggal,47.207,9.8362,0,0,3,0,6.7,1.1,0,http://www.skilifte-raggal.com/,963,1253,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.207N9.836E1108_Europe%2FWarsaw
+801,Bergbahn Weissensee,OSM,AT,Kärnten,Schattseite,46.7057,13.2981,0,1,4,0,6.2,2.0,0,,931,1367,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.706N13.298E1149_Europe%2FWarsaw
+802,Niedere Andelsbuch-Bezau,OSM,AT,Vorarlberg,Sonderdach,47.4012,9.9422,1,0,3,0,6.2,1.8,0,,709,1709,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.401N9.942E1209_Europe%2FWarsaw
+803,Zinkenlifte – Dürrnberg (Hallein),OSM,AT,Salzburg,Bad Dürrnberg,47.6523,13.0922,0,1,2,0,6.1,1.6,0,,832,1319,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.652N13.092E1075_Europe%2FWarsaw
+804,Serlesbahnen,OSM,AT,Tirol,Gleins,47.1478,11.4003,1,0,3,0,6.0,2.6,0,http://www.serlesbahnen.com/,956,1682,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.148N11.400E1319_Europe%2FWarsaw
+805,Simonhöhe,OSM,AT,Kärnten,Retschitz-Simonhöhe,46.7782,14.1709,0,0,8,2,6.0,2.1,0,http://www.wix.com/avstrija/simonhohe,1042,1337,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.778N14.171E1189_Europe%2FWarsaw
+806,Gaaler Lifte,OSM,AT,Steiermark,Ingering II,47.2637,14.6863,0,1,1,1,6.0,0.9,10,,855,1224,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.264N14.686E1039_Europe%2FWarsaw
+807,Kristberg-Silbertal,OSM,AT,Vorarlberg,Innerkristberg,47.1042,9.9867,1,0,2,0,5.3,2.5,0,,879,1597,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.104N9.987E1238_Europe%2FWarsaw
+808,Hochlitten-Riefensberg,OSM,AT,Vorarlberg,Riefensberg,47.5099,9.9857,0,0,3,1,5.1,0.9,0,,968,1151,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.510N9.986E1059_Europe%2FWarsaw
+809,Jöchelspitze,OSM,AT,Tirol,Stockach,47.2707,10.3725,1,0,0,1,5.1,2.9,0,,1203,1765,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.271N10.373E1484_Europe%2FWarsaw
+810,Embergeralm,OSM,AT,Kärnten,Amberg,46.7764,13.1511,0,0,2,3,4.8,1.1,0,http://www.embergeralm.at,1660,2118,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.776N13.151E1889_Europe%2FWarsaw
+811,Modriach-Winkel Hoislifte,OSM,AT,Steiermark,Katastralgemeinde Modriach,46.9456,15.0779,0,0,4,0,4.8,0.8,0,,1010,1175,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.946N15.078E1092_Europe%2FWarsaw
+812,Seeberg / Seewiesen,OSM,AT,Steiermark,Seewiesen,47.624,15.2889,0,0,2,0,4.8,1.2,0,,1154,1402,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.624N15.289E1278_Europe%2FWarsaw
+813,Vorhegg,OSM,AT,Kärnten,Laas,46.6831,12.9828,0,1,2,0,4.7,2.6,0,,700,1202,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.683N12.983E951_Europe%2FWarsaw
+814,Aichelberglifte Karlstift,OSM,AT,Niederösterreich,Katastralgemeinde Karlstift,48.5956,14.7474,0,0,2,0,4.6,1.4,0,,886,1047,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.596N14.747E966_Europe%2FWarsaw
+815,Maiszinken,OSM,AT,Niederösterreich,Maiß,47.8608,15.0751,0,0,2,1,4.6,1.3,0,https://www.lunz.at,755,1062,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.861N15.075E908_Europe%2FWarsaw
+816,Sternsteinlifte,OSM,AT,Oberösterreich,Silberhartschlag,48.5571,14.2776,1,0,1,1,4.6,1.6,0,http://www.sternstein.at/seite/10307-Willkommen,812,1102,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.557N14.278E957_Europe%2FWarsaw
+817,Goldegger Buchberg,OSM,AT,Salzburg,Altenhof,47.3116,13.0745,0,0,2,1,4.5,1.6,0,,828,1215,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.312N13.075E1021_Europe%2FWarsaw
+818,Ski Juwel - Reith im Alpbachtal,OSM,AT,Tirol,Reither Anger,47.4069,11.8796,1,0,3,1,4.3,1.6,6,,652,1230,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.407N11.880E941_Europe%2FWarsaw
+819,Teichalm Lifte,OSM,AT,Steiermark,Teichalm,47.3469,15.4563,0,0,2,2,4.2,0.6,0,,1174,1416,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.347N15.456E1295_Europe%2FWarsaw
+820,Arabichl,OSM,AT,Niederösterreich,Katastralgemeinde Trattenbach,47.5715,15.909,0,0,1,0,4.1,1.6,0,,1361,1508,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.572N15.909E1434_Europe%2FWarsaw
+821,Hochlecken,OSM,AT,Oberösterreich,Taferlklause,47.8407,13.618,0,0,3,2,4.1,1.4,5,http://www.hochlecken.at/,767,1084,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.841N13.618E925_Europe%2FWarsaw
+822,Skilift Maria Alm,Overture,AT,Salzburg,Schloßberg,47.4015,12.8873,0,0,2,0,4.1,1.4,0,http://www.ski-mariaalm.at/,780,1207,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.401N12.887E993_Europe%2FWarsaw
+823,Hagenberg Sulzberg-Thal,OSM,AT,Vorarlberg,Thal,47.5327,9.8896,0,0,1,1,4.0,1.2,0,,610,915,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.533N9.890E762_Europe%2FWarsaw
+824,Turmkogellifte Puchenstuben,OSM,AT,Niederösterreich,Brandeben,47.9158,15.282,0,0,2,1,3.9,2.3,0,,723,1135,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.916N15.282E929_Europe%2FWarsaw
+825,Kartitsch / St. Oswald,OSM,AT,Tirol,Wiese,46.7361,12.4933,0,0,1,1,3.8,2.0,0,,1368,1826,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.736N12.493E1597_Europe%2FWarsaw
+826,Sonnberglifte,Overture,AT,Steiermark,Wald am Schoberpaß,47.4585,14.6717,0,0,3,0,3.8,0.9,0,http://www.sonnberglifte.at/,851,1152,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.459N14.672E1001_Europe%2FWarsaw
+827,Hochwechsellifte,Overture,AT,Steiermark,Unter der Alm,47.4832,15.8802,0,0,2,0,3.8,2.6,0,,986,1263,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.483N15.880E1124_Europe%2FWarsaw
+828,Hochbärneck,OSM,AT,Niederösterreich,Katastralgemeinde Anger,47.9249,15.2092,0,0,2,0,3.8,1.1,0,,866,1054,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.925N15.209E960_Europe%2FWarsaw
+829,Schwabenbergarena Turnau,OSM,AT,Steiermark,Katastralgemeinde Turnau,47.5514,15.3519,0,0,4,0,3.6,0.9,1,https://www.schwabenbergarena.at,775,1246,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.551N15.352E1010_Europe%2FWarsaw
+830,Skigebiet Kaltenbach,miejscowość,AT,Oberösterreich,Kaltenbach,47.6934,13.594,1,0,0,0,3.5,3.3,0,,469,1415,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.693N13.594E942_Europe%2FWarsaw
+831,Silvretta-Bielerhöhe,OSM,AT,Tirol,Partenen,46.9183,10.1004,0,0,1,0,3.5,1.8,0,,1904,2071,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.918N10.100E1987_Europe%2FWarsaw
+832,Tirolina - Bergbahn Hinterthiersee,OSM,AT,Tirol,Hinterthiersee,47.5807,12.0656,0,0,1,1,3.3,1.0,0,http://www.tirolina.at/,852,1098,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.581N12.066E975_Europe%2FWarsaw
+833,Gröllerkopf-Übersaxen,OSM,AT,Vorarlberg,Übersaxen,47.2561,9.6861,0,0,2,0,3.3,0.9,0,,1009,1191,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.256N9.686E1100_Europe%2FWarsaw
+834,Embach,OSM,AT,Salzburg,Embach,47.2851,13.0063,0,0,1,1,3.2,1.5,0,,1009,1293,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.285N13.006E1151_Europe%2FWarsaw
+835,Hauereck - St. Kathrein am Hauenstein,OSM,AT,Steiermark,Bergbausiedlung,47.5138,15.6945,0,1,1,0,3.1,1.3,0,http://www.hauereck.com,995,1302,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.514N15.694E1148_Europe%2FWarsaw
+836,Skigebiet Ebnit,miejscowość,AT,Vorarlberg,Ebnit,47.3635,9.7422,0,0,2,0,3.1,1.1,0,,1149,1322,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.364N9.742E1235_Europe%2FWarsaw
+837,Skigebiet Mitterberg,miejscowość,AT,Oberösterreich,Mitterberg,47.9071,13.8181,1,0,1,0,3.1,3.1,0,,425,983,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.907N13.818E704_Europe%2FWarsaw
+838,Gitschtal,OSM,AT,Kärnten,Leditz,46.6808,13.2451,0,0,4,0,3.0,1.1,0,http://www.skifahren-gratis.at/,817,1134,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.681N13.245E975_Europe%2FWarsaw
+839,Skigebiet Scheibladegg,miejscowość,AT,Vorarlberg,Scheibladegg,47.4146,10.0452,0,0,1,1,3.0,1.1,0,,840,1037,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.415N10.045E938_Europe%2FWarsaw
+840,Kaiserau,OSM,AT,Steiermark,Katastralgemeinde Dietmannsdorf,47.5267,14.4888,0,0,3,2,2.9,0.9,0,,1132,1373,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.527N14.489E1252_Europe%2FWarsaw
+841,Viehberg,OSM,AT,Oberösterreich,Tafelberg,48.5606,14.6301,0,0,2,0,2.7,0.9,0,http://www.viehberg.at/deutsch/onlineshop/,960,1108,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.561N14.630E1034_Europe%2FWarsaw
+842,Heumöserlift,OSM,AT,Vorarlberg,Ebnit,47.3446,9.7396,0,0,1,1,2.6,0.9,0,,1039,1223,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.345N9.740E1131_Europe%2FWarsaw
+843,Rotecklift / Tobadill,OSM,AT,Tirol,Schützen,47.1209,10.5163,0,0,1,0,2.6,1.3,0,,1185,1360,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.121N10.516E1272_Europe%2FWarsaw
+844,Seefeld / Birkenlift & Geigenbühellift,OSM,AT,Tirol,Seefeld in Tirol,47.3348,11.183,0,0,3,6,2.6,0.7,0,,1165,1220,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.335N11.183E1192_Europe%2FWarsaw
+845,Familienschiberg St. Jakob im Walde,OSM,AT,Steiermark,Kaltenegg,47.4791,15.7853,0,0,3,0,2.6,0.9,0,https://www.familienschiberg.at/,1006,1189,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.479N15.785E1097_Europe%2FWarsaw
+846,Wexl Arena,OSM,AT,Niederösterreich,Unternberg,47.5764,16.0132,0,0,3,3,2.5,0.7,0,,842,1215,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.576N16.013E1028_Europe%2FWarsaw
+847,Hohentauern,OSM,AT,Steiermark,Pfahlbaudorf,47.4263,14.473,0,0,5,0,2.5,0.8,0,http://www.hotelmoscher.at/,1240,1732,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.426N14.473E1486_Europe%2FWarsaw
+848,Forsteralm,OSM,AT,Oberösterreich,Oberland,47.8958,14.7538,0,0,2,1,2.5,0.6,0,http://www.forsteralm.com/,677,833,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.896N14.754E755_Europe%2FWarsaw
+849,Skilifte Alberschwende,Overture,AT,Vorarlberg,Bühel,47.4486,9.8411,0,0,2,0,2.5,0.8,0,https://www.skilifte-alberschwende.at/,736,942,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.449N9.841E839_Europe%2FWarsaw
+850,Klug Lifte,OSM,AT,Steiermark,Katastralgemeinde Rettenbach-Kloster,46.9078,15.0341,0,0,3,0,2.3,0.7,0,http://www.kluglifte.at/,1319,1462,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.908N15.034E1390_Europe%2FWarsaw
+851,Skigebiet Schwaigrotte,miejscowość,AT,Salzburg,Schwaigrotte,47.4689,13.3744,0,0,1,0,2.2,1.3,0,,956,1158,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.469N13.374E1057_Europe%2FWarsaw
+852,Gföllberglift,OSM,AT,Tirol,Holzgau,47.2609,10.3365,0,0,1,0,2.2,1.4,0,,1107,1330,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.261N10.336E1218_Europe%2FWarsaw
+853,Skilift Hittisberg,Overture,AT,Vorarlberg,Bolgenach,47.4538,9.9801,0,0,1,0,2.1,0.9,0,,808,1010,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.454N9.980E909_Europe%2FWarsaw
+854,Skigebiet Katastralgemeinde St. Corona am Wechsel,miejscowość,AT,Niederösterreich,Katastralgemeinde St. Corona am Wechsel,47.5686,16.0092,0,0,1,0,2.0,1.2,0,,936,1193,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.569N16.009E1064_Europe%2FWarsaw
+855,Wildentallift,OSM,AT,Vorarlberg,Höfle,47.329,10.1715,0,0,1,0,1.9,0.7,0,,1127,1261,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.329N10.171E1194_Europe%2FWarsaw
+856,Rohr im Gebirge,OSM,AT,Niederösterreich,Schirmestal,47.9057,15.7706,0,0,3,1,1.9,0.7,0,,733,921,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.906N15.771E827_Europe%2FWarsaw
+857,Skigebiet Buch,miejscowość,AT,Vorarlberg,Buch,47.4792,9.8143,0,0,2,1,1.9,0.7,0,,697,874,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.479N9.814E785_Europe%2FWarsaw
+858,Skilift Glasenberg,Overture,AT,Oberösterreich,Maria Neustift,47.9465,14.5791,0,0,1,0,1.9,0.7,0,http://www.glasenberg.at/,771,960,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.947N14.579E865_Europe%2FWarsaw
+859,Spechtenseelift - Wörschachwald,OSM,AT,Steiermark,Stainach-Pürgg,47.5647,14.0826,0,0,1,0,1.9,0.5,0,https://www.spechtenseelift.at/,1098,1259,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.565N14.083E1178_Europe%2FWarsaw
+860,Familienskigebiet Prägraten a.G.,OSM,AT,Tirol,Bichl,47.0181,12.367,0,0,2,0,1.9,0.6,0,,1313,1482,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.018N12.367E1397_Europe%2FWarsaw
+861,Rofanlifte Steinberg,OSM,AT,Tirol,Steinberg am Rofan,47.5114,11.7913,0,0,2,1,1.9,0.8,0,,1011,1255,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.511N11.791E1133_Europe%2FWarsaw
+862,Bergaufrodeln,Overture,AT,Steiermark,Hohe Halt,47.0532,14.5357,0,0,1,0,1.8,0.6,0,http://www.bergaufrodel.at/,1590,1755,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.053N14.536E1672_Europe%2FWarsaw
+863,Skigebiet Vils,miejscowość,AT,Tirol,Vils,47.5338,10.6409,0,0,1,0,1.8,1.8,0,,921,1115,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.534N10.641E1018_Europe%2FWarsaw
+864,Skilift Eberschwang,Overture,AT,Oberösterreich,Fleischhacken,48.1417,13.6017,0,0,1,1,1.8,0.6,5,http://www.ski-eberschwang.at/,620,740,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.142N13.602E680_Europe%2FWarsaw
+865,Piesendorf - Nagelköpfl,OSM,AT,Salzburg,Walchen,47.291,12.6778,0,0,1,2,1.7,1.1,0,,845,1084,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.291N12.678E964_Europe%2FWarsaw
+866,Skigebiet Argenau,miejscowość,AT,Vorarlberg,Argenau,47.3175,9.9789,0,0,1,1,1.7,1.4,1,,812,965,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.318N9.979E888_Europe%2FWarsaw
+867,Knittellifte,OSM,AT,Tirol,Untergiblen,47.2843,10.4201,0,0,1,2,1.6,0.9,4,,1052,1233,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.284N10.420E1142_Europe%2FWarsaw
+868,Skigebiet Bichl (Bichl) 1,miejscowość,AT,Tirol,Bichl,47.075,11.4138,0,0,1,1,1.6,0.5,2,,1193,1285,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.075N11.414E1239_Europe%2FWarsaw
+869,Strallegg,OSM,AT,Steiermark,Unterdissau,47.4357,15.7039,0,0,2,0,1.5,1.1,0,,680,988,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.436N15.704E834_Europe%2FWarsaw
+870,Skigebiet Tölderboden,miejscowość,AT,Tirol,Tölderboden,47.1245,10.963,0,0,2,0,1.5,0.7,0,,1526,1667,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.124N10.963E1596_Europe%2FWarsaw
+871,Skilift Lammertal,Overture,AT,Salzburg,Kendlbach,47.5022,13.3736,0,0,1,0,1.5,0.8,0,,903,1077,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.502N13.374E990_Europe%2FWarsaw
+872,Bodental,OSM,AT,Kärnten,Bodental/Poden,46.476,14.2324,0,0,2,1,1.5,0.6,0,,1007,1172,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.476N14.232E1089_Europe%2FWarsaw
+873,Skigebiet Wald (Wald) 1,miejscowość,AT,Salzburg,Wald,47.7928,13.2485,0,0,1,1,1.5,0.8,0,,789,902,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.793N13.248E845_Europe%2FWarsaw
+874,Familienskipark Stanzach,OSM,AT,Tirol,Stanzach,47.3771,10.559,0,0,1,2,1.5,0.7,2,,937,1050,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.377N10.559E993_Europe%2FWarsaw
+875,Holzmeisterlift Sommeralm,Overture,AT,Steiermark,Holzmeister,47.3547,15.5176,0,0,2,0,1.4,0.7,0,http://holzmeisterlift.at/,1242,1383,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.355N15.518E1312_Europe%2FWarsaw
+876,Lechnerberg Ski Slope - Kaprun,Overture,AT,Salzburg,Lechnerdörfl,47.2681,12.7608,0,0,3,2,1.4,0.7,0,http://www.kitzsteinhorn.at/de/skigebiet/lechnerberg-kaprun,772,998,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.268N12.761E885_Europe%2FWarsaw
+877,Arralifte Harmanschlag,OSM,AT,Niederösterreich,Harmanschlag,48.6535,14.7844,0,0,2,0,1.4,0.8,0,,737,850,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.654N14.784E793_Europe%2FWarsaw
+878,Skigebiet Zaller,miejscowość,AT,Tirol,Zaller,47.2896,11.6835,0,0,1,0,1.4,1.4,0,,1250,1510,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.290N11.684E1380_Europe%2FWarsaw
+879,Skigebiet Bichl (Bichl) 2,miejscowość,AT,Tirol,Bichl,46.7937,12.63,0,0,2,0,1.3,1.3,0,,1296,1659,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.794N12.630E1477_Europe%2FWarsaw
+880,Skigebiet Häuserer,miejscowość,AT,Tirol,Häuserer,47.138,11.5474,0,0,1,0,1.3,1.3,0,,1383,1593,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.138N11.547E1488_Europe%2FWarsaw
+881,Skigebiet Sommeralm,miejscowość,AT,Steiermark,Sommeralm,47.3438,15.5393,0,0,1,0,1.3,1.1,0,,1286,1370,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.344N15.539E1328_Europe%2FWarsaw
+882,Skigebiet Kaumberg,miejscowość,AT,Niederösterreich,Kaumberg,48.0186,15.8996,0,0,1,0,1.3,0.8,0,,502,581,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.019N15.900E541_Europe%2FWarsaw
+883,Skigebiet Sonnendorf,miejscowość,AT,Tirol,Sonnendorf,47.5347,12.1531,0,0,2,0,1.3,0.6,0,,629,719,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.535N12.153E674_Europe%2FWarsaw
+884,Kirchschlag,OSM,AT,Oberösterreich,Kirchschlag bei Linz,48.4162,14.2809,0,0,4,0,1.2,0.5,3,,780,894,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.416N14.281E837_Europe%2FWarsaw
+885,Skigebiet Straß,miejscowość,AT,Tirol,Straß,47.428,12.0417,0,0,2,0,1.2,0.5,0,,917,1019,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.428N12.042E968_Europe%2FWarsaw
+886,Skigebiet Katastralgemeinde Preg,miejscowość,AT,Steiermark,Katastralgemeinde Preg,47.2783,14.9818,0,0,2,0,1.2,0.5,0,,908,985,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.278N14.982E946_Europe%2FWarsaw
+887,Hausberglift - Waidring,OSM,AT,Tirol,Waidring,47.5822,12.564,0,0,1,0,1.2,1.2,0,,781,893,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.582N12.564E837_Europe%2FWarsaw
+888,Feistritzsattel,OSM,AT,Niederösterreich,Pfaffen,47.5763,15.8526,0,0,1,0,1.2,1.2,1,,1116,1279,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.576N15.853E1197_Europe%2FWarsaw
+889,Tschardund – Nenzing,OSM,AT,Vorarlberg,Bazul,47.1782,9.6698,0,0,1,0,1.1,1.1,0,,827,995,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.178N9.670E911_Europe%2FWarsaw
+890,Skigebiet Lebach,miejscowość,AT,Salzburg,Lebach,47.8144,13.2107,0,0,2,0,1.1,0.8,0,,750,875,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.814N13.211E812_Europe%2FWarsaw
+891,Schilift Krispl,Overture,AT,Salzburg,Krispl,47.7128,13.1775,0,0,2,0,1.0,0.9,0,,916,1023,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.713N13.178E969_Europe%2FWarsaw
+892,Schilift Obdach,OSM,AT,Steiermark,Obdach,47.0589,14.69,0,0,1,0,1.0,1.0,0,,896,1192,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.059N14.690E1044_Europe%2FWarsaw
+893,Skigebiet Moosegg,miejscowość,AT,Salzburg,Moosegg,47.6107,13.2121,0,0,1,1,1.0,0.5,0,,837,928,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.611N13.212E882_Europe%2FWarsaw
+894,Skigebiet Bärngarten,miejscowość,AT,Salzburg,Bärngarten,47.2458,12.2863,0,0,1,0,1.0,0.6,0,,835,978,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.246N12.286E906_Europe%2FWarsaw
+895,Skigebiet Baien,miejscowość,AT,Vorarlberg,Baien,47.3778,9.8849,0,0,1,0,1.0,0.5,0,,630,805,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.378N9.885E717_Europe%2FWarsaw
+896,Skigebiet Schönau im Mühlkreis,miejscowość,AT,Oberösterreich,Schönau im Mühlkreis,48.4022,14.7168,0,0,2,0,1.0,1.0,0,,716,812,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.402N14.717E764_Europe%2FWarsaw
+897,Skigebiet Katastralgemeinde Kraubathgraben,miejscowość,AT,Steiermark,Katastralgemeinde Kraubathgraben,47.3267,14.9024,0,0,1,0,0.9,0.4,0,,897,992,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.327N14.902E944_Europe%2FWarsaw
+898,Skigebiet Rostock,miejscowość,AT,Steiermark,Rostock,46.8292,15.1269,0,0,1,2,0.9,0.4,0,,895,975,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.829N15.127E935_Europe%2FWarsaw
+899,Schneeberglifte Thiersee,OSM,AT,Tirol,Gschwent,47.5856,12.0928,0,0,2,0,0.9,0.4,0,,793,856,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.586N12.093E824_Europe%2FWarsaw
+900,Skigebiet Katastralgemeinde Thalgauberg,miejscowość,AT,Salzburg,Katastralgemeinde Thalgauberg,47.8672,13.2575,0,0,1,0,0.9,0.9,0,,769,908,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.867N13.258E838_Europe%2FWarsaw
+901,Katzenkopf Leutasch,OSM,AT,Tirol,Seewald,47.3608,11.164,0,1,0,0,0.9,0.9,0,,1129,1361,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.361N11.164E1245_Europe%2FWarsaw
+902,Schneeland Wenigzell,OSM,AT,Steiermark,Katastralgemeinde Strallegg,47.4253,15.7559,0,0,2,1,0.9,0.9,0,http://www.schneeland-wenigzell.at/,942,1124,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.425N15.756E1033_Europe%2FWarsaw
+903,Skigebiet Wenns,miejscowość,AT,Salzburg,Wenns,47.2715,12.3591,0,0,1,1,0.9,0.8,0,,812,863,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.272N12.359E837_Europe%2FWarsaw
+904,Skigebiet Partenen,miejscowość,AT,Vorarlberg,Partenen,46.9679,10.0709,0,0,1,0,0.8,0.8,0,,1072,1150,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.968N10.071E1111_Europe%2FWarsaw
+905,Skigebiet Wald (Wald) 2,miejscowość,AT,Salzburg,Wald,47.7886,13.2516,0,0,1,0,0.8,0.5,0,,800,913,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.789N13.252E856_Europe%2FWarsaw
+906,Nordic Sport Park Sulzberg,Overture,AT,Vorarlberg,Sulzberg,47.5216,9.9094,0,0,1,0,0.8,0.6,0,https://www.nordic-sport-park.at,968,1001,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.522N9.909E984_Europe%2FWarsaw
+907,Brandtner Skilifte,Overture,AT,Oberösterreich,Dorf,48.4148,13.9801,0,0,1,0,0.8,0.5,0,http://ski-hartkirchen.com/?page_id=65,421,515,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.415N13.980E468_Europe%2FWarsaw
+908,Galtwiesenlift,OSM,AT,Tirol,Wald Bichl,47.1942,10.7815,0,0,1,1,0.8,0.4,0,,1184,1270,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.194N10.781E1227_Europe%2FWarsaw
+909,Skilift Frauenstaffel,Overture,AT,Niederösterreich,Götzles,48.793,15.3452,0,0,1,0,0.7,0.7,0,,575,680,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.793N15.345E627_Europe%2FWarsaw
+910,Skigebiet Weißenbach am Lech,miejscowość,AT,Tirol,Weißenbach am Lech,47.4474,10.6313,0,0,1,0,0.7,0.7,0,,903,1038,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.447N10.631E970_Europe%2FWarsaw
+911,Saualpe Eberstein,OSM,AT,Kärnten,Saualpe,46.8324,14.6343,0,0,1,0,0.7,0.7,0,,1576,1716,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.832N14.634E1646_Europe%2FWarsaw
+912,Skigebiet Hochgallmigg,miejscowość,AT,Tirol,Hochgallmigg,47.1113,10.5882,0,0,1,0,0.6,0.6,0,,1367,1539,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.111N10.588E1453_Europe%2FWarsaw
+913,Skigebiet Leisach-Gries,miejscowość,AT,Tirol,Leisach-Gries,46.8058,12.7436,0,0,1,0,0.6,0.6,0,,704,825,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.806N12.744E764_Europe%2FWarsaw
+914,Skigebiet Wald (Wald) 3,miejscowość,AT,Salzburg,Wald,47.7825,13.2478,0,0,1,4,0.6,0.6,0,,789,862,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.782N13.248E825_Europe%2FWarsaw
+915,Skigebiet Radetzkyweg,miejscowość,AT,Tirol,Radetzkyweg,47.449,11.863,0,0,2,0,0.6,0.5,0,,550,636,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.449N11.863E593_Europe%2FWarsaw
+916,Sportarena Liebenau,Overture,AT,Oberösterreich,Liebenau,48.5337,14.8027,0,0,1,0,0.6,0.3,0,http://www.wohnmobilhafen.at/,951,1008,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.534N14.803E979_Europe%2FWarsaw
+917,Schilifte Kleinlobming,OSM,AT,Steiermark,Kleinlobming,47.1491,14.8415,0,0,1,1,0.6,0.5,2,,741,891,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.149N14.841E816_Europe%2FWarsaw
+918,Skigebiet Katastralgemeinde Riegers,miejscowość,AT,Niederösterreich,Katastralgemeinde Riegers,48.902,15.328,0,0,1,0,0.6,0.6,0,,463,549,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.902N15.328E506_Europe%2FWarsaw
+919,Skigebiet Allerheiligen im Mühlkreis,miejscowość,AT,Oberösterreich,Allerheiligen im Mühlkreis,48.303,14.6514,0,0,1,1,0.6,0.5,0,,520,568,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.303N14.651E544_Europe%2FWarsaw
+920,Kolsassberglift,OSM,AT,Tirol,Außerberg,47.2884,11.6454,0,0,1,0,0.6,0.6,0,,752,849,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.288N11.645E800_Europe%2FWarsaw
+921,Skilift Lärchenhof,OSM,AT,Tirol,Hausstatt,47.5789,12.5041,0,0,1,1,0.6,0.6,0,,685,824,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.579N12.504E754_Europe%2FWarsaw
+922,Burglift Stans,OSM,AT,Tirol,Stans,47.368,11.7104,0,0,1,1,0.6,0.5,1,http://www.burglift-stans.at/,568,681,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.368N11.710E624_Europe%2FWarsaw
+923,Skigebiet Rottenmann,miejscowość,AT,Steiermark,Rottenmann,47.5149,14.3646,0,0,1,0,0.6,0.6,0,,792,914,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.515N14.365E853_Europe%2FWarsaw
+924,Skigebiet Katastralgemeinde Reiflingviertel,miejscowość,AT,Steiermark,Katastralgemeinde Reiflingviertel,47.6656,14.6455,0,0,1,0,0.5,0.5,0,,567,701,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.666N14.646E634_Europe%2FWarsaw
+925,Skigebiet Kalte Kuchl,miejscowość,AT,Niederösterreich,Kalte Kuchl,47.8893,15.6866,0,0,2,0,0.5,0.4,0,,712,760,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.889N15.687E736_Europe%2FWarsaw
+926,Skilift Kronberg,OSM,AT,Oberösterreich,Innerlohen,47.9042,13.4992,0,0,1,1,0.5,0.4,2,,541,632,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.904N13.499E586_Europe%2FWarsaw
+927,Skigebiet Brantach,miejscowość,AT,Tirol,Brantach,47.2747,11.5912,0,0,1,0,0.5,0.5,0,,864,972,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.275N11.591E918_Europe%2FWarsaw
+928,Mathon,OSM,AT,Tirol,Mathon,46.9881,10.2393,0,0,1,0,0.5,0.5,0,,1458,1559,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.988N10.239E1508_Europe%2FWarsaw
+929,Skigebiet Virgen,miejscowość,AT,Tirol,Virgen,47.0,12.4595,0,0,1,0,0.5,0.5,0,,1110,1182,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.000N12.460E1146_Europe%2FWarsaw
+930,Skigebiet Birgitz,miejscowość,AT,Tirol,Birgitz,47.2313,11.3052,0,0,1,0,0.5,0.5,0,,874,940,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.231N11.305E907_Europe%2FWarsaw
+931,Jauerling,OSM,AT,Niederösterreich,Katastralgemeinde Obernhof,48.3338,15.3429,0,0,1,1,0.5,0.5,0,http://www.jauerling.at/,854,949,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.334N15.343E901_Europe%2FWarsaw
+932,Zwergberg Furx,OSM,AT,Vorarlberg,Furx,47.2751,9.6902,0,0,0,2,0.5,0.2,0,,1140,1154,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.275N9.690E1147_Europe%2FWarsaw
+933,Schizentrum Rettenbach,OSM,AT,Burgenland,Rettenbach,47.4106,16.2439,0,0,2,0,0.5,0.4,0,,456,539,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.411N16.244E497_Europe%2FWarsaw
+934,Übungslift Rettenegg Filzmoos,Overture,AT,Salzburg,Filzmoos,47.4381,13.5253,0,0,1,0,0.5,0.5,0,,1058,1109,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.438N13.525E1083_Europe%2FWarsaw
+935,Schilift Freistadt,OSM,AT,Oberösterreich,St. Peter,48.5126,14.4839,0,0,1,0,0.5,0.5,0,http://www.schilift-freistadt.at/,586,682,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.513N14.484E634_Europe%2FWarsaw
+936,Brenneralm,OSM,AT,Niederösterreich,Breitenfurt West,48.1291,16.1422,0,0,1,0,0.5,0.5,0,,370,456,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.129N16.142E413_Europe%2FWarsaw
+937,Skigebiet Dormitz,miejscowość,AT,Tirol,Dormitz,47.31,10.8636,0,0,1,0,0.5,0.5,0,,903,1038,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.310N10.864E970_Europe%2FWarsaw
+938,Skigebiet Oberried,miejscowość,AT,Tirol,Oberried,46.783,12.5822,0,0,1,0,0.4,0.4,0,,1267,1378,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.783N12.582E1322_Europe%2FWarsaw
+939,Archenstadllift Rinn,Overture,AT,Tirol,Rinn,47.246,11.4976,0,0,1,0,0.4,0.4,1,http://www.archenstadl-lift.tirol/,935,1016,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.246N11.498E975_Europe%2FWarsaw
+940,Bergbahnen Brandnertal,Overture,AT,Vorarlberg,Brand,47.1055,9.7454,0,0,1,0,0.4,0.4,0,http://www.brandnertal.at/,997,1065,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.105N9.745E1031_Europe%2FWarsaw
+941,Skigebiet Schuster,miejscowość,AT,Tirol,Schuster,46.7243,12.4911,0,0,1,0,0.4,0.4,0,,1323,1422,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.724N12.491E1372_Europe%2FWarsaw
+942,Skigebiet Finsterfiecht,miejscowość,AT,Tirol,Finsterfiecht,47.2914,10.9146,0,0,1,3,0.4,0.4,0,,1029,1103,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.291N10.915E1066_Europe%2FWarsaw
+943,Skigebiet Teuch,miejscowość,AT,Niederösterreich,Teuch,48.1849,15.0116,0,0,1,0,0.4,0.4,0,,391,461,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.185N15.012E426_Europe%2FWarsaw
+944,Skigebiet Massing,miejscowość,AT,Steiermark,Massing,47.5737,15.5559,0,0,1,0,0.4,0.4,0,,863,933,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.574N15.556E898_Europe%2FWarsaw
+945,Skigebiet Pusterwald,miejscowość,AT,Steiermark,Pusterwald,47.3068,14.3711,0,0,1,0,0.4,0.4,0,,1078,1183,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.307N14.371E1130_Europe%2FWarsaw
+946,Skigebiet Katastralgemeinde Purgstall,miejscowość,AT,Steiermark,Katastralgemeinde Purgstall,47.1247,15.5637,0,0,1,0,0.4,0.4,0,,447,503,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.125N15.564E475_Europe%2FWarsaw
+947,Schanz Lift,Overture,AT,Steiermark,Fochnitz,47.4592,15.5956,0,0,1,0,0.4,0.4,0,,1177,1243,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.459N15.596E1210_Europe%2FWarsaw
+948,Skigebiet Klause,miejscowość,AT,Tirol,Klause,47.4694,10.7191,0,0,1,0,0.4,0.4,0,,855,987,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.469N10.719E921_Europe%2FWarsaw
+949,Skigebiet Neuleutasch,miejscowość,AT,Tirol,Neuleutasch,47.3549,11.1791,0,0,1,0,0.4,0.4,0,,1221,1288,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.355N11.179E1254_Europe%2FWarsaw
+950,Hrastlift,Overture,AT,Kärnten,Achomitz/Zahomec,46.5719,13.6151,0,0,1,0,0.4,0.4,1,,549,672,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.572N13.615E610_Europe%2FWarsaw
+951,Skiparadies Sölden,Overture,AT,Tirol,Gries,47.0709,11.0279,0,0,1,1,0.4,0.4,0,https://www.soelden.at,1588,1656,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.071N11.028E1622_Europe%2FWarsaw
+952,Krößbach,OSM,AT,Tirol,Krößbach,47.0771,11.2655,0,0,1,1,0.4,0.4,0,,1095,1178,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.077N11.265E1136_Europe%2FWarsaw
+953,Sonnenberglift in Gries,OSM,AT,Tirol,Gries im Sellrain,47.197,11.1599,0,0,1,0,0.4,0.4,0,,1186,1266,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.197N11.160E1226_Europe%2FWarsaw
+954,Skigebiet Katastralgemeinde Kukmirn,miejscowość,AT,Burgenland,Katastralgemeinde Kukmirn,47.0736,16.1915,0,0,1,0,0.3,0.3,1,,290,349,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.074N16.192E319_Europe%2FWarsaw
+955,Skigebiet Prebl,miejscowość,AT,Kärnten,Prebl,46.9206,14.7942,0,0,1,0,0.3,0.3,1,,919,994,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.921N14.794E956_Europe%2FWarsaw
+956,Skigebiet Glasau,miejscowość,AT,Oberösterreich,Glasau,48.4348,14.288,0,0,1,0,0.3,0.3,0,,763,815,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.435N14.288E789_Europe%2FWarsaw
+957,Bungerloch,OSM,AT,Tirol,Oberer Rotanger,47.2679,10.7531,0,0,0,1,0.3,0.3,0,,839,946,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.268N10.753E892_Europe%2FWarsaw
+958,Eichfeldlift,Overture,AT,Steiermark,Katastralgemeinde Turnau,47.5631,15.3406,0,0,1,0,0.3,0.3,0,,786,838,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.563N15.341E812_Europe%2FWarsaw
+959,Skigebiet Oberau,miejscowość,AT,Tirol,Oberau,47.4428,12.0516,0,0,2,2,0.3,0.3,0,http://www.wildschoenau.com,928,1123,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.443N12.052E1025_Europe%2FWarsaw
+960,Skigebiet Bruckdorf,miejscowość,AT,Salzburg,Bruckdorf,47.1589,13.4817,0,0,1,0,0.3,0.3,0,,1238,1316,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.159N13.482E1277_Europe%2FWarsaw
+961,Skigebiet Alpbach,miejscowość,AT,Tirol,Alpbach,47.3995,11.9475,0,0,1,0,0.3,0.3,1,http://www.alpbacher-gaestehaus.at/,986,1050,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.400N11.947E1018_Europe%2FWarsaw
+962,Skigebiet Gmünd,miejscowość,AT,Tirol,Gmünd,47.2121,12.0025,0,0,1,0,0.3,0.3,0,,1193,1231,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.212N12.002E1212_Europe%2FWarsaw
+963,Skigebiet Bichlberg,miejscowość,AT,Salzburg,Bichlberg,47.4638,13.3761,0,0,1,0,0.3,0.3,0,,946,1021,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.464N13.376E983_Europe%2FWarsaw
+964,Nocksteinlift,Overture,AT,Salzburg,Unterkoppl,47.8184,13.142,0,0,2,0,0.3,0.3,0,http://www.riedlwirt.at/nocksteinlifte,692,782,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.818N13.142E737_Europe%2FWarsaw
+965,Flirsch,OSM,AT,Tirol,Flirsch,47.1509,10.4084,0,0,1,0,0.3,0.3,1,,1157,1226,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.151N10.408E1191_Europe%2FWarsaw
+966,Skigebiet Wildstätt,miejscowość,AT,Tirol,Wildstätt,47.2742,11.615,0,0,1,0,0.3,0.3,0,,1206,1328,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.274N11.615E1267_Europe%2FWarsaw
+967,Yappy's Winterland Kirchdorf in Tirol,OSM,AT,Tirol,Habach,47.5501,12.4549,0,0,1,0,0.3,0.3,0,,639,702,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.550N12.455E670_Europe%2FWarsaw
+968,Schorschi Lift,Overture,AT,Oberösterreich,St. Georgen am Walde,48.3622,14.8957,0,0,1,0,0.3,0.3,0,,724,780,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.362N14.896E752_Europe%2FWarsaw
+969,Sonnenbergbahn,OSM,AT,Tirol,Milders,47.0978,11.2791,0,0,1,0,0.3,0.3,2,,1024,1123,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.098N11.279E1073_Europe%2FWarsaw
+970,Skigebiet Kleindorf,miejscowość,AT,Kärnten,Kleindorf,46.9298,13.1107,0,0,1,0,0.3,0.3,0,,715,778,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.930N13.111E746_Europe%2FWarsaw
+971,Skigebiet Brandenberg,miejscowość,AT,Tirol,Brandenberg,47.4883,11.8994,0,0,1,0,0.3,0.3,0,,912,976,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.488N11.899E944_Europe%2FWarsaw
+972,Skigebiet Kreckelmoos,miejscowość,AT,Tirol,Kreckelmoos,47.4841,10.7325,0,0,1,0,0.3,0.3,0,,864,902,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.484N10.732E883_Europe%2FWarsaw
+973,Goaß,OSM,AT,Niederösterreich,Kiblitz,48.5482,15.9917,0,0,0,1,0.3,0.3,1,,292,336,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.548N15.992E314_Europe%2FWarsaw
+974,Skigebiet Langang,miejscowość,AT,Kärnten,Langang,46.8643,12.877,0,0,1,0,0.3,0.3,0,,924,987,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.864N12.877E955_Europe%2FWarsaw
+975,Happylift – Semmering,OSM,AT,Steiermark,Südhang,47.6338,15.8277,0,0,1,0,0.2,0.2,0,,983,1017,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.634N15.828E1000_Europe%2FWarsaw
+976,Skigebiet Planberg- & Wiesenlifte Pertisau,OSM,AT,Tirol,Pertisau,47.4342,11.7011,0,0,1,0,0.2,0.2,0,,942,1018,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.434N11.701E980_Europe%2FWarsaw
+977,Skigebiet Hilkat,miejscowość,AT,Vorarlberg,Hilkat,47.3694,9.9499,0,0,1,0,0.2,0.2,0,,794,826,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.369N9.950E810_Europe%2FWarsaw
+978,Skigebiet Mösern,miejscowość,AT,Tirol,Mösern,47.3115,11.1527,0,0,1,0,0.2,0.2,0,,1234,1267,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.312N11.153E1250_Europe%2FWarsaw
+979,Skigebiet Grinzens,miejscowość,AT,Tirol,Grinzens,47.2277,11.249,0,0,1,0,0.2,0.2,0,,939,979,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.228N11.249E959_Europe%2FWarsaw
+980,Patscherkofelbahnen,Overture,AT,Tirol,Igls,47.2287,11.4131,0,0,1,0,0.2,0.2,0,http://www.patscherkofelbahnen.at,888,905,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.229N11.413E896_Europe%2FWarsaw
+981,Skilift UNION Maria Schmolln,Overture,AT,Oberösterreich,Maria Schmolln,48.1376,13.2162,0,0,1,0,0.2,0.2,1,http://www.innhauslifte.at/,517,551,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.138N13.216E534_Europe%2FWarsaw
+982,Skilift Floiten Ginzling,OSM,AT,Tirol,Ginzling,47.0991,11.8109,0,0,1,0,0.2,0.2,0,,989,1028,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.099N11.811E1008_Europe%2FWarsaw
+983,Skigebiet Hargelsberg,miejscowość,AT,Oberösterreich,Hargelsberg,48.148,14.4217,0,0,1,0,0.1,0.1,0,,291,320,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/48.148N14.422E305_Europe%2FWarsaw
+984,Pfänder,OSM,AT,Vorarlberg,Oberhaggen,47.5054,9.7661,1,0,0,0,0.0,0.0,0,,413,1020,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.505N9.766E716_Europe%2FWarsaw
+985,Raunigwiese,OSM,AT,Kärnten,Unterkolbnitz,46.8655,13.3198,0,0,1,0,0.0,0.0,0,,619,689,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.865N13.320E654_Europe%2FWarsaw
+986,Skilift Mühldorf,OSM,AT,Kärnten,Mühldorf,46.8585,13.3312,0,0,1,0,0.0,0.0,0,,616,667,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.858N13.331E641_Europe%2FWarsaw
+987,Winterwichtelland,OSM,AT,Tirol,Sillian,46.7446,12.421,0,0,0,1,0.0,0.0,0,,1082,1090,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/46.745N12.421E1086_Europe%2FWarsaw
+988,Schilifte Molln,OSM,AT,Oberösterreich,Molln,47.8809,14.2561,0,0,1,1,0.0,0.0,0,,438,478,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.881N14.256E458_Europe%2FWarsaw
+989,Skigebiet Dalaas,miejscowość,AT,Vorarlberg,Dalaas,47.1185,10.0013,0,0,1,0,0.0,0.0,0,,852,1150,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.118N10.001E1001_Europe%2FWarsaw
+990,Schmoll Lifte,OSM,AT,Steiermark,Steinhaus am Semmering,47.6158,15.7916,0,0,2,0,0.0,0.0,0,http://www.schmoll-lifte.at/,830,958,https://www.meteoblue.com/pl/pogoda/tydzie%C5%84/47.616N15.792E894_Europe%2FWarsaw
