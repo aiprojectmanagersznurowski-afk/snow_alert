@@ -5,12 +5,18 @@ create table public.ustawienia (
   jezyk text not null default 'pl' check (jezyk in ('pl', 'en')),
   kraje text[] not null default '{PL,CZ,SK,AT}'
     check (kraje <@ array['PL', 'CZ', 'SK', 'AT'] and cardinality(kraje) between 1 and 4),
-  miasto text check (char_length(miasto) <= 40),
-  max_km integer check (max_km between 50 and 2000),
+  -- Miejscowość użytkownika: nazwa i jej środek zaokrąglony do ok. 1 km, nigdy dokładny adres.
+  miejsce text check (char_length(miejsce) between 1 and 100),
+  lat numeric(4, 2) check (lat between 40 and 60),
+  lon numeric(4, 2) check (lon between 0 and 30),
+  promien_km integer check (promien_km between 10 and 1000),
+  min_dni integer not null default 1 check (min_dni between 1 and 5), -- ile dni jazdy z rzędu
   tylko_krzeslo boolean not null default true,
   w_dzien boolean not null default true,
   nocna boolean not null default false,
-  zmieniono timestamptz not null default now()
+  zmieniono timestamptz not null default now(),
+  check (num_nulls(miejsce, lat, lon) in (0, 3)),
+  check (promien_km is null or lat is not null)
 );
 create table public.telefony (
   user_id uuid primary key references auth.users on delete cascade,

@@ -30,8 +30,12 @@ select sprawdz((select count(*) = 3 from kody) and (select count(*) = 0 from tel
 insert into auth.users values (:b); insert into telefony values (:b, '48601234567');
 set role authenticated; set t.uid = '00000000-0000-0000-0000-000000000001';
 select sprawdz((select count(*) = 0 from telefony), 'cudzy numer niewidoczny');
-update ustawienia set sms = true, max_km = 300;
-select sprawdz((select max_km = 300 from ustawienia), 'własne ustawienia do zmiany');
+update ustawienia set sms = true, miejsce = 'Kraków', lat = 50.06, lon = 19.94, promien_km = 300, min_dni = 3;
+select sprawdz((select promien_km = 300 and min_dni = 3 from ustawienia), 'własne ustawienia do zmiany');
+do $$ begin update ustawienia set lat = null; raise exception 'BŁĄD: miejsce bez współrzędnych'; exception when check_violation then raise notice 'ok: miejsce tylko ze współrzędnymi'; end $$;
+do $$ begin update ustawienia set miejsce = null, lat = null, lon = null; raise exception 'BŁĄD: promień bez miejsca'; exception when check_violation then raise notice 'ok: promień tylko z miejscem'; end $$;
+do $$ begin update ustawienia set promien_km = 5; raise exception 'BŁĄD: za mały promień'; exception when check_violation then raise notice 'ok: zakres promienia'; end $$;
+do $$ begin update ustawienia set min_dni = 6; raise exception 'BŁĄD: za dużo dni'; exception when check_violation then raise notice 'ok: zakres liczby dni'; end $$;
 do $$ begin insert into ustawienia (user_id) values ('00000000-0000-0000-0000-000000000002'); raise exception 'BŁĄD: zapis na cudze konto'; exception when insufficient_privilege then raise notice 'ok: brak zapisu na cudze konto'; end $$;
 do $$ begin insert into telefony values ('00000000-0000-0000-0000-000000000001', '48600000000'); raise exception 'BŁĄD: numer bez kodu'; exception when insufficient_privilege then raise notice 'ok: numeru nie da się wpisać bez kodu'; end $$;
 do $$ begin perform 1 from kody; raise exception 'BŁĄD: kody widoczne'; exception when insufficient_privilege then raise notice 'ok: kody niewidoczne'; end $$;

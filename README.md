@@ -42,7 +42,15 @@ Panel konta pojawia się dopiero po wpisaniu adresu i klucza publicznego projekt
 2. Włącz logowanie Google i dodaj adres strony do dozwolonych przekierowań.
 3. Ustaw sekrety funkcji: `SMSAPI_TOKEN`, opcjonalnie `SMSAPI_NADAWCA`, `STRONA_URL` (z ukośnikiem na końcu), `LIMIT_SMS_DZIENNIE` i `SMSAPI_TEST=1` do prób bez wysyłki.
 
-Alerty idą raz dziennie o 17:30 czasu polskiego, najwyżej jeden SMS na osobę. Link `?d=2027-01-02&o=1&n=1` otwiera dzień, ośrodek i nocną jazdę bez logowania.
+Alerty idą raz dziennie o 17:30 czasu polskiego, najwyżej jeden SMS na osobę. Link `?d=2027-01-02&o=1&s=3` otwiera dzień, ośrodek i filtr trzech dni jazdy z rzędu bez logowania, a `&n=1` nocną jazdę.
+
+Użytkownik ustawia miejscowość (dowolną z `strona/miejscowosci.json`), promień 10-1000 km w linii prostej, kraje, rodzaj jazdy i długość wyjazdu (1-5 dni). W bazie jest tylko nazwa miejscowości i jej środek.
+
+### Dni jazdy z rzędu
+
+Pierwszy dzień musi spełniać wszystkie warunki. Kolejne dni liczą się, dopóki mieszczą się w progach mrozu, chmur, wiatru i opadów w ciągu dnia; próg świeżego śniegu już ich nie dotyczy. Gdy seria trwa do końca 7-dniowej prognozy, SMS pisze „min.”. Regułę liczą `seria()` w `supabase/functions/_shared/logika.ts` i `run()` w `strona/app.js`.
+
+Przy długości „1 dzień lub więcej” alerty dotyczą pojutrza i najbliższego weekendu, a przy 2 i więcej wyjazdów zaczynających się dowolnego dnia prognozy. Jeden wyjazd to jeden alert.
 
 Testy: `node --experimental-strip-types --test testy/logika.test.ts` oraz `psql -f testy/baza.sql` na pustej bazie.
 
@@ -60,5 +68,6 @@ Logo podmienisz w elemencie `class="logo"` w plikach HTML. Własną domenę usta
 ## Źródła danych
 
 - Ośrodki, trasy i wyciągi: [Overture Maps](https://overturemaps.org), © OpenStreetMap contributors, licencja [ODbL](https://opendatacommons.org/licenses/odbl/). Obejmuje ona też `osrodki.csv` i `strona/osrodki.json`.
+- Miejscowości w panelu alertów (`strona/miejscowosci.json`): [GeoNames](https://www.geonames.org), CC BY 4.0. Nazwy regionów i część nazw miast zmieniono na lokalne.
 - Prognoza: ECMWF IFS przez [Open-Meteo](https://open-meteo.com), CC BY 4.0.
 - Wysokości: [Terrain Tiles](https://registry.opendata.aws/terrain-tiles/).

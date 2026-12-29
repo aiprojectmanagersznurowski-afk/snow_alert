@@ -15,8 +15,7 @@ Deno.serve(async (req) => {
   if (!wolno) return Response.json({ wynik: "brak dostępu" }, { status: 401 });
   if (!smsGotowe()) return Response.json({ wynik: "brak SMSAPI_TOKEN" }, { status: 503 });
 
-  const [p, o, miasta]: [Prognoza, { kolumny: string[]; osrodki: unknown[][] }, Record<string, number[]>] =
-    await Promise.all([plik("prognoza.json"), plik("osrodki.json"), plik("miasta.json")]);
+  const [p, o]: [Prognoza, { kolumny: string[]; osrodki: unknown[][] }] = await Promise.all([plik("prognoza.json"), plik("osrodki.json")]);
   if (Date.now() - Date.parse(p.sprawdzono) > 13 * 3600e3) {
     console.error("Prognoza na stronie jest nieaktualna");
     return Response.json({ wynik: "stara prognoza" }, { status: 503 });
@@ -37,17 +36,18 @@ Deno.serve(async (req) => {
     if (!nr) continue;
     if (wyslane + bledy >= LIMIT) { console.error("Osiągnięto dzienny limit SMS"); break; }
     const byly = new Set(stare!.filter((w) => w.user_id === u.user_id).map((w) => w.dzien + w.pora));
-    const a = alerty(u, osrodki, p, miasta, dzis, byly);
+    const a = alerty(u, osrodki, p, dzis, byly);
     if (!a.length) continue;
     // Najpierw zapis, potem SMS: powtórne uruchomienie nie wyśle tego samego drugi raz.
+    const wpisy = a.flatMap((x) => x.obejmuje.map((dzien) => ({ user_id: u.user_id, dzien, pora: x.pora, osrodek: x.o.id })));
     const { data: zapis, error: e } = await db.from("wyslane")
-      .upsert(a.map((x) => ({ user_id: u.user_id, dzien: x.dzien, pora: x.pora, osrodek: x.o.id })), { onConflict: "user_id,dzien,pora", ignoreDuplicates: true }).select("dzien,pora");
-    if (e || zapis!.length !== a.length) { bledy++; continue; }
+      .upsert(wpisy, { onConflict: "user_id,dzien,pora", ignoreDuplicates: true }).select("dzien,pora");
+    if (e || zapis!.length !== wpisy.length) { bledy++; continue; }
     const blad = await sms(nr, tresc(a, u.jezyk, STRONA), `a${dzis}-${u.user_id.slice(0, 20)}`);
     if (blad) {
       bledy++;
       console.error(blad);
-      for (const x of a) await db.from("wyslane").delete().match({ user_id: u.user_id, dzien: x.dzien, pora: x.pora });
+      for (const { dzien, pora } of wpisy) await db.from("wyslane").delete().match({ user_id: u.user_id, dzien, pora });
     } else wyslane++;
   }
   console.log(JSON.stringify({ wyslane, bledy }));

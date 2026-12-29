@@ -10,6 +10,7 @@ c:{lifts:'Wyciągi',runs:'Trasy',elev:'Wysokość',fc:'Prognoza',way:'Dojazd'},
 lift:[k=>`${k} gondola/kolej`,k=>`${k} krzesło`,k=>`${k} orczyk`,k=>`${k} taśma/lina`],
 long:k=>`najdłuższa ${k} km`,nodata:'brak danych',ok:'Warunki spełnione',
 snow:(s,t)=>`${s} cm śniegu, maks. ${t} °C`,eve:(w,o)=>`wieczorem: porywy ${w} km/h, opad ${o} mm`,dayw:(c,w,o)=>`chmury ${c}%, porywy ${w} km/h, opad w dzień ${o} mm`,
+run:(k,o)=>(o?'co najmniej ':'')+`${k} ${k===1?'dzień':'dni'} jazdy z rzędu`,runx:'Dni jazdy z rzędu: ',runt:'pierwszy dzień spełnia wszystkie warunki, a kolejne spełniają te same progi mrozu, chmur, wiatru i opadów w ciągu dnia. Nowy śnieg nie jest już wymagany. Prognoza sięga 7 dni i im dalszy dzień, tym jest mniej pewna.',
 gm:'Trasa w Google Maps',mb:'Prognoza',mba:'Prognoza Meteoblue: ',
 lead:t=>`Czerwone punkty mają świeży śnieg, mróz i dobrą pogodę naraz. Sprawdzono ${t}.`,
 alert:(o,d)=>`Alert: ${o}, ${d}. `,past:'Termin tego alertu już minął. Poniżej jest aktualna prognoza. ',gone:'Według najnowszej prognozy ten ośrodek nie spełnia już wszystkich warunków. ',
@@ -28,6 +29,7 @@ c:{lifts:'Lifts',runs:'Runs',elev:'Elevation',fc:'Forecast',way:'Directions'},
 lift:[k=>`${k} gondola/cable car`,k=>`${k} chairlift`,k=>`${k} drag lift`,k=>`${k} carpet/rope tow`],
 long:k=>`longest ${k} km`,nodata:'no data',ok:'Conditions met',
 snow:(s,t)=>`${s} cm of snow, max. ${t} °C`,eve:(w,o)=>`evening: gusts ${w} km/h, precipitation ${o} mm`,dayw:(c,w,o)=>`cloud ${c}%, gusts ${w} km/h, daytime precipitation ${o} mm`,
+run:(k,o)=>(o?'at least ':'')+`${k} ski ${k===1?'day':'days'} in a row`,runx:'Ski days in a row: ',runt:'the first day meets every condition, and the following days stay within the same limits for frost, cloud, wind and daytime precipitation. New snow is no longer required. The forecast covers 7 days and gets less certain further ahead.',
 gm:'Route in Google Maps',mb:'Forecast',mba:'Meteoblue forecast: ',
 lead:t=>`Red dots have fresh snow, frost and good weather all at once. Checked ${t}.`,
 alert:(o,d)=>`Alert: ${o}, ${d}. `,past:'The date of this alert has passed. The current forecast is below. ',gone:'In the latest forecast this resort no longer meets every condition. ',
@@ -49,7 +51,10 @@ fd=(s,o)=>dt(s).toLocaleDateString(LOC,o),
 safe=u=>/^https?:\/\//.test(u)?u:null,
 mbl=u=>L==='en'?u.replace('/pl/pogoda/tydzie%C5%84/','/en/weather/week/'):u;
 const pass=r=>{const q=$('q').value.trim().toLowerCase();return(!q||(r.name+' '+r.town+' '+r.region).toLowerCase().includes(q))&&(!$('kr').value||r.country===$('kr').value)&&(!night()||r.lit_runs>0)&&r.longest_run_km>=+$('dl').value&&(!+$('od').value||km(r)===null||km(r)<=+$('od').value)&&(!$('kz').checked||r.gondolas+r.chairs>0)};
-const night=()=>$('noc').checked,okd=(r,i)=>r.f&&r.f[i]&&r.f[i][night()?10:5],hit=r=>okd(r,day);
+const night=()=>$('noc').checked,
+// Dni jazdy z rzędu od dnia i; ta sama reguła co seria() w supabase/functions/_shared/logika.ts
+run=(r,i)=>{if(!r.f?.[i]?.[5])return 0;let j=i+1;while(j<r.f.length&&(r.f[j]?.[5]||r.f[j]?.[11]))j++;return j-i},
+okd=(r,i)=>night()?r.f?.[i]?.[10]:run(r,i)>=+$('mi').value&&run(r,i),hit=r=>okd(r,day);
 function map(list){const s=$('map'),W=s.clientWidth||600,k=Math.cos(51.2*rad),x0=9.4,x1=24.2,y0=46.3,y1=54.9,z=W/((x1-x0)*k),h0=(y1-y0)*z,X=l=>(l-x0)*k*z,Y=l=>(y1-l)*z;
 s.setAttribute('viewBox',`0 0 ${W} ${h0}`);s.replaceChildren();
 for(const c in G)s.append(sv('path',{class:'c',d:'M'+G[c].map(p=>X(p[0]).toFixed(1)+' '+Y(p[1]).toFixed(1)).join('L')+'Z'}));
@@ -67,7 +72,7 @@ td('',nm,el('small',[r.town,r.region,KR[r.country]].filter(Boolean).join(', ')))
 td(T.c.lifts,[r.gondolas,r.chairs,r.drags,r.other_lifts].map((k,i)=>k&&T.lift[i](k)).filter(Boolean).join(', '));
 td(T.c.runs,r.pistes_km?n(r.pistes_km)+' km':T.nodata,el('small',r.longest_run_km?T.long(n(r.longest_run_km)):''));
 td(T.c.elev,r.elev_bottom+'–'+r.elev_top+' m');
-const f=r.f&&r.f[day],k=hit(r)?[el('span',T.ok,'ok')]:[];
+const f=r.f&&r.f[day],u=run(r,day),k=hit(r)?[el('span',T.ok,'ok')]:[];if(!night()&&u)k.push(el('div',T.run(u,day+u===r.f.length),'run'));
 if(!f)td(T.c.fc,T.nodata);else if(night())td(T.c.fc,...k,el('div',T.snow(f[6],n(f[7]))),el('small',T.eve(f[8],n(f[9]))));else td(T.c.fc,...k,el('div',T.snow(f[0],n(f[1]))),el('small',T.dayw(f[2],f[3],n(f[4]))));
 const g=el('a',T.gm);g.href=`https://www.google.com/maps/dir/?api=1&destination=${r.lat},${r.lon}`+(M[$('st').value]?'&origin='+encodeURIComponent($('st').value):'');td(T.c.way,...(km(r)===null?[]:[el('div',km(r)+' km')]),g);
 const a=el('a',T.mb);a.href=mbl(r.meteoblue);a.setAttribute('aria-label',T.mba+r.name);td('Meteoblue',a);return tr}));
@@ -77,16 +82,16 @@ R=o.osrodki.map(v=>{const r=Object.fromEntries(o.kolumny.map((k,i)=>[k,v[i]]));r
 P.dni.forEach((d,i)=>{const b=el('button');b.append(el('b',fd(d,{weekday:'short',day:'numeric',month:'numeric'})),el('small',''));b.addEventListener('click',()=>{day=i;lim=40;draw()});$('days').append(b)});
 const c=P.progi,best=P.dni.map((_,i)=>R.filter(r=>r.f&&r.f[i]&&r.f[i][5]).length),ti=P.cele.map(d=>P.dni.indexOf(d)).filter(i=>i>=0);day=ti.reduce((a,b)=>best[b]>best[a]?b:a,ti[0]??0);
 // Link z alertu: ?d=RRRR-MM-DD&o=id ośrodka&n=1 (nocna jazda)
-const qd=QS.get('d'),qi=P.dni.indexOf(qd);if(/^\d{4}-\d\d-\d\d$/.test(qd||'')){fo=R.find(r=>r.id===+QS.get('o'))||null;$('noc').checked=QS.get('n')==='1';
-if(qi>=0){day=qi;if(fo)note=T.alert(fo.name,fd(qd,{weekday:'long',day:'numeric',month:'long'}))+(hit(fo)?'':T.gone)}else{fo=null;note=T.past}}
+const qd=QS.get('d'),qi=P.dni.indexOf(qd);if(/^\d{4}-\d\d-\d\d$/.test(qd||'')){fo=R.find(r=>r.id===+QS.get('o'))||null;$('noc').checked=QS.get('n')==='1';if(/^[1-5]$/.test(QS.get('s')||''))$('mi').value=QS.get('s');
+if(qi>=0){day=qi;if(fo)note=T.alert(fo.name,fd(qd,{weekday:'long',day:'numeric',month:'long'}))+(hit(fo)?(night()?'':cap(T.run(run(fo,day),day+run(fo,day)===fo.f.length))+'. '):T.gone)}else{fo=null;note=T.past}}
 const t=s=>new Date(s).toLocaleString(LOC,{timeZone:'Europe/Warsaw',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'});
 $('lead').textContent=T.lead(t(P.sprawdzono));if(note)$('lead').prepend(el('b',note));
 const[a,b]=c.godziny_jazdy;$('rules').append(...T.rules(c,a,b).map(([k,v,x])=>{const e=el('li');e.append(el('b',k+': '),v,el('span',x));return e}));
-$('nrule').append(el('b',T.night[0]),T.night[1](...c.nocna_godziny));$('src').textContent=T.src(t(P.model),t(P.sprawdzono));
+$('nrule').append(el('b',T.night[0]),T.night[1](...c.nocna_godziny));const rx=el('p');rx.append(el('b',T.runx),T.runt);$('nrule').after(rx);$('src').textContent=T.src(t(P.model),t(P.sprawdzono));
 const y=$('why');y.hidden=false;document.addEventListener('click',e=>{if(!y.contains(e.target))y.open=false});addEventListener('keydown',e=>{if(e.key==='Escape'&&y.open){y.open=false;y.firstElementChild.focus()}});
 for(const m in M){const o=el('option',L==='en'&&m==='Warszawa'?'Warsaw':m);o.value=m;$('st').append(o)}try{$('st').value=localStorage.getItem('start')||''}catch{}
 $('st').addEventListener('input',()=>{try{localStorage.setItem('start',$('st').value)}catch{}});
-for(const i of['q','kr','dl','kz','ok','st','od','noc'])$(i).addEventListener('input',()=>{lim=40;draw()});$('more').addEventListener('click',()=>{lim+=80;draw()});
+for(const i of['q','kr','dl','kz','ok','st','od','noc','mi'])$(i).addEventListener('input',()=>{lim=40;draw()});$('more').addEventListener('click',()=>{lim+=80;draw()});
 draw();let w=innerWidth;addEventListener('resize',()=>{if(innerWidth!==w){w=innerWidth;draw()}})}).catch(()=>{$('lead').textContent=T.err});
 for(const a of document.querySelectorAll('.lang a'))if(location.search&&!QS.has('code'))a.href=a.getAttribute('href')+location.search;
 if(window.SNOW?.url&&window.SNOW.klucz){const s=document.createElement('script');s.src=BASE+'konto.js';document.body.append(s)}
