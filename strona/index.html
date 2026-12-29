@@ -16,6 +16,11 @@ header{background:var(--sky);color:#fff}
 header .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px;align-items:center}
 h1{font-size:clamp(32px,4.4vw,50px);line-height:1.05;margin:0 0 14px;font-weight:800}
 header p{margin:0 0 18px;max-width:46ch}
+#why{position:relative;margin:0 0 18px;width:fit-content;max-width:100%}
+#why summary{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer;list-style:none;font-weight:600;text-decoration:underline;text-underline-offset:4px}#why summary::-webkit-details-marker{display:none}
+#why i{font-style:normal;font-weight:800;text-decoration:none;display:inline-grid;place-items:center;width:22px;height:22px;border:2px solid;border-radius:50%;font-size:14px;line-height:1}
+#tip{position:absolute;z-index:5;top:100%;left:0;width:min(400px,90vw);background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:14px 16px;box-shadow:0 8px 24px #0004}
+#tip p{margin:0 0 8px}#tip p:last-child{margin:0;color:var(--mut);font-size:14px}#tip ul{margin:0 0 10px;padding-left:20px}
 #days{display:flex;flex-wrap:wrap;gap:8px}
 button,select,input{font:inherit;min-height:44px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:6px 12px}
 button{cursor:pointer}:focus-visible{outline:3px solid #ffd23c;outline-offset:2px}
@@ -38,7 +43,7 @@ a{color:var(--link)}#more{margin-top:16px}.note{color:var(--mut);font-size:14px;
 @media(max-width:700px){thead{display:none}tr{display:grid;padding:12px 0;border-bottom:1px solid var(--line)}td{border:0;padding:2px 0;display:grid;grid-template-columns:7em minmax(0,1fr)}td::before{content:attr(data-l);color:var(--mut);font-size:14px}td:first-child{display:block}td:first-child::before{content:none}}
 </style></head><body>
 <header class="band"><div class="in"><div>
-<h1 id="h">Radar świeżego śniegu</h1><p id="lead">Wczytuję prognozę…</p><div id="days" role="group" aria-label="Dzień"></div></div>
+<h1 id="h">Radar świeżego śniegu</h1><p id="lead">Wczytuję prognozę…</p><details id="why" hidden><summary><i aria-hidden="true">?</i>Jakie warunki musi spełnić ośrodek?</summary><div id="tip"><p>Czerwony punkt pojawia się, gdy wszystkie warunki są spełnione jednocześnie:</p><ul id="rules"></ul><p id="nrule"></p></div></details><div id="days" role="group" aria-label="Dzień"></div></div>
 <svg id="map" role="img" aria-label="Mapa ośrodków; czerwone punkty spełniają warunki w wybranym dniu"></svg></div></header>
 <main class="band"><div class="in">
 <div class="f">
@@ -53,7 +58,6 @@ a{color:var(--link)}#more{margin-top:16px}.note{color:var(--mut);font-size:14px;
 <p id="cnt" aria-live="polite"></p>
 <table><thead><tr><th>Ośrodek<th>Wyciągi<th>Trasy<th>Wysokość<th>Prognoza na wybrany dzień<th>Dojazd<th>Meteoblue</tr></thead><tbody id="tb"></tbody></table>
 <button id="more" hidden>Pokaż więcej</button>
-<p class="note" id="rule"></p>
 <p class="note">Baza powstała z danych map (Overture Maps, © OpenStreetMap contributors, ODbL). Długości tras, liczby wyciągów i część nazw są przybliżone, a wyciąg na mapie może być w tym sezonie nieczynny. Odległość jest liczona w linii prostej, drogą będzie dalej. Prognoza: ECMWF IFS przez Open-Meteo (CC BY 4.0), liczona dla połowy wysokości ośrodka. Meteoblue korzysta z własnych modeli, więc liczby mogą się różnić.</p>
 <p class="note">Strona nie sprawdza, czy ośrodek jest otwarty. Przed wyjazdem zajrzyj na jego stronę. Kod i dane: <a href="https://github.com/aiprojectmanagersznurowski-afk/snow_alert">GitHub</a>.</p>
 </div></main>
@@ -96,7 +100,9 @@ P.dni.forEach((d,i)=>{const b=el('button');b.append(el('b',fd(d,{weekday:'short'
 const c=P.progi,best=P.dni.map((_,i)=>R.filter(r=>r.f[i]&&r.f[i][5]).length),ti=P.cele.map(d=>P.dni.indexOf(d)).filter(i=>i>=0);day=ti.reduce((a,b)=>best[b]>best[a]?b:a,ti[0]??0);
 const t=s=>new Date(s).toLocaleString('pl-PL',{timeZone:'Europe/Warsaw',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'});
 $('lead').textContent=`Czerwone punkty mają świeży śnieg, mróz i dobrą pogodę naraz. Sprawdzono ${t(P.sprawdzono)}.`;
-$('rule').textContent=`Warunki: co najmniej ${c.min_swiezy_snieg_cm} cm śniegu w ${c.okno_sniegu_h} godzin przed startem o ${c.godziny_jazdy[0]}:00, a między ${c.godziny_jazdy[0]}:00 a ${c.godziny_jazdy[1]}:00 temperatura stale poniżej ${c.max_temperatura_c} °C, średnie zachmurzenie do ${c.max_zachmurzenie_proc}%, porywy do ${c.max_poryw_kmh} km/h i najwyżej ${c.max_opad_w_dzien_mm} mm opadu. Nocna jazda: te same progi od ${c.nocna_godziny[0]}:00 do ${c.nocna_godziny[1]}:00, bez zachmurzenia, tylko stoki oznaczone na mapie jako oświetlone.`;
+const[a,b]=c.godziny_jazdy;$('rules').append(...[`Świeży śnieg: co najmniej ${c.min_swiezy_snieg_cm} cm w ciągu ${c.okno_sniegu_h} godzin przed ${a}:00`,`Mróz: poniżej ${c.max_temperatura_c} °C przez cały czas od ${a}:00 do ${b}:00`,`Chmury: średnio najwyżej ${c.max_zachmurzenie_proc}% nieba`,`Wiatr: porywy do ${c.max_poryw_kmh} km/h`,`Opady w ciągu dnia: najwyżej ${n(c.max_opad_w_dzien_mm)} mm`].map(x=>el('li',x)));
+$('nrule').textContent=`Nocna jazda: te same progi, ale od ${c.nocna_godziny[0]}:00 do ${c.nocna_godziny[1]}:00 i bez warunku o chmurach. Liczą się tylko oświetlone stoki.`;
+const y=$('why');y.hidden=false;document.addEventListener('click',e=>{if(!y.contains(e.target))y.open=false});addEventListener('keydown',e=>{if(e.key==='Escape'&&y.open){y.open=false;y.firstChild.focus()}});
 for(const m in M)$('st').append(el('option',m));try{$('st').value=localStorage.getItem('start')||''}catch{}
 $('st').addEventListener('input',()=>{try{localStorage.setItem('start',$('st').value)}catch{}});
 for(const i of['q','kr','dl','kz','ok','st','od','noc'])$(i).addEventListener('input',()=>{lim=40;draw()});$('more').addEventListener('click',()=>{lim+=80;draw()});
