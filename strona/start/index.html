@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pl" data-baza="../"><head><meta charset="utf-8">
+<title>Snow Alert – gdzie jechać na świeży śnieg</title>
+<meta name="description" content="Snow Alert pokazuje, w których z 990 ośrodków w Polsce, Czechach, Słowacji i Austrii będzie świeży śnieg, mróz i dobra pogoda tego samego dnia.">
+<meta property="og:title" content="Snow Alert – gdzie jechać na świeży śnieg"><meta property="og:description" content="Snow Alert pokazuje, w których z 990 ośrodków w Polsce, Czechach, Słowacji i Austrii będzie świeży śnieg, mróz i dobra pogoda tego samego dnia."><meta property="og:type" content="website"><meta property="og:url" content="https://aiprojectmanagersznurowski-afk.github.io/snow_alert/start/"><meta property="og:image" content="https://aiprojectmanagersznurowski-afk.github.io/snow_alert/start/podglad-pl.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://aiprojectmanagersznurowski-afk.github.io/snow_alert/start/"><link rel="alternate" hreflang="pl" href="https://aiprojectmanagersznurowski-afk.github.io/snow_alert/start/"><link rel="alternate" hreflang="en" href="https://aiprojectmanagersznurowski-afk.github.io/snow_alert/en/start/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b5cad'/%3E%3Cpath d='M16 5v22M6.5 10.500l19 11M25.500 10.500l-19 11' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../styl.css"><link rel="stylesheet" href="../start/start.css"></head><body>
+<header class="band start"><div class="in top"><a class="logo" href="./"><!-- Miejsce na logo: podmień ten znak svg --><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3v26M4.700 9.500l22.600 13M27.300 9.500l-22.600 13" stroke="currentColor" stroke-width="3.500" stroke-linecap="round"/></svg>Snow Alert</a>
+<nav class="lang" aria-label="Język"><a href="./" lang="pl" hreflang="pl" aria-current="page" title="Polski">PL</a><a href="../en/start/" lang="en" hreflang="en" title="English">EN</a></nav></div>
+<div class="in lead"><h1>Jedź tam, gdzie spadnie świeży śnieg</h1><div><p>Snow Alert przegląda prognozę dla 990 ośrodków w Polsce, Czechach, Słowacji i Austrii. Pokazuje te, w których świeży śnieg, mróz i dobra pogoda trafią się tego samego dnia.</p><a class="cta" href="../">Otwórz mapę</a></div></div>
+<p class="in" id="fail" hidden>Nie udało się wczytać prognozy. Odśwież stronę albo otwórz mapę.</p>
+<div class="in" id="demo"><svg id="map" role="img" aria-label="Mapa ośrodków z zaznaczonym promieniem; te same ośrodki są na liście obok"></svg>
+<div class="side"><div id="set"><label>Wyjazd z<select id="city"></select></label><label><span>Promień: <output id="radv" for="rad"></output></span><input id="rad" type="range" min="50" max="600" step="25" value="200"></label></div>
+<div id="sign"><div class="rim"><h2 id="where"></h2><div id="list" aria-live="polite"></div></div></div>
+<p class="hint">Możesz też kliknąć mapę w miejscu, z którego wyjeżdżasz. Czerwone punkty spełnią warunki w ciągu 7 dni, a te z pustym środkiem leżą poza promieniem. Odległość liczymy w linii prostej.</p></div></div></header>
+<main>
+<section class="band sec"><div class="in two"><div><h2>SMS, gdy warto się pakować</h2><p>Podajesz, skąd wyjeżdżasz i jak daleko chcesz jechać. Gdy w tym promieniu zapowiadają się dobre warunki, dostajesz SMS z nazwą ośrodka, liczbą dobrych dni i linkiem do mapy.</p><p id="soon">Alerty SMS uruchomimy wkrótce. Mapa z prognozą działa już teraz, bez logowania.</p><p id="live" hidden><a href="../">Zaloguj się na mapie przez Google i ustaw swój alert</a></p></div>
+<figure class="sms" id="smsbox"><p id="smst"></p><figcaption id="cap"></figcaption></figure></div></section>
+<section class="band sec"><div class="in"><h2>Jeden dzień czy długi weekend?</h2><p>Po opadach liczymy, ile dni z rzędu utrzymają się mróz i dobra pogoda. Od razu widać, czy opłaca się rezerwować nocleg.</p><div id="weekbox"><p id="wname"></p><ol id="week"></ol></div></div></section>
+<section class="band sec" id="rulebox"><div class="in"><h2>Kiedy dzień jest dobry</h2><p>Wszystkie warunki muszą być spełnione jednocześnie. Prognozę liczymy dla połowy wysokości ośrodka.</p><dl id="rules"></dl><p class="note" style="margin-top:20px">Snow Alert nie sprawdza, czy ośrodek jest otwarty ani jak gruba jest pokrywa. Przed wyjazdem zajrzyj na jego stronę.</p></div></section>
+</main>
+<footer class="band end"><div class="in"><h2>Sprawdź, gdzie pojedziesz w tym tygodniu</h2><a class="cta" href="../">Otwórz mapę</a>
+<p class="small">Prognoza: ECMWF IFS przez <a href="https://open-meteo.com">Open-Meteo</a> (CC BY 4.0). Ośrodki: Overture Maps, © OpenStreetMap contributors (ODbL). <a href="../prywatnosc.html">Polityka prywatności</a>. <a href="https://github.com/aiprojectmanagersznurowski-afk/snow_alert">GitHub</a>.</p></div></footer>
+<script src="../konfiguracja.js"></script><script src="../start/start.js"></script></body></html>
