@@ -48,7 +48,7 @@ Uruchomienie:
 
 1. W konsoli Neon połącz projekt z tym repozytorium (Integrations → GitHub). Powstaną `NEON_API_KEY` i `NEON_PROJECT_ID`.
 2. W Google Cloud utwórz klienta OAuth typu „Web application” z adresem powrotu `<adres funkcji api>powrot`.
-3. W GitHubie (Settings → Secrets and variables → Actions) dodaj sekrety `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` i `SMSAPI_TOKEN`. Opcjonalne zmienne: `SMSAPI_NADAWCA`, `SMSAPI_TEST=1` (próby bez wysyłki), `LIMIT_SMS_DZIENNIE`, `STRONA_URL` (z ukośnikiem na końcu).
+3. W GitHubie (Settings → Secrets and variables → Actions) dodaj sekrety `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` i `SMSAPI_TOKEN`. Opcjonalne zmienne: `SMSAPI_NADAWCA` (domyślnie „Snow Alert”), `SMSAPI_TEST=1` (próby bez wysyłki), `LIMIT_SMS_DZIENNIE`, `STRONA_URL` (z ukośnikiem na końcu).
 4. Uruchom workflow „Neon”, a potem wpisz adres funkcji `api` do `strona/konfiguracja.js`. Dopiero wtedy pojawi się panel konta.
 
 Alerty idą raz dziennie o 17:30 czasu polskiego, najwyżej jeden SMS na osobę. Link `?d=2027-01-02&o=1&s=3` otwiera dzień, ośrodek i filtr trzech dni jazdy z rzędu bez logowania, a `&n=1` nocną jazdę.

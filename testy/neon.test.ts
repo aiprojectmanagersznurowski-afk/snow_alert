@@ -49,6 +49,8 @@ test("logowanie przez Google", async () => {
   const zly = await api.fetch(new Request(`${A}powrot?code=g&state=obcy`, { headers: { cookie: ciastko.split(";")[0] } }));
   assert.equal(zly.headers.get("location"), L + "/?logowanie=blad");
   assert.equal((await api.fetch(new Request(A + "logowanie?wyzwanie=x"))).status, 400);
+  const wlasna = await api.fetch(new Request(`${A}logowanie?wyzwanie=${wyzwanie}`, { headers: { "x-forwarded-host": "api.snowalert.pl" } }));
+  assert.equal(new URL(wlasna.headers.get("location")!).searchParams.get("redirect_uri"), "https://api.snowalert.pl/powrot");
   const w = await kodWejscia("en"), kod = w.searchParams.get("code");
   assert.equal(w.pathname, "/en/");
   assert.equal((await post("sesja", { kod, sekret: "inny" })).status, 401);
@@ -71,6 +73,7 @@ test("numer telefonu i ustawienia", async () => {
   assert.equal((await post("wyslij", { numer: "+1 202 555 0100" }, t)).wynik, "numer");
   assert.equal((await post("wyslij", { numer: "601 234 567" }, t)).wynik, "ok");
   assert.equal((await post("wyslij", { numer: "601 234 567" }, t)).wynik, "czekaj");
+  assert.equal(smsy.at(-1)!.from, "Snow Alert");
   const kod = /kod to (\d{6})/.exec(smsy.at(-1)!.message)![1];
   assert.equal((await post("potwierdz", { kod: kod === "000000" ? "000001" : "000000" }, t)).wynik, "kod");
   assert.equal((await post("potwierdz", { kod }, t)).wynik, "ok");
