@@ -1,7 +1,7 @@
 import { createHash, createHmac, randomBytes } from "node:crypto";
 import pg from "pg";
 
-export const STRONA = process.env.STRONA_URL || "https://aiprojectmanagersznurowski-afk.github.io/snow_alert/";
+export const STRONA = process.env.STRONA_URL || "https://snowalert.pl/";
 export const db = new pg.Pool({ connectionString: process.env.DATABASE_URL, max: 5 });
 db.on("error", (e) => console.error("baza:", e.message)); // zerwane bezczynne połączenie nie może zatrzymać funkcji
 

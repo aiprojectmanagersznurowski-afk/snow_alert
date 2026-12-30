@@ -29,9 +29,9 @@ test("filtry", () => {
 test("treść mieści się w dwóch SMS-ach i jest w ASCII", () => {
   const a = alerty({ ...u, nocna: true }, osrodki, p, "2026-12-31", new Set());
   for (const l of ["pl", "en"]) {
-    const t = tresc(a, l, "https://aiprojectmanagersznurowski-afk.github.io/snow_alert/");
+    const t = tresc(a, l, "https://snowalert.pl/");
     console.log(t.length, t); assert.ok(t.length <= 306); assert.match(t, /^[\x20-\x7e]+$/);
-    assert.match(t, l === "en" ? /\/en\/\?d=2027-01-02&o=2$/ : /snow_alert\/\?d=2027-01-02&o=2$/);
+    assert.match(t, l === "en" ? /\/en\/\?d=2027-01-02&o=2$/ : /snowalert\.pl\/\?d=2027-01-02&o=2$/);
   }
   for (const r of osrodki) assert.ok(tresc([{ ...a[0], o: r, km: 1234, ile: 990, min_dni: 5, seria: { ile: 5, otwarta: false } }], "pl", "https://snowalert.pl/").length <= 160);
 });

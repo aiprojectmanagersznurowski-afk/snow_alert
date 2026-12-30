@@ -8,8 +8,6 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
-  pages: write
-  id-token: write
 concurrency:
   group: strona
   cancel-in-progress: false
@@ -17,9 +15,6 @@ jobs:
   publikuj:
     runs-on: ubuntu-latest
     timeout-minutes: 20
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
@@ -28,9 +23,10 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: python sprawdz_snieg.py --strona
-      - uses: actions/configure-pages@v6
-      - uses: actions/upload-pages-artifact@v5
+      - uses: actions/setup-node@v7
         with:
-          path: strona
-      - id: deploy
-        uses: actions/deploy-pages@v5
+          node-version: 24
+      - run: npx --yes wrangler@4.177.0 pages deploy strona --project-name=snowalert --branch=main --commit-dirty=true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
