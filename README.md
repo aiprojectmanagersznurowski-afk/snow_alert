@@ -19,7 +19,7 @@ GitHub Actions (`.github/workflows/strona.yml`) cztery razy dziennie pobiera pro
 | --- | --- |
 | `strona/` | strona (`index.html`, `en/index.html`), teksty i logika (`app.js`), panel konta (`konto.js`) i dane ośrodków |
 | `strona/start/`, `strona/en/start/` | strona startowa z pokazem na bieżącej prognozie; zapowiedź SMS-ów zmienia się w link do logowania po uzupełnieniu `konfiguracja.js` |
-| `neon/` | baza kont, funkcje `api` (konto i kod SMS) i `wyslij` (codzienne alerty) |
+| `neon/` | baza kont, funkcje `api` (konto, kod SMS i opłata za sezon) i `wyslij` (codzienne alerty) |
 | `testy/` | testy logiki alertów i reguł bazy |
 | `osrodki.csv` | baza ośrodków |
 | `sprawdz_snieg.py` | pobranie prognozy i sprawdzenie warunków |
@@ -54,6 +54,20 @@ Uruchomienie:
 Alerty idą raz dziennie o 17:30 czasu polskiego, najwyżej jeden SMS na osobę i tylko na polskie numery (+48). Link `?d=2027-01-02&o=1&s=3` otwiera dzień, ośrodek i filtr trzech dni jazdy z rzędu bez logowania, a `&n=1` nocną jazdę.
 
 Użytkownik ustawia miejscowość (dowolną z `strona/miejscowosci.json`), promień 10-1000 km w linii prostej, kraje, rodzaj jazdy i długość wyjazdu (1-5 dni). W bazie jest tylko nazwa miejscowości i jej środek.
+
+### Opłata za sezon
+
+Mapa jest darmowa, a alerty SMS można sprzedawać za jednorazową opłatą za sezon przez Stripe Checkout (BLIK i karta). Cena, limit i daty są w `neon/oferta.ts`, a zakup, powiadomienia i zwroty w `neon/platnosci.ts`. Płatności są domyślnie wyłączone i wtedy nic się nie zmienia. Włącza je zmienna `PLATNOSCI`:
+
+| `PLATNOSCI` | Działanie |
+| --- | --- |
+| `test` | zakup widzą tylko konta z sekretu `PLATNOSCI_TESTERZY` (e-maile po przecinku), działa wyłącznie klucz testowy |
+| `tak` | alerty dostają tylko konta z opłaconym sezonem, działa wyłącznie prawdziwy klucz |
+| `nie` | wyłączone; pusta wartość nie kasuje tej, którą wgrano wcześniej |
+
+Uruchomienie: utwórz w bazie tabelę `platnosci` z `neon/schemat.sql`, w Stripe włącz BLIK i dodaj webhook `https://api.snowalert.pl/stripe` ze zdarzeniami `checkout.session.completed`, `checkout.session.expired` i `charge.refunded`, a potem zapisz sekrety `STRIPE_KLUCZ` i `STRIPE_WEBHOOK`. Zwrot zlecony w panelu Stripe, także częściowy, kończy dostęp do alertów.
+
+Przed ustawieniem `tak`: dane sprzedawcy w regulaminie (`sprzedawca` w `strona/konfiguracja.js`), sprawdzenie regulaminu przez prawnika i włączone w Stripe e-maile z potwierdzeniem płatności.
 
 ### Dni jazdy z rzędu
 

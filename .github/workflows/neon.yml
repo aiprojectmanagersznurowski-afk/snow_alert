@@ -37,6 +37,10 @@ jobs:
           GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
           GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
           SMSAPI_TOKEN: ${{ secrets.SMSAPI_TOKEN }}
+          STRIPE_KLUCZ: ${{ secrets.STRIPE_KLUCZ }}
+          STRIPE_WEBHOOK: ${{ secrets.STRIPE_WEBHOOK }}
+          PLATNOSCI: ${{ vars.PLATNOSCI }}
+          PLATNOSCI_TESTERZY: ${{ secrets.PLATNOSCI_TESTERZY }}
           SMSAPI_NADAWCA: ${{ vars.SMSAPI_NADAWCA }}
           SMSAPI_TEST: ${{ vars.SMSAPI_TEST }}
           LIMIT_SMS_DZIENNIE: ${{ vars.LIMIT_SMS_DZIENNIE }}

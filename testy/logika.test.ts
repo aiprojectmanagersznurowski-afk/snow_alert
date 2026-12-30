@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
+import { sezon } from "../neon/oferta.ts";
 import { alerty, numer, seria, tresc } from "../neon/logika.ts";
 const j = (n: string) => JSON.parse(readFileSync(new URL("../strona/" + n, import.meta.url), "utf8"));
 const o = j("osrodki.json");
@@ -74,4 +75,14 @@ test("treść: liczba dni i daty", () => {
   assert.match(t(".Pjj..."), /, 3 dni jazdy sob 2\.01-pn 4\.01, /);
   assert.match(t(".Pjjjjj", { min_dni: 3 }), /, min\. 6 dni jazdy od sob 2\.01, .*&s=3$/);
   assert.match(t(".Pjj...", {}, "en"), /, 3 ski days Sat 2\.01-Mon 4\.01, /);
+});
+
+test("sezon i okres sprzedaży", () => {
+  const s = (d: string) => { const x = sezon(d); return [x.sezon, x.trwa, x.sprzedaz, x.sprzedaz_od]; };
+  assert.deepEqual(s("2026-12-30"), ["2026/27", true, true, "2026-10-01"]);
+  assert.deepEqual(s("2027-02-28"), ["2026/27", true, true, "2026-10-01"]);
+  assert.deepEqual(s("2027-03-31"), ["2026/27", true, false, "2027-10-01"]);
+  assert.deepEqual(s("2027-04-01"), ["2027/28", false, false, "2027-10-01"]);
+  assert.deepEqual(s("2027-10-01"), ["2027/28", false, true, "2027-10-01"]);
+  assert.equal(sezon("2099-12-01").sezon, "2099/00");
 });

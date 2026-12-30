@@ -1,25 +1,33 @@
 // Funkcje Neon na prawdziwej, pustej bazie. Google, SMSAPI i strona są podstawione lokalnym serwerem.
 import test, { after } from "node:test";
 import assert from "node:assert/strict";
-import { createHash } from "node:crypto";
+import { createHash, createHmac } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { createServer } from "node:http";
 
 const plik = (n: string) => readFileSync(new URL("../strona/" + n, import.meta.url), "utf8");
 const smsy: Record<string, string>[] = [];
+// Podstawiony Stripe: sesje płatności w pamięci, stan zmieniają testy.
+const stripe: Record<string, any> = {}, zamowienia: Record<string, string>[] = [];
 let profil: any = { sub: "g1", email: "test@example.com" }, prognoza: any, bladSms = false;
 const serwer = createServer(async (req, res) => {
   let b = ""; for await (const c of req) b += c;
   const u = new URL(req.url!, "http://x"), json = (x: unknown) => res.end(typeof x === "string" ? x : JSON.stringify(x));
   if (u.pathname === "/token") return json({ id_token: "x." + Buffer.from(JSON.stringify({ aud: "klient", iss: "https://accounts.google.com", exp: Date.now() / 1000 + 60, ...profil })).toString("base64url") + ".x" });
   if (u.pathname === "/sms.do") { if (bladSms) return json({ error: 101 }); smsy.push(Object.fromEntries(new URLSearchParams(b))); return json({ count: 1 }); }
+  if (u.pathname === "/v1/checkout/sessions" && req.method === "POST") {
+    const p = Object.fromEntries(new URLSearchParams(b)), id = "cs_test_" + (zamowienia.push(p));
+    return json(stripe[id] = { id, url: "https://stripe.test/" + id, status: "open", payment_status: "unpaid", payment_intent: null });
+  }
+  if (u.pathname === "/v1/checkout/sessions") return json({ data: Object.values(stripe).filter((s) => s.payment_intent?.id === u.searchParams.get("payment_intent")) });
+  if (u.pathname.startsWith("/v1/checkout/sessions/")) return json(stripe[u.pathname.split("/").at(-1)!]);
   if (u.pathname === "/prognoza.json") return json(prognoza);
   if (u.pathname === "/osrodki.json") return json(plik("osrodki.json"));
   res.statusCode = 404; res.end();
 }).listen(0);
 await new Promise((r) => serwer.once("listening", r));
 const L = `http://localhost:${(serwer.address() as any).port}`;
-Object.assign(process.env, { STRONA_URL: L + "/", GOOGLE_CLIENT_ID: "klient", GOOGLE_CLIENT_SECRET: "s", GOOGLE_TOKEN_URL: L + "/token", SMSAPI_URL: L, SMSAPI_TOKEN: "t" });
+Object.assign(process.env, { STRONA_URL: L + "/", GOOGLE_CLIENT_ID: "klient", GOOGLE_CLIENT_SECRET: "s", GOOGLE_TOKEN_URL: L + "/token", SMSAPI_URL: L, SMSAPI_TOKEN: "t", STRIPE_URL: L });
 const api = (await import("../neon/api.ts")).default, wyslij = (await import("../neon/wyslij.ts")).default;
 const { db } = await import("../neon/uslugi.ts");
 await db.query(readFileSync(new URL("../neon/schemat.sql", import.meta.url), "utf8"));
@@ -113,11 +121,80 @@ test("codzienna wysyłka", async () => {
   Date.now = teraz;
 });
 
+test("opłata za sezon", async () => {
+  const E = process.env, t = await zaloguj(), prawdziwy = Date.now;
+  const dzien = (d: string) => { const r = Date.parse(d + "T12:00:00Z") - prawdziwy(); const D = globalThis.Date; Date.now = () => prawdziwy() + r; globalThis.Date = new Proxy(D, { construct: (C, a) => a.length ? new (C as any)(...a) : new C(Date.now()) }) as any; return () => { globalThis.Date = D; Date.now = prawdziwy; }; };
+  const zgody = { regulamin: true, od_razu: true };
+  const powiadom = async (type: string, object: object, klucz = "whsec", czas = Math.floor(Date.now() / 1000)) => {
+    const b = JSON.stringify({ type, data: { object } }), v = createHmac("sha256", klucz).update(`${czas}.${b}`).digest("hex");
+    return (await api.fetch(new Request(A + "stripe", { method: "POST", body: b, headers: { "stripe-signature": `t=${czas},v1=${v}` } }))).status;
+  };
+  const cofnij = dzien("2027-01-10");
+  try {
+    // Wyłączone, a w trybie testowym widoczne tylko dla testerów.
+    assert.equal((await post("stan", {}, t)).oferta, null); assert.equal((await post("kup", zgody, t)).status, 503);
+    assert.equal(await powiadom("checkout.session.completed", { id: "x" }), 503);
+    Object.assign(E, { PLATNOSCI: "test", PLATNOSCI_TESTERZY: "inny@example.com", STRIPE_KLUCZ: "sk_test_x", STRIPE_WEBHOOK: "whsec" });
+    assert.equal((await post("stan", {}, t)).oferta, null);
+    E.PLATNOSCI_TESTERZY = "inny@example.com, Test@example.com";
+    let o = (await post("stan", {}, t)).oferta;
+    assert.deepEqual([o.sezon, o.od, o.do, o.cena_gr, o.limit_sms, o.test, o.sprzedaz, o.oplacone], ["2026/27", "2026-12-01", "2027-03-31", 5900, 300, true, true, false]);
+    // Pomylony klucz blokuje zakup.
+    E.STRIPE_KLUCZ = "sk_live_x"; assert.equal((await post("kup", zgody, t)).wynik, "niedostepne"); E.STRIPE_KLUCZ = "sk_test_x";
+    assert.equal((await post("kup", { regulamin: true }, t)).wynik, "zgody");
+    // Bez potwierdzonego polskiego numeru nie da się zapłacić.
+    await db.query("update telefony set numer = '491701234567'"); assert.equal((await post("kup", zgody, t)).wynik, "numer");
+    await db.query("update telefony set numer = '48601234567'");
+    const k = await post("kup", zgody, t); assert.deepEqual([k.wynik, k.url], ["ok", "https://stripe.test/cs_test_1"]);
+    assert.equal(zamowienia[0]["line_items[0][price_data][unit_amount]"], "5900"); assert.equal(zamowienia[0].success_url, L + "/?platnosc=ok");
+    assert.equal((await post("kup", zgody, t)).url, k.url); assert.equal(zamowienia.length, 1); // otwarta płatność wraca zamiast drugiej
+    // Podpis powiadomienia i zgodność ze stanem w Stripe.
+    assert.equal(await powiadom("checkout.session.completed", { id: "cs_test_1" }, "zly"), 400);
+    assert.equal(await powiadom("checkout.session.completed", { id: "cs_test_1" }, "whsec", Math.floor(Date.now() / 1000) - 600), 400);
+    assert.equal(await powiadom("checkout.session.completed", { id: "cs_test_1" }), 200);
+    assert.equal((await post("stan", {}, t)).oferta.oplacone, false); // samo powiadomienie nie wystarczy, Stripe mówi „unpaid”
+    // Wygasła płatność pozwala zacząć nową.
+    stripe.cs_test_1.status = "expired"; assert.equal((await post("kup", zgody, t)).url, "https://stripe.test/cs_test_2");
+    Object.assign(stripe.cs_test_2, { status: "complete", payment_status: "paid", payment_intent: { id: "pi_2", latest_charge: { amount_refunded: 0 } } });
+    assert.equal((await post("stan", { platnosc: true }, t)).oferta.oplacone, true); // powrót ze Stripe bez czekania na powiadomienie
+    assert.equal((await post("kup", zgody, t)).wynik, "oplacone"); assert.equal(zamowienia.length, 2);
+    // Testowa płatność nie daje dostępu w trybie prawdziwym.
+    E.PLATNOSCI = "tak"; assert.equal((await post("stan", {}, t)).oferta.oplacone, false); assert.equal((await post("kup", zgody, t)).wynik, "niedostepne"); E.PLATNOSCI = "test";
+  } finally { cofnij(); }
+
+  // Wysyłka: tylko opłacony sezon, licznik i limit, a po zwrocie koniec.
+  const wyslijO = async (d: string) => {
+    const wroc = dzien(d);
+    try {
+      Date.now = ((n) => () => n)(Date.parse(d + "T16:31:00Z"));
+      const dni = [1, 2, 3, 4, 5, 6, 7].map((i) => new Date(Date.now() + i * 864e5).toISOString().slice(0, 10));
+      prognoza = { ...prognoza, sprawdzono: new Date(Date.now()).toISOString(), dni, cele: dni };
+      await db.query("delete from wyslane");
+      return await (await wyslij.fetch(new Request("https://w.test/", { method: "POST", headers: { "x-neon-trigger-invocation-id": "i" }, body: JSON.stringify({ data: { scheduled_at: d + "T16:30:00Z" } }) }))).json() as any;
+    } finally { wroc(); }
+  };
+  const sms = async () => (await db.query("select sms from platnosci where stripe_sesja = 'cs_test_2'")).rows[0].sms;
+  assert.equal((await wyslijO("2027-01-11")).wyslane, 1); assert.equal(await sms(), 1);
+  assert.equal((await wyslijO("2026-11-20")).wyslane, 0); // przed sezonem
+  await db.query("update platnosci set sms = 300 where stripe_sesja = 'cs_test_2'"); assert.equal((await wyslijO("2027-01-12")).wyslane, 0);
+  await db.query("update platnosci set sms = 1 where stripe_sesja = 'cs_test_2'");
+  E.PLATNOSCI = "tak"; assert.equal((await wyslijO("2027-01-13")).wyslane, 0); E.PLATNOSCI = "test";
+  E.PLATNOSCI_TESTERZY = ""; assert.equal((await wyslijO("2027-01-13")).wyslane, 1); assert.equal(await sms(), 1); E.PLATNOSCI_TESTERZY = "test@example.com"; // tryb testowy nie zabiera alertów innym
+  stripe.cs_test_2.payment_intent.latest_charge.amount_refunded = 3000;
+  assert.equal(await powiadom("charge.refunded", { id: "ch_2", payment_intent: "pi_2" }), 200);
+  assert.equal((await db.query("select stan from platnosci where stripe_sesja = 'cs_test_2'")).rows[0].stan, "zwrocona");
+  stripe.cs_test_2.payment_intent.latest_charge.amount_refunded = 0; await powiadom("checkout.session.completed", { id: "cs_test_2" }); // spóźnione powiadomienie nie przywraca dostępu
+  assert.equal((await db.query("select stan from platnosci where stripe_sesja = 'cs_test_2'")).rows[0].stan, "zwrocona");
+  assert.equal((await wyslijO("2027-01-14")).wyslane, 0);
+  E.PLATNOSCI = "nie";
+});
+
 test("usunięcie numeru i konta", async () => {
   const t = await zaloguj();
   assert.equal((await post("usun_numer", {}, t)).wynik, "ok");
   const s = await post("stan", {}, t); assert.deepEqual([s.numer, s.ustawienia.sms], [null, false]);
   assert.equal((await post("usun_konto", {}, t)).wynik, "ok"); assert.equal((await post("stan", {}, t)).status, 401);
   for (const x of ["konta", "sesje", "telefony", "ustawienia", "wyslane"]) assert.equal((await db.query(`select count(*)::int as n from ${x}`)).rows[0].n, 0, x);
+  assert.equal((await db.query("select count(*)::int as n from platnosci where user_id is null")).rows[0].n, 2); // zapis płatności zostaje bez osoby
   assert.equal((await db.query("select count(*)::int as n from kody")).rows[0].n, 1); // limity zostają
 });

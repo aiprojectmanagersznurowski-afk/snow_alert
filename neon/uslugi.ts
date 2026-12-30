@@ -6,6 +6,8 @@ export const STRONA = process.env.STRONA_URL || "https://snowalert.pl/";
 export const db = new pg.Pool({ connectionString: process.env.DATABASE_URL, max: 5 });
 db.on("error", (e) => console.error("baza:", e.message)); // zerwane bezczynne połączenie nie może zatrzymać funkcji
 
+/** Dzisiejsza data w Polsce, RRRR-MM-DD. */
+export const dzisiaj = () => new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Warsaw" });
 export const losowy = () => randomBytes(32).toString("base64url");
 export const sha = (s: string) => createHash("sha256").update(s).digest("base64url");
 /** Skrót kodu z SMS-a. Kluczem jest sekretny adres bazy, więc sam odczyt tabeli nie pozwala odgadnąć kodu. */
