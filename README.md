@@ -19,7 +19,7 @@ GitHub Actions (`.github/workflows/strona.yml`) cztery razy dziennie pobiera pro
 | --- | --- |
 | `strona/` | strona (`index.html`, `en/index.html`), teksty i logika (`app.js`), panel konta (`konto.js`) i dane ośrodków |
 | `strona/start/`, `strona/en/start/` | strona startowa z pokazem na bieżącej prognozie; zapowiedź SMS-ów zmienia się w link do logowania po uzupełnieniu `konfiguracja.js` |
-| `supabase/` | baza kont, funkcje `telefon` (kod SMS) i `wyslij` (codzienne alerty) |
+| `neon/` | baza kont, funkcje `api` (konto i kod SMS) i `wyslij` (codzienne alerty) |
 | `testy/` | testy logiki alertów i reguł bazy |
 | `osrodki.csv` | baza ośrodków |
 | `sprawdz_snieg.py` | pobranie prognozy i sprawdzenie warunków |
@@ -37,11 +37,19 @@ python -m http.server -d strona
 
 ## Konta i alerty SMS
 
-Panel konta pojawia się dopiero po wpisaniu adresu i klucza publicznego projektu Supabase w `strona/konfiguracja.js`. Uruchomienie:
+Baza, logowanie i wysyłka działają w [Neon](https://neon.com) (projekt „Snow Alert”, Frankfurt):
 
-1. W projekcie Supabase zapisz adres projektu w Vault: `select vault.create_secret('https://REF.supabase.co', 'adres_projektu');`, a potem wykonaj migracje i wdróż obie funkcje bez sprawdzania JWT (sprawdzają dostęp same).
-2. Włącz logowanie Google i dodaj adres strony do dozwolonych przekierowań.
-3. Ustaw sekrety funkcji: `SMSAPI_TOKEN`, opcjonalnie `SMSAPI_NADAWCA`, `STRONA_URL` (z ukośnikiem na końcu), `LIMIT_SMS_DZIENNIE` i `SMSAPI_TEST=1` do prób bez wysyłki.
+- `neon/schemat.sql`: tabele. Sięgają do nich tylko funkcje, Data API jest wyłączone.
+- `neon/api.ts`: logowanie przez Google, ustawienia, numer telefonu, usunięcie konta. Sesje są własne, a nie z Neon Auth, bo Safari blokuje ciasteczka między domeną strony a domeną Neon.
+- `neon/wyslij.ts`: codzienne alerty, uruchamiane harmonogramem Neon.
+- `neon/neon.ts`: opis funkcji i harmonogramu. Po każdej zmianie w `neon/` na `main` wdraża je `.github/workflows/neon.yml`.
+
+Uruchomienie:
+
+1. W konsoli Neon połącz projekt z tym repozytorium (Integrations → GitHub). Powstaną `NEON_API_KEY` i `NEON_PROJECT_ID`.
+2. W Google Cloud utwórz klienta OAuth typu „Web application” z adresem powrotu `<adres funkcji api>powrot`.
+3. W GitHubie (Settings → Secrets and variables → Actions) dodaj sekrety `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` i `SMSAPI_TOKEN`. Opcjonalne zmienne: `SMSAPI_NADAWCA`, `SMSAPI_TEST=1` (próby bez wysyłki), `LIMIT_SMS_DZIENNIE`, `STRONA_URL` (z ukośnikiem na końcu).
+4. Uruchom workflow „Neon”, a potem wpisz adres funkcji `api` do `strona/konfiguracja.js`. Dopiero wtedy pojawi się panel konta.
 
 Alerty idą raz dziennie o 17:30 czasu polskiego, najwyżej jeden SMS na osobę. Link `?d=2027-01-02&o=1&s=3` otwiera dzień, ośrodek i filtr trzech dni jazdy z rzędu bez logowania, a `&n=1` nocną jazdę.
 
@@ -49,11 +57,11 @@ Użytkownik ustawia miejscowość (dowolną z `strona/miejscowosci.json`), promi
 
 ### Dni jazdy z rzędu
 
-Pierwszy dzień musi spełniać wszystkie warunki. Kolejne dni liczą się, dopóki mieszczą się w progach mrozu, chmur, wiatru i opadów w ciągu dnia; próg świeżego śniegu już ich nie dotyczy. Gdy seria trwa do końca 7-dniowej prognozy, SMS pisze „min.”. Regułę liczą `seria()` w `supabase/functions/_shared/logika.ts` i `run()` w `strona/app.js`.
+Pierwszy dzień musi spełniać wszystkie warunki. Kolejne dni liczą się, dopóki mieszczą się w progach mrozu, chmur, wiatru i opadów w ciągu dnia; próg świeżego śniegu już ich nie dotyczy. Gdy seria trwa do końca 7-dniowej prognozy, SMS pisze „min.”. Regułę liczą `seria()` w `neon/logika.ts` i `run()` w `strona/app.js`.
 
 Przy długości „1 dzień lub więcej” alerty dotyczą pojutrza i najbliższego weekendu, a przy 2 i więcej wyjazdów zaczynających się dowolnego dnia prognozy. Jeden wyjazd to jeden alert.
 
-Testy: `node --experimental-strip-types --test testy/logika.test.ts` oraz `psql -f testy/baza.sql` na pustej bazie.
+Testy: `npm ci --prefix neon`, `node --experimental-strip-types --test testy/logika.test.ts`, a na pustej bazie `psql -f testy/baza.sql` oraz `DATABASE_URL=... node --experimental-strip-types --test testy/neon.test.ts`.
 
 ## Logo i domena
 

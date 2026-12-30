@@ -52,7 +52,7 @@ safe=u=>/^https?:\/\//.test(u)?u:null,
 mbl=u=>L==='en'?u.replace('/pl/pogoda/tydzie%C5%84/','/en/weather/week/'):u;
 const pass=r=>{const q=$('q').value.trim().toLowerCase();return(!q||(r.name+' '+r.town+' '+r.region).toLowerCase().includes(q))&&(!$('kr').value||r.country===$('kr').value)&&(!night()||r.lit_runs>0)&&r.longest_run_km>=+$('dl').value&&(!+$('od').value||km(r)===null||km(r)<=+$('od').value)&&(!$('kz').checked||r.gondolas+r.chairs>0)};
 const night=()=>$('noc').checked,
-// Dni jazdy z rzędu od dnia i; ta sama reguła co seria() w supabase/functions/_shared/logika.ts
+// Dni jazdy z rzędu od dnia i; ta sama reguła co seria() w neon/logika.ts
 run=(r,i)=>{if(!r.f?.[i]?.[5])return 0;let j=i+1;while(j<r.f.length&&(r.f[j]?.[5]||r.f[j]?.[11]))j++;return j-i},
 okd=(r,i)=>night()?r.f?.[i]?.[10]:run(r,i)>=+$('mi').value&&run(r,i),hit=r=>okd(r,day);
 function map(list){const s=$('map'),W=s.clientWidth||600,k=Math.cos(51.2*rad),x0=9.4,x1=24.2,y0=46.3,y1=54.9,z=W/((x1-x0)*k),h0=(y1-y0)*z,X=l=>(l-x0)*k*z,Y=l=>(y1-l)*z;
@@ -94,5 +94,5 @@ $('st').addEventListener('input',()=>{try{localStorage.setItem('start',$('st').v
 for(const i of['q','kr','dl','kz','ok','st','od','noc','mi'])$(i).addEventListener('input',()=>{lim=40;draw()});$('more').addEventListener('click',()=>{lim+=80;draw()});
 draw();let w=innerWidth;addEventListener('resize',()=>{if(innerWidth!==w){w=innerWidth;draw()}})}).catch(()=>{$('lead').textContent=T.err});
 for(const a of document.querySelectorAll('.lang a'))if(location.search&&!QS.has('code'))a.href=a.getAttribute('href')+location.search;
-if(window.SNOW?.url&&window.SNOW.klucz){const s=document.createElement('script');s.src=BASE+'konto.js';document.body.append(s)}
+if(window.SNOW?.url){const s=document.createElement('script');s.src=BASE+'konto.js';document.body.append(s)}
 }

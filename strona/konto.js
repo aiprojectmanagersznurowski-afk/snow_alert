@@ -1,4 +1,4 @@
-// Konto i alerty SMS. Wczytywane tylko wtedy, gdy konfiguracja.js ma adres projektu Supabase.
+// Konto i alerty SMS. Wczytywane tylko wtedy, gdy konfiguracja.js ma adres funkcji api z Neon.
 {
 const H=document.documentElement,EN=H.lang==='en',B=H.dataset.baza||'',C=window.SNOW,$=i=>document.getElementById(i);
 const t=EN?{h:'SMS alerts',intro:'We will text you when resorts you choose get fresh snow, frost and good weather. You get a link to the map and the forecast.',when:'We check once a day at 17:30. You get at most one text a day, and only when the conditions are met. The text says how many ski days in a row the forecast shows.',when1:'We look at the day after tomorrow and the coming weekend.',when2:'We look at every trip that can start within the next 7 days. The further ahead, the less certain the forecast.',google:'Sign in with Google',close:'Close',out:'Sign out',priv:'Privacy policy',
@@ -9,13 +9,19 @@ phone:'Numer telefonu',phoneL:'Numer z kierunkowym kraju',phoneP:'+48 601 234 56
 sent:'Kod został wysłany. Jest ważny 10 minut.',m:{ok:'Gotowe.',numer:'Sprawdź numer. Obsługujemy Polskę, Czechy, Słowację, Austrię i Niemcy.',czekaj:'Odczekaj minutę przed kolejnym kodem.',limit:'Dzienny limit kodów został wykorzystany. Spróbuj jutro.',kod:'Kod jest błędny albo wygasł.',niedostepne:'Wysyłka SMS jest teraz niedostępna. Spróbuj później.',zaloguj:'Zaloguj się ponownie.',blad:'Coś poszło nie tak. Spróbuj ponownie.',puste:'Wybierz co najmniej jeden kraj oraz jazdę w dzień lub nocną.'}};
 const e=(tag,p={},...k)=>{const x=Object.assign(document.createElement(tag),p);x.append(...k);return x};
 const D=e('dialog',{ariaLabel:t.h});document.body.append(D);
-let sb,user,wait=null,lastMsg=['',false];
+let user,wait=null,lastMsg=['',false];
 const say=(m,err)=>{lastMsg=[m,err];const x=$('msg');if(x){x.textContent=m;x.className=err?'err':''}};
 const btn=(txt,fn,c='')=>{const b=e('button',{type:'button',textContent:txt,className:c});b.addEventListener('click',async()=>{b.disabled=true;try{await fn(b)}catch{say(t.m.blad,true)}b.disabled=false});return b};
 const lab=(txt,x)=>e('label',{className:'v'},txt,x),chk=(id,txt,on)=>e('label',{},e('input',{type:'checkbox',id,checked:on}),txt);
-async function call(akcja,x={}){const{data:{session}}=await sb.auth.getSession();if(!session)return'zaloguj';
-const r=await fetch(C.url+'/functions/v1/telefon',{method:'POST',headers:{'content-type':'application/json',apikey:C.klucz,Authorization:'Bearer '+session.access_token},body:JSON.stringify({akcja,jezyk:EN?'en':'pl',...x})});
-return(await r.json().catch(()=>({}))).wynik||'blad'}
+// Sesja to losowy token w pamięci przeglądarki; w bazie jest tylko jego skrót.
+const LS=localStorage,wyjdz=()=>{LS.removeItem('sesja');user=null;wait=null};
+async function api(akcja,x={}){const r=await fetch(C.url,{method:'POST',headers:{'content-type':'application/json',Authorization:'Bearer '+(LS.getItem('sesja')||'')},body:JSON.stringify({akcja,jezyk:EN?'en':'pl',...x})});
+const j=await r.json().catch(()=>({}));if(j.wynik==='zaloguj'){wyjdz();lastMsg=[t.m.zaloguj,true]}return j}
+const call=async(akcja,x)=>(await api(akcja,x)).wynik||'blad';
+const b64=u=>btoa(String.fromCharCode(...new Uint8Array(u))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+// Sekret zostaje w tej karcie. Bez niego kod z adresu powrotu do niczego się nie przyda.
+async function zaloguj(){const sekret=b64(crypto.getRandomValues(new Uint8Array(32)));sessionStorage.setItem('logowanie',sekret);
+location.href=`${C.url}logowanie?jezyk=${EN?'en':'pl'}&wyzwanie=${b64(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(sekret)))}`}
 const res=w=>say(t.m[w]||t.m.blad,w!=='ok');
 const foot=(...k)=>e('div',{className:'act'},...k,btn(t.close,()=>D.close()));
 const priv=()=>e('p',{className:'note'},e('a',{href:EN?'privacy.html':'prywatnosc.html',textContent:t.priv}));
@@ -28,13 +34,12 @@ O:o.osrodki.map(v=>Object.fromEntries(o.kolumny.map((k,i)=>[k,v[i]])))})).catch(
 // Kolejność: pełna nazwa, polska nazwa zagranicznego miasta (Lipsk to też miasto na Podlasiu), początek nazwy.
 const szukaj=(d,q,ile)=>{q=fold(q);if(!q)return[];const a=x=>d.G.filter(g=>g.f===x||g.n===x);return[...new Set([...a(q),...a(d.inne[q]),...d.G.filter(g=>g.f.startsWith(q))])].slice(0,ile)};
 async function draw(){const msg=e('p',{id:'msg'});msg.setAttribute('role','status');
-if(!user){D.replaceChildren(e('h2',{textContent:t.h}),e('p',{textContent:t.intro}),e('p',{className:'note',textContent:t.when}),foot(btn(t.google,async()=>{const{error}=await sb.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin+location.pathname}});if(error)throw error},'pri')),msg,priv());return say(...lastMsg)}
-const[a,b]=await Promise.all([sb.from('ustawienia').select('*').maybeSingle(),sb.from('telefony').select('numer').maybeSingle()]);if(a.error||b.error)throw a.error||b.error;
-const u=a.data||{kraje:['PL','CZ','SK','AT'],tylko_krzeslo:true,w_dzien:true,nocna:false,sms:true,miejsce:null,lat:null,lon:null,promien_km:null,min_dni:1},nr=b.data?.numer;
+if(!user){D.replaceChildren(e('h2',{textContent:t.h}),e('p',{textContent:t.intro}),e('p',{className:'note',textContent:t.when}),foot(btn(t.google,zaloguj,'pri')),msg,priv());return say(...lastMsg)}
+const st=await api('stan');if(!user)return draw();if(st.wynik!=='ok')throw 0;user=st;
+const u=st.ustawienia||{kraje:['PL','CZ','SK','AT'],tylko_krzeslo:true,w_dzien:true,nocna:false,sms:true,miejsce:null,lat:null,lon:null,promien_km:null,min_dni:1},nr=st.numer;
 let po;const K=[e('h2',{textContent:t.h}),e('p',{className:'note',textContent:user.email}),e('h3',{textContent:t.phone})];
 if(nr&&!wait)K.push(e('p',{},'+'+nr),e('div',{className:'act'},btn(t.change,()=>{wait='new';lastMsg=['',false];return draw()}),btn(t.delnum,async()=>{const w=await call('usun_numer');lastMsg=[t.m[w]||t.m.blad,w!=='ok'];await draw()})));
-else if(wait==='code'){const i=e('input',{id:'kod',inputMode:'numeric',autocomplete:'one-time-code',maxLength:6});K.push(lab(t.code,i),e('div',{className:'act'},btn(t.confirm,async()=>{const w=await call('potwierdz',{kod:i.value.trim()});if(w!=='ok')return res(w);wait=null;
-if(!a.data){const{error}=await sb.from('ustawienia').upsert({user_id:user.id,sms:true,jezyk:EN?'en':'pl'});if(error)throw error}else await sb.from('ustawienia').update({sms:true}).eq('user_id',user.id);lastMsg=[t.m.ok,false];await draw()},'pri'),btn(t.change,()=>{wait='new';lastMsg=['',false];return draw()})))}
+else if(wait==='code'){const i=e('input',{id:'kod',inputMode:'numeric',autocomplete:'one-time-code',maxLength:6});K.push(lab(t.code,i),e('div',{className:'act'},btn(t.confirm,async()=>{const w=await call('potwierdz',{kod:i.value.trim()});if(w!=='ok')return res(w);wait=null;lastMsg=[t.m.ok,false];await draw()},'pri'),btn(t.change,()=>{wait='new';lastMsg=['',false];return draw()})))}
 else{const i=e('input',{id:'nr',type:'tel',autocomplete:'tel',placeholder:t.phoneP});K.push(lab(t.phoneL,i),e('p',{className:'note',textContent:t.consent}),btn(t.send,async()=>{const w=await call('wyslij',{numer:i.value});if(w!=='ok')return res(w);wait='code';lastMsg=[t.sent,false];await draw();$('kod').focus()},'pri'))}
 if(nr&&!wait){const d=await wczytaj();
 let dom=u.lat===null?null:{l:u.miejsce,lat:+u.lat,lon:+u.lon};
@@ -54,12 +59,11 @@ chk('a-big',t.big,u.tylko_krzeslo),chk('a-day',t.day,u.w_dzien),chk('a-noc',t.ni
 pola.addEventListener('input',x=>{if(x.target!==city)licz()});po=licz;
 K.push(e('h3',{textContent:t.crit}),pola,btn(t.save,async()=>{if(!kraje().length||!($('a-day').checked||$('a-noc').checked))return res('puste');
 if(city.value.trim()&&!dom)return say(t.nocity,true);const r=dist.value===''?null:+dist.value;if(dist.validity.badInput||r!==null&&!(Number.isInteger(r)&&r>=10&&r<=1000))return say(t.distbad,true);if(r&&!dom)return say(t.distcity,true);
-const{error}=await sb.from('ustawienia').upsert({user_id:user.id,sms:$('a-sms').checked,jezyk:EN?'en':'pl',kraje:kraje(),miejsce:dom?.l??null,lat:dom?.lat??null,lon:dom?.lon??null,promien_km:r,min_dni:+mind.value,tylko_krzeslo:$('a-big').checked,w_dzien:$('a-day').checked,nocna:$('a-noc').checked,zmieniono:new Date().toISOString()});if(error)throw error;say(t.saved)},'pri'),e('p',{className:'note',textContent:t.geo}))}
-let sure=false;K.push(msg,foot(btn(t.out,async()=>{await sb.auth.signOut();user=null;wait=null;lastMsg=['',false];await draw()})),btn(t.del,async()=>{if(!sure){sure=true;return say(t.delq,true)}const w=await call('usun_konto');if(w!=='ok')return res(w);await sb.auth.signOut({scope:'local'});user=null;wait=null;lastMsg=[t.m.ok,false];await draw()},'lnk'),priv());
+const w=await call('zapisz',{ustawienia:{sms:$('a-sms').checked,kraje:kraje(),miejsce:dom?.l??null,lat:dom?.lat??null,lon:dom?.lon??null,promien_km:r,min_dni:+mind.value,tylko_krzeslo:$('a-big').checked,w_dzien:$('a-day').checked,nocna:$('a-noc').checked}});if(!user)return draw();if(w!=='ok')return res(w);say(t.saved)},'pri'),e('p',{className:'note',textContent:t.geo}))}
+let sure=false;K.push(msg,foot(btn(t.out,async()=>{await call('wyloguj');wyjdz();lastMsg=['',false];await draw()})),btn(t.del,async()=>{if(!sure){sure=true;return say(t.delq,true)}const w=await call('usun_konto');if(w!=='ok')return res(w);wyjdz();lastMsg=[t.m.ok,false];await draw()},'lnk'),priv());
 D.replaceChildren(...K);po?.();say(...lastMsg)}
-const s=document.createElement('script');s.src=B+'zasoby/supabase.js';
-s.addEventListener('load',async()=>{const back=new URLSearchParams(location.search).has('code');
-sb=window.supabase.createClient(C.url,C.klucz,{auth:{flowType:'pkce'}});const{data}=await sb.auth.getSession();user=data.session?.user||null;
-const b=$('acc');b.hidden=false;const open=()=>{D.showModal();draw().catch(()=>say(t.m.blad,true))};b.addEventListener('click',()=>{lastMsg=['',false];open()});if(back&&user)open()});
-document.body.append(s);
+(async()=>{const q=new URLSearchParams(location.search),kod=q.get('code'),wraca=kod||q.has('logowanie');
+if(wraca){history.replaceState(null,'',location.pathname);lastMsg=[t.m.blad,true];const sekret=sessionStorage.getItem('logowanie');sessionStorage.removeItem('logowanie');
+if(kod&&sekret){const j=await api('sesja',{kod,sekret}).catch(()=>({}));if(j.token){LS.setItem('sesja',j.token);lastMsg=['',false]}}}
+user=LS.getItem('sesja')?{}:null;const b=$('acc');b.hidden=false;const open=()=>{D.showModal();draw().catch(()=>say(t.m.blad,true))};b.addEventListener('click',()=>{lastMsg=['',false];open()});if(wraca)open()})();
 }

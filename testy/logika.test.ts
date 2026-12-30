@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { alerty, numer, seria, tresc } from "../supabase/functions/_shared/logika.ts";
+import { alerty, numer, seria, tresc } from "../neon/logika.ts";
 const j = (n: string) => JSON.parse(readFileSync(new URL("../strona/" + n, import.meta.url), "utf8"));
 const o = j("osrodki.json");
 const osrodki = o.osrodki.map((v: unknown[]) => Object.fromEntries(o.kolumny.map((k: string, i: number) => [k, v[i]])));
