@@ -18,6 +18,7 @@ GitHub Actions (`.github/workflows/strona.yml`) cztery razy dziennie pobiera pro
 | Plik | Zawartość |
 | --- | --- |
 | `strona/` | strona (`index.html`, `en/index.html`), teksty i logika (`app.js`), panel konta (`konto.js`) i dane ośrodków |
+| `strona/start/`, `strona/en/start/` | strona startowa z pokazem na bieżącej prognozie; zapowiedź SMS-ów zmienia się w link do logowania po uzupełnieniu `konfiguracja.js` |
 | `supabase/` | baza kont, funkcje `telefon` (kod SMS) i `wyslij` (codzienne alerty) |
 | `testy/` | testy logiki alertów i reguł bazy |
 | `osrodki.csv` | baza ośrodków |

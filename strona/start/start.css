@@ -1,0 +1,58 @@
+/* Strona startowa. Kolory, krój i nagłówek pochodzą z ../styl.css. */
+[hidden]{display:none!important}
+:root{--sign:#0b5cad;--sun:#ffd23c}
+.top{margin-bottom:0}.top .go{color:#fff;font-weight:600;min-height:44px;display:grid;place-items:center;text-underline-offset:4px}
+.start{padding-top:20px;padding-bottom:0}
+.start .in.lead{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px 56px;align-items:start;padding:44px 0 36px}
+.start h1{font-size:clamp(38px,6vw,76px);line-height:1;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.start .lead p{font-size:19px;margin:4px 0 20px;max-width:44ch}
+.cta{display:inline-flex;align-items:center;min-height:52px;padding:8px 24px;border-radius:6px;background:#fff;color:#0b3d73;font-weight:700;font-size:18px;text-decoration:none}
+.cta:hover{background:#e3effb}
+#demo{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:28px 56px;align-items:start;padding-bottom:64px}
+#demo .side{display:grid;gap:22px}
+#set{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 20px}
+#set label{display:grid;gap:4px;font-weight:600;align-content:start}
+#set output{font-weight:800}
+#set input{accent-color:var(--sun);padding:0;border:0;background:none;width:100%;cursor:pointer}
+#demo #map{cursor:crosshair;overflow:hidden;touch-action:manipulation}
+#map .r{fill:light-dark(#0b5cad1c,#ffd23c1f);stroke:var(--sun);stroke-width:4;pointer-events:none}
+#map .home{fill:var(--sun);stroke:#0b3d73;stroke-width:3;pointer-events:none}
+#map .far{fill:light-dark(#fff,#16508f);stroke:var(--red);stroke-width:2}
+#demo .hint{margin:0;font-size:15px}
+/* Tablica drogowa: Overpass wywodzi się z kroju amerykańskich znaków drogowych. */
+#sign{background:var(--sign);color:#fff;border-radius:16px;padding:6px;box-shadow:0 0 0 1px #ffffff59}
+#sign .rim{border:4px solid #fff;border-radius:11px;padding:16px 20px 12px}
+#sign h2{font-size:17px;font-weight:600;margin:0 0 6px;line-height:1.3}
+#sign ul{list-style:none;margin:0;padding:0}
+#sign li a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 16px;padding:9px 0;color:#fff;text-decoration:none;border-radius:4px}
+#sign li a:hover b{text-decoration:underline;text-underline-offset:4px}
+#sign b{font-size:25px;line-height:1.1;font-weight:700;overflow-wrap:anywhere}
+#sign .km{font-size:25px;line-height:1.1;font-weight:700;white-space:nowrap}
+#sign small{grid-column:1/-1;font-size:16px;margin-top:3px}
+#sign p{margin:8px 0 12px;font-size:18px}
+#sign button{background:#fff;color:#0b3d73;border-color:#fff;font-weight:700;margin-bottom:8px}
+.sec{padding-top:72px;padding-bottom:0}
+.sec h2{font-size:clamp(28px,3.4vw,42px);line-height:1.08;letter-spacing:-.01em;margin:0 0 14px;text-wrap:balance}
+.sec p{max-width:58ch;font-size:18px;margin:0 0 14px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 72px;align-items:center}
+.sms{max-width:440px;justify-self:end;width:100%}
+.sms p{font-size:18px;line-height:1.45;margin:0;background:light-dark(#e6edf4,#22384f);border-radius:20px 20px 20px 5px;padding:16px 20px;overflow-wrap:anywhere}
+.sms p span{color:var(--link);text-decoration:underline}
+.sms figcaption{color:var(--mut);font-size:15px;margin:10px 4px 0}
+figure{margin:0}
+#soon{font-weight:700}
+#week{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
+#week li{padding:14px 12px 16px;border-top:6px solid var(--line);line-height:1.35}
+#week li.on{border-color:var(--red);background:light-dark(#fdeced,#3a2130)}
+#week b{display:block;font-size:18px}#week .cm{font-size:26px;font-weight:800;line-height:1.3;white-space:nowrap}
+#week span{display:block;font-size:15px}#week .q{color:var(--mut)}#week .on .q{color:var(--ink)}
+#wname{font-weight:600}
+#rules{margin:20px 0 0;display:grid;grid-template-columns:minmax(8em,auto) minmax(0,1fr);gap:0;max-width:860px;font-size:19px}
+#rules dt{font-weight:800;padding:13px 40px 13px 0}#rules dd{margin:0;padding:13px 0}
+#rules>*{border-bottom:1px solid var(--line)}
+.end{background:var(--sky);color:#fff;margin-top:80px;padding-top:56px;padding-bottom:40px}
+.end h2{font-size:clamp(30px,4.4vw,54px);line-height:1.04;letter-spacing:-.02em;margin:0 0 24px;max-width:18ch;text-wrap:balance}
+.end .small{font-size:15px;max-width:80ch;margin:48px 0 0}.end .small a{color:#fff}
+@media(max-width:900px){.start .in.lead,#demo,.two{grid-template-columns:minmax(0,1fr)}.start .in.lead{padding:28px 0}#demo .side{order:-1}.sms{justify-self:start}.sec{padding-top:56px}}
+@media(max-width:700px){#week{grid-template-columns:minmax(0,1fr)}#week li{display:grid;grid-template-columns:5.5em 4.5em minmax(0,1fr);gap:0 10px;align-items:center;border-top:0;border-left:6px solid var(--line);border-bottom:1px solid var(--line);padding:9px 12px}#week b{font-size:16px}#week .cm{font-size:20px}#week .on{border-left-color:var(--red)}}
+@media(max-width:480px){#set{grid-template-columns:minmax(0,1fr)}#rules{grid-template-columns:minmax(0,1fr)}#rules dt{border:0;padding:13px 0 0}#rules dd{padding-top:0}#sign b,#sign .km{font-size:22px}}
