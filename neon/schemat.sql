@@ -62,6 +62,22 @@ create table wyslane (
   wyslano timestamptz not null default now(),
   primary key (user_id, dzien, pora)
 );
+-- Opłaty za sezon alertów SMS. Po usunięciu konta zostają bez powiązania z osobą, do rozliczeń.
+create table platnosci (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid references konta on delete set null,
+  sezon text not null check (sezon ~ '^[0-9]{4}/[0-9]{2}$'),
+  kwota_gr integer not null check (kwota_gr > 0),
+  testowa boolean not null,
+  stan text not null default 'nowa' check (stan in ('nowa', 'wygasla', 'oplacona', 'zwrocona')),
+  stripe_sesja text unique,
+  stripe_platnosc text,
+  sms integer not null default 0, -- wysłane alerty w tym sezonie
+  utworzono timestamptz not null default now(), -- także chwila przyjęcia regulaminu
+  oplacono timestamptz,
+  zwrocono timestamptz
+);
+create unique index platnosci_jedna on platnosci (user_id, sezon, testowa) where stan in ('nowa', 'oplacona');
 
 -- Zapisuje nowy kod, o ile nie przekroczono limitów. Zwraca 'ok', 'czekaj' lub 'limit'.
 create function zamow_kod(p_user uuid, p_numer text, p_skrot text) returns text

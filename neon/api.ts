@@ -2,6 +2,8 @@
 // Własne sesje zamiast Neon Auth: strona i Neon mają różne domeny, a Safari blokuje ciasteczka między domenami.
 import { randomInt } from "node:crypto";
 import { numer } from "./logika.ts";
+import { platne } from "./oferta.ts";
+import { kup, oferta, powiadomienie } from "./platnosci.ts";
 import { db, losowy, sha, skrotKodu, sms, smsGotowe, STRONA } from "./uslugi.ts";
 
 const CORS = { "Access-Control-Allow-Origin": new URL(STRONA).origin, "Access-Control-Allow-Headers": "authorization, content-type", "Access-Control-Allow-Methods": "POST, OPTIONS", "Access-Control-Max-Age": "86400", Vary: "Origin" };
@@ -70,7 +72,13 @@ async function akcja(req: Request): Promise<Response> {
   switch (c.akcja) {
     case "stan": {
       const { rows: [s] } = await db.query("select (select numer from telefony where user_id = $1) as numer, (select to_jsonb(u) - 'user_id' from ustawienia u where user_id = $1) as ustawienia", [user.id]);
-      return odp("ok", 200, { email: user.email, ...s });
+      return odp("ok", 200, { email: user.email, ...s, oferta: platne(user.email) ? await oferta(user.id, c.platnosc === true) : null });
+    }
+    case "kup": {
+      if (!platne(user.email)) return odp("niedostepne", 503);
+      if (c.regulamin !== true || c.od_razu !== true) return odp("zgody", 400);
+      const { wynik, ...x } = await kup(user, jezyk);
+      return odp(wynik, wynik === "ok" ? 200 : wynik === "niedostepne" ? 503 : 409, x);
     }
     case "zapisz": {
       const u = c.ustawienia ?? {};
@@ -123,6 +131,7 @@ export default {
       if (req.method === "GET" && u.pathname === "/logowanie") return logowanie(req, u);
       if (req.method === "GET" && u.pathname === "/powrot") return await zGoogle(req, u);
       if (req.method === "POST" && u.pathname === "/") return await akcja(req);
+      if (req.method === "POST" && u.pathname === "/stripe") return await powiadomienie(req);
       return odp("blad", 404);
     } catch (e) {
       console.error("api:", (e as Error).message);
