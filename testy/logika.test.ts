@@ -11,8 +11,7 @@ const p = { sprawdzono: "", dni: ["2027-01-01", "2027-01-02", "2027-01-03"], cel
 const u = { user_id: "x", jezyk: "pl", kraje: ["PL", "CZ", "SK", "AT"], miejsce: "Wrocław", lat: 51.1, lon: 17.03, promien_km: null, min_dni: 1, tylko_krzeslo: true, w_dzien: true, nocna: false };
 test("numery", () => {
   for (const s of ["601 234 567", "+48 601-234-567", "0048601234567"]) assert.equal(numer(s), "48601234567");
-  assert.equal(numer("+420 601 234 567"), "420601234567");
-  for (const s of ["", "123", "+1 202 555 0100", "+4860123456", "+48123456789012", "abc"]) assert.equal(numer(s), null);
+  for (const s of ["", "123", "+1 202 555 0100", "+420 601 234 567", "+421 901 234 567", "+43 660 1234567", "+49 1512 3456789", "+4860123456", "+48123456789012", "abc"]) assert.equal(numer(s), null);
 });
 test("najbliższy ośrodek i bez powtórek", () => {
   const a = alerty(u, osrodki, p, "2026-12-31", new Set());

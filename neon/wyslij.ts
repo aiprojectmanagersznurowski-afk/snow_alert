@@ -32,7 +32,7 @@ async function wyslij(zaplanowano: Date): Promise<Response> {
   const dzis = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Warsaw" });
   const { rows } = await db.query<Ustawienia & { numer: string; byly: string[] }>(`select u.*, t.numer,
       array(select w.dzien::text || w.pora from wyslane w where w.user_id = u.user_id and w.dzien > $1) as byly
-    from ustawienia u join telefony t using (user_id) where u.sms order by u.user_id`, [dzis]);
+    from ustawienia u join telefony t using (user_id) where u.sms and t.numer like '48%' order by u.user_id`, [dzis]);
   let wyslane = 0, bledy = 0;
   for (const u of rows) {
     if (wyslane + bledy >= LIMIT) { console.error("Osiągnięto dzienny limit SMS"); break; }
