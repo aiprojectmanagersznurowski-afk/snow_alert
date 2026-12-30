@@ -1,5 +1,6 @@
 import { createHash, createHmac, randomBytes } from "node:crypto";
 import pg from "pg";
+import { polski } from "./logika.ts";
 
 export const STRONA = process.env.STRONA_URL || "https://snowalert.pl/";
 export const db = new pg.Pool({ connectionString: process.env.DATABASE_URL, max: 5 });
@@ -13,6 +14,7 @@ export const skrotKodu = (user: string, kod: string) => createHmac("sha256", pro
 export const smsGotowe = () => !!process.env.SMSAPI_TOKEN;
 /** Wysyła SMS przez SMSAPI. Zwraca null albo opis błędu (bez numeru i treści). */
 export async function sms(numer: string, tresc: string, idx: string): Promise<string | null> {
+  if (!polski(numer)) return "numer spoza Polski";
   const b = new URLSearchParams({ to: numer, from: process.env.SMSAPI_NADAWCA || "Snow Alert", message: tresc, format: "json", encoding: "utf-8", normalize: "1", max_parts: "2", idx, check_idx: "1" });
   if (process.env.SMSAPI_TEST === "1") b.set("test", "1");
   try {

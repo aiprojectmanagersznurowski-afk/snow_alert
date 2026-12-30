@@ -10,15 +10,15 @@ export type Prognoza = { sprawdzono: string; dni: string[]; cele: string[]; dane
 export type Seria = { ile: number; otwarta: boolean };
 export type Alert = { dzien: string; pora: "dzien" | "noc"; ile: number; o: Osrodek; km: number | null; snieg: number; temp: number; seria: Seria; min_dni: number; obejmuje: string[] };
 
-// Tylko kraje z radaru i Niemcy: ogranicza wyłudzanie drogich SMS-ów za granicę.
-const KRAJE: Record<string, RegExp> = { "48": /^[4-8]\d{8}$/, "420": /^[67]\d{8}$/, "421": /^9\d{8}$/, "43": /^6\d{8,12}$/, "49": /^1[5-7]\d{8,9}$/ };
+// Alerty i kody idą tylko na polskie numery.
+export const polski = (nr: string) => /^48[4-8]\d{8}$/.test(nr);
 export function numer(wpis: string): string | null {
   let s = String(wpis).replace(/[\s().-]/g, "");
   if (s.startsWith("00")) s = "+" + s.slice(2);
   if (/^\d{9}$/.test(s)) s = "+48" + s;
   if (!/^\+\d{10,14}$/.test(s)) return null;
   s = s.slice(1);
-  return Object.entries(KRAJE).some(([p, r]) => s.startsWith(p) && r.test(s.slice(p.length))) ? s : null;
+  return polski(s) ? s : null;
 }
 
 export function km(a: number[], o: { lat: number; lon: number }): number {

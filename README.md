@@ -51,7 +51,7 @@ Uruchomienie:
 3. W GitHubie (Settings → Secrets and variables → Actions) dodaj sekrety `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` i `SMSAPI_TOKEN`. Opcjonalne zmienne: `SMSAPI_NADAWCA` (domyślnie „Snow Alert”), `SMSAPI_TEST=1` (próby bez wysyłki), `LIMIT_SMS_DZIENNIE`, `STRONA_URL` (z ukośnikiem na końcu).
 4. Uruchom workflow „Neon”, a potem wpisz `https://api.snowalert.pl/` do `strona/konfiguracja.js`. Dopiero wtedy pojawi się panel konta.
 
-Alerty idą raz dziennie o 17:30 czasu polskiego, najwyżej jeden SMS na osobę. Link `?d=2027-01-02&o=1&s=3` otwiera dzień, ośrodek i filtr trzech dni jazdy z rzędu bez logowania, a `&n=1` nocną jazdę.
+Alerty idą raz dziennie o 17:30 czasu polskiego, najwyżej jeden SMS na osobę i tylko na polskie numery (+48). Link `?d=2027-01-02&o=1&s=3` otwiera dzień, ośrodek i filtr trzech dni jazdy z rzędu bez logowania, a `&n=1` nocną jazdę.
 
 Użytkownik ustawia miejscowość (dowolną z `strona/miejscowosci.json`), promień 10-1000 km w linii prostej, kraje, rodzaj jazdy i długość wyjazdu (1-5 dni). W bazie jest tylko nazwa miejscowości i jej środek.
 

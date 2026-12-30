@@ -71,6 +71,7 @@ test("logowanie przez Google", async () => {
 test("numer telefonu i ustawienia", async () => {
   const t = await zaloguj();
   assert.equal((await post("wyslij", { numer: "+1 202 555 0100" }, t)).wynik, "numer");
+  assert.equal((await post("wyslij", { numer: "+420 601 234 567" }, t)).wynik, "numer");
   assert.equal((await post("wyslij", { numer: "601 234 567" }, t)).wynik, "ok");
   assert.equal((await post("wyslij", { numer: "601 234 567" }, t)).wynik, "czekaj");
   assert.equal(smsy.at(-1)!.from, "Snow Alert");
