@@ -9,15 +9,16 @@ const odp = (wynik: string, status = 200, dane = {}) => Response.json({ wynik, .
 const idz = (cel: string, ciastko: string) => new Response(null, { status: 302, headers: { Location: cel, "Set-Cookie": `__Host-snow=${ciastko}; Path=/; Secure; HttpOnly; SameSite=Lax`, "Cache-Control": "no-store", "Referrer-Policy": "no-referrer" } });
 const G_AUTORYZACJA = process.env.GOOGLE_AUTORYZACJA_URL || "https://accounts.google.com/o/oauth2/v2/auth";
 const G_TOKEN = process.env.GOOGLE_TOKEN_URL || "https://oauth2.googleapis.com/token";
-const powrot = (u: URL) => `https://${u.host}/powrot`;
+// Za własną domeną adres żądania ma nadal nazwę z Neon; prawdziwą podaje nagłówek, który Neon sam ustawia.
+const powrot = (req: Request) => `https://${req.headers.get("x-forwarded-host") ?? new URL(req.url).host}/powrot`;
 
 /** Krok 1: przeglądarka przychodzi ze skrótem swojego sekretu, a my odsyłamy ją do Google. */
-function logowanie(u: URL): Response {
+function logowanie(req: Request, u: URL): Response {
   const wyzwanie = u.searchParams.get("wyzwanie") ?? "", jezyk = u.searchParams.get("jezyk") === "en" ? "en" : "pl";
   if (!/^[\w-]{43}$/.test(wyzwanie)) return new Response("Nieprawidłowy adres logowania.", { status: 400 });
   if (!process.env.GOOGLE_CLIENT_ID || !process.env.GOOGLE_CLIENT_SECRET) return new Response("Logowanie nie jest jeszcze włączone.", { status: 503 });
   const stan = losowy();
-  const q = new URLSearchParams({ client_id: process.env.GOOGLE_CLIENT_ID, redirect_uri: powrot(u), response_type: "code", scope: "openid email", state: stan, prompt: "select_account", hl: jezyk });
+  const q = new URLSearchParams({ client_id: process.env.GOOGLE_CLIENT_ID, redirect_uri: powrot(req), response_type: "code", scope: "openid email", state: stan, prompt: "select_account", hl: jezyk });
   return idz(`${G_AUTORYZACJA}?${q}`, `${stan}.${jezyk}.${wyzwanie}; Max-Age=600`);
 }
 
@@ -30,7 +31,7 @@ async function zGoogle(req: Request, u: URL): Promise<Response> {
   try {
     const r = await fetch(G_TOKEN, {
       method: "POST", signal: AbortSignal.timeout(15000),
-      body: new URLSearchParams({ code: kod, client_id: process.env.GOOGLE_CLIENT_ID!, client_secret: process.env.GOOGLE_CLIENT_SECRET!, redirect_uri: powrot(u), grant_type: "authorization_code" }),
+      body: new URLSearchParams({ code: kod, client_id: process.env.GOOGLE_CLIENT_ID!, client_secret: process.env.GOOGLE_CLIENT_SECRET!, redirect_uri: powrot(req), grant_type: "authorization_code" }),
     });
     if (!r.ok) throw new Error(`Google ${r.status}`);
     // Token przychodzi wprost od Google po TLS, więc wystarczy sprawdzić jego pola (OpenID Connect Core, 3.1.3.7).
@@ -119,7 +120,7 @@ export default {
     const u = new URL(req.url);
     try {
       if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: CORS });
-      if (req.method === "GET" && u.pathname === "/logowanie") return logowanie(u);
+      if (req.method === "GET" && u.pathname === "/logowanie") return logowanie(req, u);
       if (req.method === "GET" && u.pathname === "/powrot") return await zGoogle(req, u);
       if (req.method === "POST" && u.pathname === "/") return await akcja(req);
       return odp("blad", 404);
