@@ -1,2 +1,2 @@
-// Dane publiczne. Puste pola ukrywają logowanie i alerty SMS.
-window.SNOW = { url: '', klucz: '', kontakt: '' }; // kontakt: e-mail administratora do polityki prywatności
+// Dane publiczne. Puste pole url ukrywa logowanie i alerty SMS.
+window.SNOW = { url: '', kontakt: '' }; // url: adres funkcji api z Neon, z ukośnikiem na końcu; kontakt: e-mail administratora do polityki prywatności

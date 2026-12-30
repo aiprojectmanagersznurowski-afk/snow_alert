@@ -46,3 +46,4 @@ dialog .row{display:flex;flex-wrap:wrap;gap:4px 18px}dialog .act{display:flex;fl
 .pri{background:#0b5cad;color:#fff;border-color:#0b5cad;font-weight:600}.lnk{background:none;border:0;color:var(--link);text-decoration:underline;padding:6px 0}
 #msg{min-height:1.5em;font-weight:600;margin:14px 0 0}#msg.err{color:light-dark(#b3121c,#ff9a9f)}
 .txt{max-width:70ch}.txt h2{margin:28px 0 6px;font-size:21px}
+dialog .dom{align-items:end}dialog .dom label:first-child{flex:1 1 240px}dialog .dom label{flex:1 1 150px}.run{font-weight:600}

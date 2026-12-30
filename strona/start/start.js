@@ -36,7 +36,7 @@ if(to&&to<=+$('rad').max)box.append(el('button',{type:'button',textContent:T.set
 sms(V.length?V:all.slice(0,1),at);$('cap').textContent=V.length?T.cap:T.capx;
 const best=(V.length?V:all).reduce((a,b)=>b.k>a.k?b:a,V[0]||all[0]);$('weekbox').hidden=!best;if(best)week(best)}
 const plain=s=>s.replace(/ł/g,'l').replace(/Ł/g,'L').replace(/[–—]/g,'-').normalize('NFD').replace(/[^\x20-\x7e]/g,'');
-// Wzór: tresc() w supabase/functions/_shared/logika.ts. Najwcześniejszy termin alertu, a w nim najbliższy ośrodek.
+// Wzór: tresc() w neon/logika.ts. Najwcześniejszy termin alertu, a w nim najbliższy ośrodek.
 const DNI=EN?['Sun','Mon','Tue','Wed','Thu','Fri','Sat']:['nd','pn','wt','sr','czw','pt','sob'];
 const sd=s=>{const[a,b,c]=s.split('-').map(Number);return`${DNI[new Date(a,b-1,c).getDay()]} ${c}.${String(b).padStart(2,'0')}`};
 function sms(V,at){$('smsbox').hidden=!V.length;if(!V.length)return;
@@ -45,7 +45,7 @@ const when=(x.open?'min. ':'')+x.k+(EN?(x.k===1?' ski day':' ski days'):(x.k===1
 const more=W.length>1?(EN?` +${W.length-1} more.`:` +${W.length-1} innych.`):'';
 $('smst').replaceChildren(`Snow Alert: ${plain(x.r.name).slice(0,28).trim()} (${x.km} km), ${when}, ${f[0]} cm ${EN?'of snow, max':'sniegu, maks.'} ${f[1]}C.${more} `,el('span',{textContent:EN?'link to the map':'link do mapy'}))}
 function week(x){$('wname').textContent=T.week(x.r.name,x.k,x.open);$('week').replaceChildren(...P.dni.map((d,i)=>{const f=x.r.f[i];return el('li',{className:i>=x.i&&i<x.i+x.k?'on':''},el('b',{textContent:fd(d,{weekday:'short',day:'numeric',month:'numeric'})}),el('div',{className:'cm',textContent:f?f[0]+' cm':'–'}),el('div',{},...(f?[T.max(n(f[1])),T.cloud(f[2]),T.wind(f[3])].map(t=>el('span',{className:'q',textContent:t})):[])))}))}
-if(window.SNOW?.url&&window.SNOW.klucz){$('soon').hidden=true;$('live').hidden=false}
+if(window.SNOW?.url){$('soon').hidden=true;$('live').hidden=false}
 Promise.all(['osrodki.json','prognoza.json','miasta.json'].map(u=>fetch(B+u).then(r=>{if(!r.ok)throw 0;return r.json()}))).then(([o,p,m])=>{P=p;G=o.granice;M=m;const F=new Map(p.dane);
 R=o.osrodki.map(v=>{const r=Object.fromEntries(o.kolumny.map((k,i)=>[k,v[i]]));r.f=F.get(r.id)||[];r.first=r.gondolas+r.chairs?r.f.findIndex(f=>f&&f[5]):-1;return r});
 const c=$('city');for(const k in M)c.append(el('option',{value:k,textContent:EN&&k==='Warszawa'?'Warsaw':k}));c.value='Kraków';

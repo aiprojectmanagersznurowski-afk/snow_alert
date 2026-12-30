@@ -2,3 +2,6 @@ __pycache__/
 /prognoza.json
 /strona/prognoza.json
 /wyslane.json
+node_modules/
+.neon
+.env*

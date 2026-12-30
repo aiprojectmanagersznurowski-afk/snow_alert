@@ -1,0 +1,43 @@
+name: Neon
+on:
+  push:
+    branches: [main]
+    paths: ["neon/**", ".github/workflows/neon.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: neon
+  cancel-in-progress: false
+jobs:
+  wdroz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: neon
+    env:
+      NEON_API_KEY: ${{ secrets.NEON_API_KEY }}
+      NEON_PROJECT_ID: ${{ vars.NEON_PROJECT_ID }}
+    steps:
+      - if: env.NEON_API_KEY == '' || env.NEON_PROJECT_ID == ''
+        working-directory: .
+        run: echo "::notice::Pominięto wdrożenie, bo repozytorium nie jest połączone z Neon (Integrations → GitHub w konsoli Neon)."
+      - if: env.NEON_API_KEY != '' && env.NEON_PROJECT_ID != ''
+        uses: actions/checkout@v7
+      - if: env.NEON_API_KEY != '' && env.NEON_PROJECT_ID != ''
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - if: env.NEON_API_KEY != '' && env.NEON_PROJECT_ID != ''
+        run: npm ci
+      - if: env.NEON_API_KEY != '' && env.NEON_PROJECT_ID != ''
+        run: npx neon deploy --project-id "$NEON_PROJECT_ID" --branch main --update-existing --allow-protected --no-env-pull
+        env:
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          SMSAPI_TOKEN: ${{ secrets.SMSAPI_TOKEN }}
+          SMSAPI_NADAWCA: ${{ vars.SMSAPI_NADAWCA }}
+          SMSAPI_TEST: ${{ vars.SMSAPI_TEST }}
+          LIMIT_SMS_DZIENNIE: ${{ vars.LIMIT_SMS_DZIENNIE }}
+          STRONA_URL: ${{ vars.STRONA_URL }}

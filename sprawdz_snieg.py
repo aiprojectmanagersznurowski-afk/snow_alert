@@ -125,7 +125,8 @@ def main():
             nv = [snow[na - win:na].sum(), t[na:nb + 1].max(), data["wind_gusts_10m"][p][na:nb + 1].max() * 3.6, pr[na + 1:nb + 1].sum()]
             nok = (int(r["lit_runs"]) > 0 and nv[0] >= cfg["min_swiezy_snieg_cm"] and nv[1] < cfg["max_temperatura_c"]
                    and nv[2] <= cfg["max_poryw_kmh"] and nv[3] <= cfg["max_opad_w_dzien_mm"])
-            fc[-1] += [round(float(nv[0])), round(float(nv[1]), 1), round(float(nv[2])), round(float(nv[3]), 1), int(nok)]
+            fc[-1] += [round(float(nv[0])), round(float(nv[1]), 1), round(float(nv[2])), round(float(nv[3]), 1), int(nok),
+                       int(ok[1] and ok[2])]  # mróz i pogoda bez progu śniegu: kolejne dni wyjazdu
             big = int(r["gondolas"]) + int(r["chairs"]) > 0
             info = {"id": r["id"], "dzien": d.isoformat(), "osrodek": r["name"], "kraj": r["country"],
                     "km_w_linii_prostej": dist, "meteoblue": r["meteoblue"]}
