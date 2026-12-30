@@ -1,0 +1,30 @@
+name: Stary adres
+on:
+  push:
+    branches: [main]
+    paths: ["przekierowanie/**", ".github/workflows/stary-adres.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: stary-adres
+  cancel-in-progress: false
+jobs:
+  publikuj:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      # 404.html obsługuje wszystkie podstrony starego adresu.
+      - run: cp przekierowanie/index.html przekierowanie/404.html
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: przekierowanie
+      - id: deploy
+        uses: actions/deploy-pages@v5

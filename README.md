@@ -2,7 +2,7 @@
 
 Mapa i prognoza dla 990 ośrodków narciarskich w Polsce, Czechach, Słowacji i Austrii. Pokazuje, gdzie w ciągu 7 dni będzie naraz świeży śnieg, mróz i dobra pogoda.
 
-**Strona:** [po polsku](https://aiprojectmanagersznurowski-afk.github.io/snow_alert/), [po angielsku](https://aiprojectmanagersznurowski-afk.github.io/snow_alert/en/)
+**Strona:** [po polsku](https://snowalert.pl/), [po angielsku](https://snowalert.pl/en/)
 
 ## Kiedy ośrodek spełnia warunki
 
@@ -13,7 +13,7 @@ Nocna jazda ma te same progi od 17:00 do 21:00, bez zachmurzenia i tylko dla sto
 
 ## Jak to działa
 
-GitHub Actions (`.github/workflows/strona.yml`) cztery razy dziennie pobiera prognozę, liczy warunki i publikuje stronę. Gdy prognoza jest niepełna lub starsza niż 24 godziny, zostaje poprzednia wersja.
+GitHub Actions (`.github/workflows/strona.yml`) cztery razy dziennie pobiera prognozę, liczy warunki i publikuje stronę w Cloudflare Pages (projekt `snowalert`). Stary adres na GitHub Pages przekierowuje na snowalert.pl (`przekierowanie/`, `.github/workflows/stary-adres.yml`). Gdy prognoza jest niepełna lub starsza niż 24 godziny, zostaje poprzednia wersja.
 
 | Plik | Zawartość |
 | --- | --- |
@@ -47,9 +47,9 @@ Baza, logowanie i wysyłka działają w [Neon](https://neon.com) (projekt „Sno
 Uruchomienie:
 
 1. W konsoli Neon połącz projekt z tym repozytorium (Integrations → GitHub). Powstaną `NEON_API_KEY` i `NEON_PROJECT_ID`.
-2. W Google Cloud utwórz klienta OAuth typu „Web application” z adresem powrotu `<adres funkcji api>powrot`.
+2. W Google Cloud utwórz klienta OAuth typu „Web application” z adresem powrotu `https://api.snowalert.pl/powrot`.
 3. W GitHubie (Settings → Secrets and variables → Actions) dodaj sekrety `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` i `SMSAPI_TOKEN`. Opcjonalne zmienne: `SMSAPI_NADAWCA` (domyślnie „Snow Alert”), `SMSAPI_TEST=1` (próby bez wysyłki), `LIMIT_SMS_DZIENNIE`, `STRONA_URL` (z ukośnikiem na końcu).
-4. Uruchom workflow „Neon”, a potem wpisz adres funkcji `api` do `strona/konfiguracja.js`. Dopiero wtedy pojawi się panel konta.
+4. Uruchom workflow „Neon”, a potem wpisz `https://api.snowalert.pl/` do `strona/konfiguracja.js`. Dopiero wtedy pojawi się panel konta.
 
 Alerty idą raz dziennie o 17:30 czasu polskiego, najwyżej jeden SMS na osobę. Link `?d=2027-01-02&o=1&s=3` otwiera dzień, ośrodek i filtr trzech dni jazdy z rzędu bez logowania, a `&n=1` nocną jazdę.
 
@@ -65,7 +65,14 @@ Testy: `npm ci --prefix neon`, `node --experimental-strip-types --test testy/log
 
 ## Logo i domena
 
-Logo podmienisz w elemencie `class="logo"` w plikach HTML. Własną domenę ustawia się w Settings → Pages, ścieżki na stronie są względne.
+Logo podmienisz w elemencie `class="logo"` w plikach HTML. Ścieżki na stronie są względne.
+
+Domena snowalert.pl jest kupiona w home.pl, a jej DNS prowadzi Cloudflare:
+
+- `snowalert.pl`: domena projektu Pages `snowalert`,
+- `api.snowalert.pl`: CNAME do `fn-custom-domains.eu-central-1.aws.neon.tech` w trybie „DNS only”, zarejestrowany w Neon dla funkcji `api`.
+
+Do publikacji strony potrzebne są sekrety GitHub Actions `CLOUDFLARE_API_TOKEN` (uprawnienie Account → Cloudflare Pages → Edit) i `CLOUDFLARE_ACCOUNT_ID`.
 
 ## Ograniczenia
 
