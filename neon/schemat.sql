@@ -67,7 +67,7 @@ create table platnosci (
   id uuid primary key default gen_random_uuid(),
   user_id uuid references konta on delete set null,
   sezon text not null check (sezon ~ '^[0-9]{4}/[0-9]{2}$'),
-  kwota_gr integer not null check (kwota_gr > 0),
+  kwota_gr integer not null check (kwota_gr > 0), -- cena przed rabatem; zapłaconą kwotę zna Stripe
   testowa boolean not null,
   stan text not null default 'nowa' check (stan in ('nowa', 'wygasla', 'oplacona', 'zwrocona')),
   stripe_sesja text unique,

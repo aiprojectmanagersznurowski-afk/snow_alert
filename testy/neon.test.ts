@@ -188,6 +188,18 @@ test("opłata za sezon", async () => {
   stripe.cs_test_2.payment_intent.latest_charge.amount_refunded = 0; await powiadom("checkout.session.completed", { id: "cs_test_2" }); // spóźnione powiadomienie nie przywraca dostępu
   assert.equal((await db.query("select stan from platnosci where stripe_sesja = 'cs_test_2'")).rows[0].stan, "zwrocona");
   assert.equal((await wyslijO("2027-01-14")).wyslane, 0);
+
+  // Kod na 100%: nic do zapłaty, ale dostęp jest taki sam. Otwarte zamówienie jeszcze go nie daje.
+  const wroc = dzien("2027-01-15");
+  try {
+    assert.equal((await post("kup", zgody, t)).url, "https://stripe.test/cs_test_3"); assert.equal(zamowienia[2].allow_promotion_codes, "true");
+    stripe.cs_test_3.payment_status = "no_payment_required";
+    await powiadom("checkout.session.completed", { id: "cs_test_3" }); assert.equal((await post("stan", {}, t)).oferta.oplacone, false);
+    stripe.cs_test_3.status = "complete";
+    assert.equal(await powiadom("checkout.session.completed", { id: "cs_test_3" }), 200); assert.equal((await post("stan", {}, t)).oferta.oplacone, true);
+    assert.equal((await post("kup", zgody, t)).wynik, "oplacone");
+  } finally { wroc(); }
+  assert.equal((await wyslijO("2027-01-16")).wyslane, 1);
   E.PLATNOSCI = "nie";
 });
 
@@ -197,6 +209,6 @@ test("usunięcie numeru i konta", async () => {
   const s = await post("stan", {}, t); assert.deepEqual([s.numer, s.ustawienia.sms], [null, false]);
   assert.equal((await post("usun_konto", {}, t)).wynik, "ok"); assert.equal((await post("stan", {}, t)).status, 401);
   for (const x of ["konta", "sesje", "telefony", "ustawienia", "wyslane"]) assert.equal((await db.query(`select count(*)::int as n from ${x}`)).rows[0].n, 0, x);
-  assert.equal((await db.query("select count(*)::int as n from platnosci where user_id is null")).rows[0].n, 2); // zapis płatności zostaje bez osoby
+  assert.equal((await db.query("select count(*)::int as n from platnosci where user_id is null")).rows[0].n, 3); // zapis płatności zostaje bez osoby
   assert.equal((await db.query("select count(*)::int as n from kody")).rows[0].n, 1); // limity zostają
 });
