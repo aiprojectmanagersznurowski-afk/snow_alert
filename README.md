@@ -67,7 +67,7 @@ Mapa jest darmowa, a alerty SMS można sprzedawać za jednorazową opłatą za s
 
 Uruchomienie: utwórz w bazie tabelę `platnosci` z `neon/schemat.sql`, w Stripe włącz BLIK i dodaj webhook `https://api.snowalert.pl/stripe` ze zdarzeniami `checkout.session.completed`, `checkout.session.expired` i `charge.refunded`, a potem zapisz sekrety `STRIPE_KLUCZ` i `STRIPE_WEBHOOK`. Zwrot zlecony w panelu Stripe, także częściowy, kończy dostęp do alertów.
 
-Przed ustawieniem `tak`: dane sprzedawcy w regulaminie (`sprzedawca` w `strona/konfiguracja.js`), sprawdzenie regulaminu przez prawnika i włączone w Stripe e-maile z potwierdzeniem płatności.
+Przed ustawieniem `tak`: telefon kontaktowy firmy w regulaminie (wymaga go art. 12 ust. 1 pkt 3 ustawy o prawach konsumenta; dane sprzedawcy są w `strona/konfiguracja.js`), sprawdzenie regulaminu przez prawnika i włączone w Stripe e-maile z potwierdzeniem płatności.
 
 ### Dni jazdy z rzędu
 
