@@ -65,7 +65,7 @@ test("logowanie przez Google", async () => {
   assert.equal((await post("sesja", { kod, sekret })).status, 401); // nieudana próba zużywa kod
   const token = await zaloguj(); assert.match(token, /^[\w-]{43}$/);
   const s = await post("stan", {}, token);
-  assert.deepEqual([s.email, s.numer, s.ustawienia], ["test@example.com", null, null]);
+  assert.deepEqual([s.email, s.numer, s.ustawienia], ["test@example.com", null, null]); assert.deepEqual(s.historia, []);
   assert.equal((await db.query("select count(*)::int as n from sesje where skrot = $1", [token])).rows[0].n, 0); // w bazie tylko skrót
   for (const t of ["", "x"]) assert.equal((await post("stan", {}, t)).status, 401);
   const dobry = profil;
@@ -117,6 +117,8 @@ test("codzienna wysyłka", async () => {
   assert.deepEqual(await wywolaj(cel), { status: 200, wynik: "ok", wyslane: 0, bledy: 0 });
   assert.equal(smsy.length, przed + 1); assert.equal(smsy.at(-1)!.to, "48601234567");
   console.log(smsy.at(-1)!.message); assert.match(smsy.at(-1)!.message, /3 dni jazdy .*\?d=/);
+  const { historia } = await post("stan", {}, await zaloguj()); // jeden SMS to jeden wpis
+  assert.equal(historia.length, 1); assert.deepEqual([historia[0].pora, historia[0].dni], ["dzien", [dni[1]]]); assert.equal(o.osrodki.find((v: any[]) => v[0] === historia[0].osrodek)[ik("country")], "CZ");
   prognoza.sprawdzono = new Date(Date.now() - 14 * 36e5).toISOString(); assert.equal((await wywolaj(cel)).status, 503);
   Date.now = teraz;
 });

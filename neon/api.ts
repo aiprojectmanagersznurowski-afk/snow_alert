@@ -71,7 +71,8 @@ async function akcja(req: Request): Promise<Response> {
 
   switch (c.akcja) {
     case "stan": {
-      const { rows: [s] } = await db.query("select (select numer from telefony where user_id = $1) as numer, (select to_jsonb(u) - 'user_id' from ustawienia u where user_id = $1) as ustawienia", [user.id]);
+      const { rows: [s] } = await db.query(`select (select numer from telefony where user_id = $1) as numer, (select to_jsonb(u) - 'user_id' from ustawienia u where user_id = $1) as ustawienia,
+        (select coalesce(json_agg(h order by h.wyslano desc), '[]') from (select wyslano, osrodek, pora, array_agg(dzien::text order by dzien) as dni from wyslane where user_id = $1 group by 1, 2, 3 order by 1 desc limit 100) h) as historia`, [user.id]);
       return odp("ok", 200, { email: user.email, ...s, oferta: platne(user.email) ? await oferta(user.id, c.platnosc === true) : null });
     }
     case "kup": {
