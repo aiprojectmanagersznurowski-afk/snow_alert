@@ -21,6 +21,7 @@ GitHub Actions (`.github/workflows/strona.yml`) cztery razy dziennie pobiera pro
 | `strona/start/`, `strona/en/start/` | strona startowa z pokazem na bieżącej prognozie; zapowiedź SMS-ów zmienia się w link do logowania po uzupełnieniu `konfiguracja.js` |
 | `neon/` | baza kont, funkcje `api` (konto, kod SMS i opłata za sezon) i `wyslij` (codzienne alerty) |
 | `testy/` | testy logiki alertów i reguł bazy |
+| `strona/udostepnij.js`, `functions/`, `podglady.py` | udostępnianie alertu: okno z grafiką na Story, podgląd linku, obrazki do podglądu |
 | `osrodki.csv` | baza ośrodków |
 | `sprawdz_snieg.py` | pobranie prognozy i sprawdzenie warunków |
 | `config.json` | progi |
@@ -34,6 +35,16 @@ pip install -r requirements.txt
 python sprawdz_snieg.py --strona
 python -m http.server -d strona
 ```
+
+Z udostępnianiem: `python podglady.py`, a potem `npx wrangler pages dev strona`.
+
+## Udostępnianie alertu
+
+Przycisk „Udostępnij” jest przy każdym ośrodku, który spełnia warunki w wybranym dniu, w ramce otwartej z linku i w historii alertów w panelu. Link `https://snowalert.pl/a/<id ośrodka>/<RRRR-MM-DD>` (`/noc` na końcu: nocna jazda, `/en/a/…`: po angielsku) obsługuje Cloudflare Pages Function z `functions/`. Zwraca Facebookowi tytuł, opis i obrazek, a człowieka od razu przenosi na mapę z tym alertem. Link i grafika nie zawierają niczego o osobie, która udostępnia.
+
+Strona internetowa nie może sama dodać linku do Instagram Story. Dlatego okno kopiuje link i przypomina o naklejce „Link”.
+
+Test: `node --test testy/udostepnianie.test.mjs`.
 
 ## Konta i alerty SMS
 

@@ -9,6 +9,7 @@
 <header class="band"><div class="in top"><a class="logo" href="./"><!-- Miejsce na logo: podmień ten znak svg --><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3v26M4.700 9.500l22.600 13M27.300 9.500l-22.600 13" stroke="currentColor" stroke-width="3.500" stroke-linecap="round"/></svg>Snow Alert</a>
 <nav class="lang" aria-label="Język"><a href="./" lang="pl" hreflang="pl" aria-current="page" title="Polski">PL</a><a href="./en/" lang="en" hreflang="en" title="English">EN</a></nav><button id="acc" hidden>Alerty SMS</button></div>
 <div class="in hero"><div>
+<section id="alert" aria-label="Alert z linku" hidden></section>
 <h1 id="h">Radar świeżego śniegu</h1><p id="lead">Wczytuję prognozę…</p><details id="why" hidden><summary><i aria-hidden="true">?</i>Jakie warunki musi spełnić ośrodek?</summary><div id="tip"><p>Czerwony punkt pojawia się, gdy wszystkie warunki są spełnione jednocześnie:</p><ul id="rules"></ul><p id="nrule"></p><p class="s" id="src"></p><p class="s">Radar nie sprawdza grubości pokrywy, naśnieżania ani tego, czy ośrodek jest otwarty.</p></div></details><div id="days" role="group" aria-label="Dzień"></div></div>
 <svg id="map" role="img" aria-label="Mapa ośrodków; czerwone punkty spełniają warunki w wybranym dniu"></svg></div></header>
 <main class="band"><div class="in">
@@ -28,4 +29,4 @@
 <p class="note">Baza powstała z danych map (Overture Maps, © OpenStreetMap contributors, ODbL). Długości tras, liczby wyciągów i część nazw są przybliżone, a wyciąg na mapie może być w tym sezonie nieczynny. Odległość jest liczona w linii prostej, drogą będzie dalej. Prognoza: ECMWF IFS przez Open-Meteo (CC BY 4.0), liczona dla połowy wysokości ośrodka. Meteoblue korzysta z własnych modeli, więc liczby mogą się różnić.</p>
 <p class="note">Strona nie sprawdza, czy ośrodek jest otwarty. Przed wyjazdem zajrzyj na jego stronę. Kod i dane: <a href="https://github.com/aiprojectmanagersznurowski-afk/snow_alert">GitHub</a>.</p>
 </div></main>
-<script src="konfiguracja.js"></script><script src="app.js"></script></body></html>
+<script src="konfiguracja.js"></script><script src="udostepnij.js"></script><script src="app.js"></script></body></html>
