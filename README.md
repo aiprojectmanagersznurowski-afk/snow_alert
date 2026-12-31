@@ -80,7 +80,7 @@ Uruchomienie: utwórz w bazie tabelę `platnosci` z `neon/schemat.sql`, w Stripe
 
 Kody rabatowe zakłada się w Stripe (Coupons → Promotion codes), osobno w trybie testowym i prawdziwym, a klient wpisuje je na stronie płatności. Limit użyć, datę ważności i wyłączenie też ustawia się tam. Kod na 100% daje pełny dostęp bez płatności, a SMS-y i tak kosztują, więc zawsze ustaw mu limit użyć. Takiego zamówienia nie da się zwrócić w Stripe, dostęp kończy zmiana `stan` w tabeli `platnosci`.
 
-Przed ustawieniem `tak`: telefon kontaktowy firmy w regulaminie (wymaga go art. 12 ust. 1 pkt 3 ustawy o prawach konsumenta; dane sprzedawcy są w `strona/konfiguracja.js`), sprawdzenie regulaminu przez prawnika i włączone w Stripe e-maile z potwierdzeniem płatności.
+Dane sprzedawcy i telefon (wymaga go art. 12 ust. 1 pkt 3 ustawy o prawach konsumenta) są w `strona/konfiguracja.js`. Przed ustawieniem `tak`: sprawdzenie regulaminu przez prawnika i włączone w Stripe e-maile z potwierdzeniem płatności.
 
 ### Dni jazdy z rzędu
 
