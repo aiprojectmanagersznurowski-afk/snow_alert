@@ -23,7 +23,9 @@ async function stripe(sciezka: string, dane?: Record<string, string>, idempotenc
 async function uzgodnij(id: string): Promise<{ stan: string; url: string | null }> {
   const s = await stripe(`checkout/sessions/${encodeURIComponent(id)}?expand[]=payment_intent.latest_charge`);
   // Każdy zwrot, także częściowy po odstąpieniu od umowy, kończy dostęp.
-  const stan = s.payment_intent?.latest_charge?.amount_refunded > 0 ? "zwrocona" : s.payment_status === "paid" ? "oplacona" : s.status === "expired" ? "wygasla" : "nowa";
+  // Zamówienie z kodem na 100% kończy się bez płatności (payment_intent jest pusty), ale daje taki sam dostęp.
+  const oplacona = s.payment_status === "paid" || s.status === "complete" && s.payment_status === "no_payment_required";
+  const stan = s.payment_intent?.latest_charge?.amount_refunded > 0 ? "zwrocona" : oplacona ? "oplacona" : s.status === "expired" ? "wygasla" : "nowa";
   await db.query(`update platnosci set stan = $2, stripe_platnosc = coalesce($3, stripe_platnosc),
       oplacono = case when $2 in ('oplacona', 'zwrocona') then coalesce(oplacono, now()) end, zwrocono = case when $2 = 'zwrocona' then now() end
     where stripe_sesja = $1 and array_position('{nowa,wygasla,oplacona,zwrocona}'::text[], stan) < array_position('{nowa,wygasla,oplacona,zwrocona}'::text[], $2)`,
@@ -67,7 +69,7 @@ export async function kup(user: { id: string; email: string }, jezyk: "pl" | "en
     mode: "payment", locale: jezyk, customer_email: user.email, client_reference_id: n.id,
     "line_items[0][quantity]": "1", "line_items[0][price_data][currency]": "pln", "line_items[0][price_data][unit_amount]": String(OFERTA.cena_gr),
     "line_items[0][price_data][product_data][name]": nazwa, "payment_intent_data[description]": nazwa,
-    "allowed_payment_method_types[0]": "blik", "allowed_payment_method_types[1]": "card", "adaptive_pricing[enabled]": "false",
+    "allowed_payment_method_types[0]": "blik", "allowed_payment_method_types[1]": "card", "adaptive_pricing[enabled]": "false", allow_promotion_codes: "true",
     expires_at: String(Math.floor(Date.now() / 1000) + 3600), success_url: `${powrot}?platnosc=ok`, cancel_url: `${powrot}?platnosc=anulowana`,
   }, n.id);
   const { rowCount } = await db.query("update platnosci set stripe_sesja = $2 where id = $1", [n.id, sesja.id]);

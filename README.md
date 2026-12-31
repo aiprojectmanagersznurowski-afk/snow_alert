@@ -78,6 +78,8 @@ Mapa jest darmowa, a alerty SMS można sprzedawać za jednorazową opłatą za s
 
 Uruchomienie: utwórz w bazie tabelę `platnosci` z `neon/schemat.sql`, w Stripe włącz BLIK i dodaj webhook `https://api.snowalert.pl/stripe` ze zdarzeniami `checkout.session.completed`, `checkout.session.expired` i `charge.refunded`, a potem zapisz sekrety `STRIPE_KLUCZ` i `STRIPE_WEBHOOK`. Zwrot zlecony w panelu Stripe, także częściowy, kończy dostęp do alertów.
 
+Kody rabatowe zakłada się w Stripe (Coupons → Promotion codes), osobno w trybie testowym i prawdziwym, a klient wpisuje je na stronie płatności. Limit użyć, datę ważności i wyłączenie też ustawia się tam. Kod na 100% daje pełny dostęp bez płatności, a SMS-y i tak kosztują, więc zawsze ustaw mu limit użyć. Takiego zamówienia nie da się zwrócić w Stripe, dostęp kończy zmiana `stan` w tabeli `platnosci`.
+
 Przed ustawieniem `tak`: telefon kontaktowy firmy w regulaminie (wymaga go art. 12 ust. 1 pkt 3 ustawy o prawach konsumenta; dane sprzedawcy są w `strona/konfiguracja.js`), sprawdzenie regulaminu przez prawnika i włączone w Stripe e-maile z potwierdzeniem płatności.
 
 ### Dni jazdy z rzędu
