@@ -11,6 +11,12 @@ Mapa i prognoza dla 990 ośrodków narciarskich w Polsce, Czechach, Słowacji i 
 
 Nocna jazda ma te same progi od 17:00 do 21:00, bez zachmurzenia i tylko dla stoków oznaczonych jako oświetlone. Progi zmienisz w `config.json`.
 
+## Sortowanie listy
+
+- „Największe ośrodki” (domyślnie): najpierw spełniające warunki, potem według wyciągów i długości tras.
+- „Najlepsze warunki”: najpierw komplet warunków w wybranym dniu, potem liczba spełnionych progów, a przy remisie ilość świeżego śniegu.
+- „Najbliżej mnie”: w linii prostej od miasta z pola „Wyjazd z” albo od lokalizacji z przeglądarki, która nie jest zapisywana ani wysyłana.
+
 ## Jak to działa
 
 GitHub Actions (`.github/workflows/strona.yml`) cztery razy dziennie pobiera prognozę, liczy warunki i publikuje stronę w Cloudflare Pages (projekt `snowalert`). Stary adres na GitHub Pages przekierowuje na snowalert.pl (`przekierowanie/`, `.github/workflows/stary-adres.yml`). Gdy prognoza jest niepełna lub starsza niż 24 godziny, zostaje poprzednia wersja.

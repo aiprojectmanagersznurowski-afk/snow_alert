@@ -17,13 +17,14 @@
 <label>Szukaj<input id="q" type="search" placeholder="nazwa, miejscowość, region"></label>
 <label>Kraj<select id="kr"><option value="">Wszystkie</option><option value="PL">Polska</option><option value="CZ">Czechy</option><option value="SK">Słowacja</option><option value="AT">Austria</option></select></label>
 <label>Najdłuższa trasa<select id="dl"><option value="0">Dowolna</option><option value="1">od 1 km</option><option value="1.5">od 1,5 km</option><option value="2">od 2 km</option></select></label>
-<label>Wyjazd z<select id="st"><option value="">Wybierz miasto</option></select></label>
+<label>Wyjazd z<select id="st"><option value="">Wybierz miasto</option><option value="@">Moja lokalizacja</option></select></label>
 <label>Odległość<select id="od"><option value="0">Dowolna</option><option value="100">do 100 km</option><option value="200">do 200 km</option><option value="300">do 300 km</option><option value="400">do 400 km</option></select></label>
 <label>Dni jazdy z rzędu<select id="mi"><option value="1">Dowolnie</option><option value="2">co najmniej 2</option><option value="3">co najmniej 3</option><option value="4">co najmniej 4</option><option value="5">co najmniej 5</option></select></label>
 <label class="k"><input id="kz" type="checkbox">Krzesło lub gondola</label>
 <label class="k"><input id="ok" type="checkbox">Tylko spełniające warunki</label>
 <label class="k"><input id="noc" type="checkbox">Nocna jazda</label></div>
-<p id="cnt" aria-live="polite"></p>
+<div class="lst"><p id="cnt" aria-live="polite"></p><label>Sortuj<select id="so"><option value="duze">Największe ośrodki</option><option value="warunki">Najlepsze warunki</option><option value="blisko">Najbliżej mnie</option></select></label></div>
+<p id="sinfo" class="note" role="status"></p>
 <table><thead><tr><th>Ośrodek<th>Wyciągi<th>Trasy<th>Wysokość<th>Prognoza na wybrany dzień<th>Dojazd<th>Meteoblue</tr></thead><tbody id="tb"></tbody></table>
 <button id="more" hidden>Pokaż więcej</button>
 <p class="note">Baza powstała z danych map (Overture Maps, © OpenStreetMap contributors, ODbL). Długości tras, liczby wyciągów i część nazw są przybliżone, a wyciąg na mapie może być w tym sezonie nieczynny. Odległość jest liczona w linii prostej, drogą będzie dalej. Prognoza: ECMWF IFS przez Open-Meteo (CC BY 4.0), liczona dla połowy wysokości ośrodka. Meteoblue korzysta z własnych modeli, więc liczby mogą się różnić.</p>

@@ -13,7 +13,9 @@ snow:(s,t)=>`${s} cm śniegu, maks. ${t} °C`,eve:(w,o)=>`wieczorem: porywy ${w}
 run:(k,o)=>(o?'co najmniej ':'')+`${k} ${k===1?'dzień':'dni'} jazdy z rzędu`,runx:'Dni jazdy z rzędu: ',runt:'pierwszy dzień spełnia wszystkie warunki, a kolejne spełniają te same progi mrozu, chmur, wiatru i opadów w ciągu dnia. Nowy śnieg nie jest już wymagany. Prognoza sięga 7 dni i im dalszy dzień, tym jest mniej pewna.',
 gm:'Trasa w Google Maps',mb:'Prognoza',mba:'Prognoza Meteoblue: ',
 lead:t=>`Czerwone punkty mają świeży śnieg, mróz i dobrą pogodę naraz. Sprawdzono ${t}.`,
-past:'Termin tego alertu już minął. Niżej jest aktualna prognoza.',today:'Ten alert jest na dziś. Prognoza na stronie zaczyna się od jutra.',gone:'Według najnowszej prognozy ten ośrodek nie spełnia już wszystkich warunków.',noc:'nocna jazda',share:'Udostępnij',shareA:'Udostępnij alert: ',det:'Szczegóły ośrodka',
+past:'Termin tego alertu już minął. Niżej jest aktualna prognoza.',today:'Ten alert jest na dziś. Prognoza na stronie zaczyna się od jutra.',gone:'Według najnowszej prognozy ten ośrodek nie spełnia już wszystkich warunków.',noc:'nocna jazda',
+best:noc=>`Najpierw ośrodki z kompletem warunków ${noc?'na nocną jazdę ':''}w wybranym dniu, potem te, które spełniają ich najwięcej. Przy remisie wygrywa więcej świeżego śniegu.`,near:m=>`Od najbliższych, w linii prostej. Start: ${m}.`,here:'Twoja lokalizacja',
+locw:'Ustalam Twoją lokalizację…',locbad:'Nie udało się odczytać lokalizacji. Wybierz miasto w polu „Wyjazd z”.',locno:'Wybierz miasto lub swoją lokalizację w polu „Wyjazd z”, żeby posortować po odległości.',share:'Udostępnij',shareA:'Udostępnij alert: ',det:'Szczegóły ośrodka',
 rules:(c,a,b)=>[['Świeży śnieg',`co najmniej ${c.min_swiezy_snieg_cm} cm w ciągu ${c.okno_sniegu_h} godzin przed ${a}:00`,'Suma z prognozy opadów. 1 mm opadu na mrozie liczymy jako 1 cm śniegu, a powyżej 1,5 °C jako deszcz.'],
 ['Mróz',`poniżej ${c.max_temperatura_c} °C przez cały czas od ${a}:00 do ${b}:00`,'Liczy się najcieplejsza godzina, w połowie wysokości ośrodka. Na dole może być cieplej, na górze zimniej.'],
 ['Chmury',`średnio najwyżej ${c.max_zachmurzenie_proc}% nieba od ${a}:00 do ${b}:00`,'Wliczają się wszystkie chmury, także wysokie i cienkie.'],
@@ -32,7 +34,9 @@ snow:(s,t)=>`${s} cm of snow, max. ${t} °C`,eve:(w,o)=>`evening: gusts ${w} km/
 run:(k,o)=>(o?'at least ':'')+`${k} ski ${k===1?'day':'days'} in a row`,runx:'Ski days in a row: ',runt:'the first day meets every condition, and the following days stay within the same limits for frost, cloud, wind and daytime precipitation. New snow is no longer required. The forecast covers 7 days and gets less certain further ahead.',
 gm:'Route in Google Maps',mb:'Forecast',mba:'Meteoblue forecast: ',
 lead:t=>`Red dots have fresh snow, frost and good weather all at once. Checked ${t}.`,
-past:'The date of this alert has passed. The current forecast is below.',today:'This alert is for today. The forecast on this site starts tomorrow.',gone:'In the latest forecast this resort no longer meets every condition.',noc:'night skiing',share:'Share',shareA:'Share alert: ',det:'Resort details',
+past:'The date of this alert has passed. The current forecast is below.',today:'This alert is for today. The forecast on this site starts tomorrow.',gone:'In the latest forecast this resort no longer meets every condition.',noc:'night skiing',
+best:noc=>`Resorts that meet every ${noc?'night skiing ':''}condition on the selected day come first, then those that meet the most. Ties go to the one with more fresh snow.`,near:m=>`Nearest first, in a straight line. Start: ${m}.`,here:'your location',
+locw:'Finding your location…',locbad:'Your location could not be read. Choose a city under “Starting from”.',locno:'Choose a city or your location under “Starting from” to sort by distance.',share:'Share',shareA:'Share alert: ',det:'Resort details',
 rules:(c,a,b)=>[['Fresh snow',`at least ${c.min_swiezy_snieg_cm} cm in the ${c.okno_sniegu_h} hours before ${a}:00`,'Added up from the precipitation forecast. In frost, 1 mm counts as 1 cm of snow. Above 1.5 °C it counts as rain.'],
 ['Frost',`below ${c.max_temperatura_c} °C the whole time from ${a}:00 to ${b}:00`,'The warmest hour counts, halfway up the resort. It can be warmer at the bottom and colder at the top.'],
 ['Cloud',`average cover of ${c.max_zachmurzenie_proc}% or less from ${a}:00 to ${b}:00`,'All clouds count, including high, thin ones.'],
@@ -42,8 +46,8 @@ night:['Night skiing: ',(a,b)=>`the same limits for snow, frost, wind and precip
 src:(m,s)=>`Forecast: ECMWF model, grid of about 9 km, run from ${m}. Last checked: ${s}.`,
 err:'The data could not be loaded. Please refresh the page.'}}[L];
 const $=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg',KR=T.KR,QS=new URLSearchParams(location.search);
-let M={},R=[],P,G,day=0,lim=40,fo=null;
-const rad=Math.PI/180,km=r=>{const m=M[$('st').value];if(!m)return null;const a=Math.sin((r.lat-m[0])*rad/2)**2+Math.cos(m[0]*rad)*Math.cos(r.lat*rad)*Math.sin((r.lon-m[1])*rad/2)**2;return Math.round(12742*Math.asin(Math.sqrt(a)))};
+let M={},R=[],P,G,day=0,lim=40,fo=null,pos=null,info='';
+const rad=Math.PI/180,start=()=>$('st').value==='@'?pos:M[$('st').value],km=r=>{const m=start();if(!m)return null;const a=Math.sin((r.lat-m[0])*rad/2)**2+Math.cos(m[0]*rad)*Math.cos(r.lat*rad)*Math.sin((r.lon-m[1])*rad/2)**2;return Math.round(12742*Math.asin(Math.sqrt(a)))};
 const el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e},
 sv=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e},
 dt=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)},
@@ -70,10 +74,21 @@ for(const c in G)s.append(sv('path',{class:'c',d:'M'+G[c].map(p=>X(p[0]).toFixed
 for(const[c,a,b]of[['PL',19.3,52.3],['CZ',15.3,49.75],['SK',19.6,48.35],['AT',14.6,47.75]]){const t=sv('text',{x:X(a),y:Y(b),'text-anchor':'middle'});t.textContent=KR[c];s.append(t)}
 for(const h of[0,1])for(const r of list)if(!!hit(r)==!!h){const e=sv('circle',{class:h?'h':'d',cx:X(r.lon),cy:Y(r.lat),r:h?(r.gondolas+r.chairs?6:4):2.2});const t=sv('title',{});t.textContent=r.name;e.append(t);if(h)e.addEventListener('click',()=>{$('q').value=r.name;draw()});s.append(e)}
 if(fo)s.append(sv('circle',{cx:X(fo.lon),cy:Y(fo.lat),r:12,fill:'none',stroke:'#ffd23c','stroke-width':4}))}
+// Położenie zostaje w przeglądarce: nie zapisujemy go ani nie wysyłamy. Miasto wybrane w trakcie ustalania ma pierwszeństwo.
+function lokalizacja(){const wolne=()=>!$('st').value||$('st').value==='@',zle=()=>{if(!wolne())return;$('st').value='';info=T.locbad;draw()};info=T.locw;if(!navigator.geolocation)return zle();
+navigator.geolocation.getCurrentPosition(p=>{if(!wolne())return;pos=[p.coords.latitude,p.coords.longitude];$('st').value='@';info='';draw()},zle,{timeout:15000,maximumAge:6e5})}
+// Ile progów spełnia ośrodek w wybranym dniu (w nocy bez chmur), a potem ile ma świeżego śniegu
+const ocena=r=>{const f=r.f?.[day],c=P.progi;if(!f)return[-1,0];const[s,t,w,o]=night()?f.slice(6,10):[f[0],f[1],f[3],f[4]];
+return[(s>=c.min_swiezy_snieg_cm)+(t<c.max_temperatura_c)+(w<=c.max_poryw_kmh)+(o<=c.max_opad_w_dzien_mm)+(!night()&&f[2]<=c.max_zachmurzenie_proc),s]},
+duze=(a,b)=>(b.gondolas+b.chairs>0)-(a.gondolas+a.chairs>0)||b.pistes_km-a.pistes_km,spelnia=(a,b)=>!!hit(b)-!!hit(a),
+SORT={duze:(a,b)=>(hit(b)||0)-(hit(a)||0)||duze(a,b),
+warunki:(a,b)=>{const x=ocena(a),y=ocena(b);return spelnia(a,b)||y[0]-x[0]||y[1]-x[1]||run(b,day)-run(a,day)||duze(a,b)},
+blisko:(a,b)=>start()?km(a)-km(b)||spelnia(a,b)||duze(a,b):SORT.duze(a,b)};
 function draw(){const A=R.filter(pass),Q=A.filter(hit),d=P.dni[day];
 $('h').textContent=Q.length?T.hit(cap(fd(d,{weekday:'long'})),Q.length):T.none(fd(d,{day:'numeric',month:'long'}));
 [...$('days').children].forEach((b,i)=>{b.setAttribute('aria-pressed',i===day);b.lastChild.textContent=A.filter(r=>okd(r,i)).length+' '+T.res});
-map(A);const V=($('ok').checked?Q:A).slice().sort((a,b)=>(b===fo)-(a===fo)||(hit(b)||0)-(hit(a)||0)||(b.gondolas+b.chairs>0)-(a.gondolas+a.chairs>0)||b.pistes_km-a.pistes_km);
+map(A);const V=($('ok').checked?Q:A).slice().sort((a,b)=>(b===fo)-(a===fo)||SORT[$('so').value](a,b));
+const so=$('so').value,st=$('st');$('sinfo').textContent=info||(so==='warunki'?T.best(night()):so==='blisko'?start()?T.near(st.value==='@'?T.here:st.selectedOptions[0].textContent):T.locno:'');
 $('cnt').textContent=T.cnt(V.length,R.length);
 $('tb').replaceChildren(...V.slice(0,lim).map(r=>{const tr=el('tr',null,r===fo?'fo':''),td=(l,...x)=>{const c=el('td');c.dataset.l=l;const w=el('div');w.append(...x);c.append(w);tr.append(c)};
 const w=safe(r.website);let nm=el('b',r.name);if(w){const a=el('a');a.href=w;a.append(nm);nm=a}
@@ -99,8 +114,9 @@ const[a,b]=c.godziny_jazdy;$('rules').append(...T.rules(c,a,b).map(([k,v,x])=>{c
 $('nrule').append(el('b',T.night[0]),T.night[1](...c.nocna_godziny));const rx=el('p');rx.append(el('b',T.runx),T.runt);$('nrule').after(rx);$('src').textContent=T.src(t(P.model),t(P.sprawdzono));
 const y=$('why');y.hidden=false;document.addEventListener('click',e=>{if(!y.contains(e.target))y.open=false});addEventListener('keydown',e=>{if(e.key==='Escape'&&y.open){y.open=false;y.firstElementChild.focus()}});
 for(const m in M){const o=el('option',L==='en'&&m==='Warszawa'?'Warsaw':m);o.value=m;$('st').append(o)}try{$('st').value=localStorage.getItem('start')||''}catch{}
-$('st').addEventListener('input',()=>{try{localStorage.setItem('start',$('st').value)}catch{}});
-for(const i of['q','kr','dl','kz','ok','st','od','noc','mi'])$(i).addEventListener('input',()=>{lim=40;draw()});$('more').addEventListener('click',()=>{lim+=80;draw()});
+$('st').addEventListener('input',()=>{info='';if($('st').value==='@')return lokalizacja();try{localStorage.setItem('start',$('st').value)}catch{}});
+$('so').addEventListener('input',()=>{info='';if($('so').value==='blisko'&&!$('st').value)lokalizacja()});
+for(const i of['q','kr','dl','kz','ok','st','od','noc','mi','so'])$(i).addEventListener('input',()=>{lim=40;draw()});$('more').addEventListener('click',()=>{lim+=80;draw()});
 draw();let w=innerWidth;addEventListener('resize',()=>{if(innerWidth!==w){w=innerWidth;draw()}})}).catch(()=>{$('lead').textContent=T.err});
 for(const a of document.querySelectorAll('.lang a'))if(location.search&&!QS.has('code'))a.href=a.getAttribute('href')+location.search;
 if(window.SNOW?.url){const s=document.createElement('script');s.src=BASE+'konto.js';document.body.append(s)}

@@ -17,13 +17,14 @@
 <label>Search<input id="q" type="search" placeholder="name, town, region"></label>
 <label>Country<select id="kr"><option value="">All</option><option value="PL">Poland</option><option value="CZ">Czechia</option><option value="SK">Slovakia</option><option value="AT">Austria</option></select></label>
 <label>Longest run<select id="dl"><option value="0">Any</option><option value="1">1 km or more</option><option value="1.5">1.5 km or more</option><option value="2">2 km or more</option></select></label>
-<label>Starting from<select id="st"><option value="">Choose a city</option></select></label>
+<label>Starting from<select id="st"><option value="">Choose a city</option><option value="@">My location</option></select></label>
 <label>Distance<select id="od"><option value="0">Any</option><option value="100">up to 100 km</option><option value="200">up to 200 km</option><option value="300">up to 300 km</option><option value="400">up to 400 km</option></select></label>
 <label>Ski days in a row<select id="mi"><option value="1">Any</option><option value="2">at least 2</option><option value="3">at least 3</option><option value="4">at least 4</option><option value="5">at least 5</option></select></label>
 <label class="k"><input id="kz" type="checkbox">Chairlift or gondola</label>
 <label class="k"><input id="ok" type="checkbox">Only resorts that meet the conditions</label>
 <label class="k"><input id="noc" type="checkbox">Night skiing</label></div>
-<p id="cnt" aria-live="polite"></p>
+<div class="lst"><p id="cnt" aria-live="polite"></p><label>Sort by<select id="so"><option value="duze">Largest resorts</option><option value="warunki">Best conditions</option><option value="blisko">Nearest to me</option></select></label></div>
+<p id="sinfo" class="note" role="status"></p>
 <table><thead><tr><th>Resort<th>Lifts<th>Runs<th>Elevation<th>Forecast for the selected day<th>Directions<th>Meteoblue</tr></thead><tbody id="tb"></tbody></table>
 <button id="more" hidden>Show more</button>
 <p class="note">The database was built from map data (Overture Maps, © OpenStreetMap contributors, ODbL). Run lengths, lift counts and some names are approximate, and a lift on the map may be closed this season. Distance is measured in a straight line, so the drive is longer. Forecast: ECMWF IFS via Open-Meteo (CC BY 4.0), calculated for halfway up the resort. Meteoblue uses its own models, so its numbers may differ.</p>
