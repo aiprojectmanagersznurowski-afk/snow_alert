@@ -23,7 +23,7 @@ Filtr „Świeży śnieg” używa tylko progu śniegu z `config.json`, bez mroz
 
 ## Jak to działa
 
-GitHub Actions (`.github/workflows/strona.yml`) cztery razy dziennie pobiera prognozę, liczy warunki i publikuje stronę w Cloudflare Pages (projekt `snowalert`). Stary adres na GitHub Pages przekierowuje na snowalert.pl (`przekierowanie/`, `.github/workflows/stary-adres.yml`). Gdy prognoza jest niepełna lub starsza niż 24 godziny, zostaje poprzednia wersja.
+GitHub Actions (`.github/workflows/strona.yml`) kilka razy dziennie pobiera prognozę, liczy warunki i publikuje stronę w Cloudflare Pages (projekt `snowalert`). Stary adres na GitHub Pages przekierowuje na snowalert.pl (`przekierowanie/`, `.github/workflows/stary-adres.yml`). Gdy prognoza jest niepełna lub starsza niż 24 godziny, zostaje poprzednia wersja.
 
 | Plik | Zawartość |
 | --- | --- |
