@@ -5,6 +5,8 @@ on:
   schedule:
     # Prognoza ECMWF pojawia się ok. 6-8 godzin po 00, 06, 12 i 18 UTC.
     - cron: "23 2,8,14,20 * * *"
+    # GitHub pomija część uruchomień. Zapasowe terminy pilnują, żeby o 17:30 alerty SMS miały świeżą prognozę (limit: 13 godzin).
+    - cron: "47 5,11,13 * * *"
   workflow_dispatch:
 permissions:
   contents: read
