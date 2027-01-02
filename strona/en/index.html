@@ -22,10 +22,11 @@
 <label>Ski days in a row<select id="mi"><option value="1">Any</option><option value="2">at least 2</option><option value="3">at least 3</option><option value="4">at least 4</option><option value="5">at least 5</option></select></label>
 <label class="k"><input id="kz" type="checkbox">Chairlift or gondola</label>
 <label class="k"><input id="ok" type="checkbox">Only resorts that meet the conditions</label>
+<label class="k"><input id="sw" type="checkbox"><span>Fresh snow<span id="swp"></span></span></label>
 <label class="k"><input id="noc" type="checkbox">Night skiing</label></div>
 <div class="lst"><p id="cnt" aria-live="polite"></p><label>Sort by<select id="so"><option value="duze">Largest resorts</option><option value="warunki">Best conditions</option><option value="blisko">Nearest to me</option></select></label></div>
 <p id="sinfo" class="note" role="status"></p>
-<table><thead><tr><th>Resort<th>Lifts<th>Runs<th>Elevation<th>Forecast for the selected day<th>Directions<th>Meteoblue</tr></thead><tbody id="tb"></tbody></table>
+<table><thead><tr><th>Resort<th>Lifts<th>Runs<th>Elevation<th>Forecast for the selected day<th>Distance<th>Meteoblue</tr></thead><tbody id="tb"></tbody></table>
 <button id="more" hidden>Show more</button>
 <p class="note">The database was built from map data (Overture Maps, © OpenStreetMap contributors, ODbL). Run lengths, lift counts and some names are approximate, and a lift on the map may be closed this season. Distance is measured in a straight line, so the drive is longer. Forecast: ECMWF IFS via Open-Meteo (CC BY 4.0), calculated for halfway up the resort. Meteoblue uses its own models, so its numbers may differ.</p>
 <p class="note">This site does not check whether a resort is open. Look at its website before you go. Code and data: <a href="https://github.com/aiprojectmanagersznurowski-afk/snow_alert">GitHub</a>.</p>

@@ -22,10 +22,11 @@
 <label>Dni jazdy z rzędu<select id="mi"><option value="1">Dowolnie</option><option value="2">co najmniej 2</option><option value="3">co najmniej 3</option><option value="4">co najmniej 4</option><option value="5">co najmniej 5</option></select></label>
 <label class="k"><input id="kz" type="checkbox">Krzesło lub gondola</label>
 <label class="k"><input id="ok" type="checkbox">Tylko spełniające warunki</label>
+<label class="k"><input id="sw" type="checkbox"><span>Świeży śnieg<span id="swp"></span></span></label>
 <label class="k"><input id="noc" type="checkbox">Nocna jazda</label></div>
 <div class="lst"><p id="cnt" aria-live="polite"></p><label>Sortuj<select id="so"><option value="duze">Największe ośrodki</option><option value="warunki">Najlepsze warunki</option><option value="blisko">Najbliżej mnie</option></select></label></div>
 <p id="sinfo" class="note" role="status"></p>
-<table><thead><tr><th>Ośrodek<th>Wyciągi<th>Trasy<th>Wysokość<th>Prognoza na wybrany dzień<th>Dojazd<th>Meteoblue</tr></thead><tbody id="tb"></tbody></table>
+<table><thead><tr><th>Ośrodek<th>Wyciągi<th>Trasy<th>Wysokość<th>Prognoza na wybrany dzień<th>Odległość<th>Meteoblue</tr></thead><tbody id="tb"></tbody></table>
 <button id="more" hidden>Pokaż więcej</button>
 <p class="note">Baza powstała z danych map (Overture Maps, © OpenStreetMap contributors, ODbL). Długości tras, liczby wyciągów i część nazw są przybliżone, a wyciąg na mapie może być w tym sezonie nieczynny. Odległość jest liczona w linii prostej, drogą będzie dalej. Prognoza: ECMWF IFS przez Open-Meteo (CC BY 4.0), liczona dla połowy wysokości ośrodka. Meteoblue korzysta z własnych modeli, więc liczby mogą się różnić.</p>
 <p class="note">Strona nie sprawdza, czy ośrodek jest otwarty. Przed wyjazdem zajrzyj na jego stronę. Kod i dane: <a href="https://github.com/aiprojectmanagersznurowski-afk/snow_alert">GitHub</a>.</p>
