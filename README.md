@@ -44,9 +44,9 @@ python -m http.server -d strona
 
 Z udostępnianiem: `python podglady.py`, a potem `npx wrangler pages dev strona`.
 
-## Udostępnianie alertu
+## Udostępnianie
 
-Przycisk „Udostępnij” jest przy każdym ośrodku, który spełnia warunki w wybranym dniu, w ramce otwartej z linku i w historii alertów w panelu. Link `https://snowalert.pl/a/<id ośrodka>/<RRRR-MM-DD>` (`/noc` na końcu: nocna jazda, `/en/a/…`: po angielsku) obsługuje Cloudflare Pages Function z `functions/`. Zwraca Facebookowi tytuł, opis i obrazek, a człowieka od razu przenosi na mapę z tym alertem. Link i grafika nie zawierają niczego o osobie, która udostępnia.
+Przycisk „Udostępnij” jest przy każdym ośrodku (dla wybranego dnia), w ramce otwartej z linku i w historii alertów w panelu. Link `https://snowalert.pl/a/<id ośrodka>/<RRRR-MM-DD>` (`/noc` na końcu: nocna jazda, `/en/a/…`: po angielsku) obsługuje Cloudflare Pages Function z `functions/`. Zwraca Facebookowi tytuł, opis i obrazek, a człowieka od razu przenosi na mapę z tym ośrodkiem. Gdy ośrodek nie spełnia warunków, link i grafika pokazują prognozę z taką informacją, a nie alert. Link i grafika nie zawierają niczego o osobie, która udostępnia.
 
 Strona internetowa nie może sama dodać linku do Instagram Story. Dlatego okno kopiuje link i przypomina o naklejce „Link”.
 
