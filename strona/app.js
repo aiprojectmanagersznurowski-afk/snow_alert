@@ -9,13 +9,13 @@ noS:d=>`${d}: brak ośrodków ze świeżym śniegiem`,sw:(s,h)=>` (min. ${s} cm 
 c:{lifts:'Wyciągi',runs:'Trasy',elev:'Wysokość',fc:'Prognoza',way:'Odległość'},
 lift:[k=>`${k} gondola/kolej`,k=>`${k} krzesło`,k=>`${k} orczyk`,k=>`${k} taśma/lina`],
 long:k=>`najdłuższa ${k} km`,nodata:'brak danych',ok:'Warunki spełnione',
-snow:(s,t)=>`${s} cm śniegu, maks. ${t} °C`,eve:(w,o)=>`wieczorem: porywy ${w} km/h, opad ${o} mm`,dayw:(c,w,o)=>`chmury ${c}%, porywy ${w} km/h, opad w dzień ${o} mm`,
+snow:(s,t)=>`${s} cm śniegu, maks. ${t} °C`,eve:(w,o)=>`wieczorem: porywy ${w} km/h, opad ${o} mm`,sky:(c,o)=>`chmury ${c}%, opad w dzień ${o} mm`,dayw:(c,w,o)=>`chmury ${c}%, porywy ${w} km/h, opad w dzień ${o} mm`,
 run:(k,o)=>(o?'co najmniej ':'')+`${k} ${k===1?'dzień':'dni'} jazdy z rzędu`,runx:'Dni jazdy z rzędu: ',runt:'pierwszy dzień spełnia wszystkie warunki, a kolejne spełniają te same progi mrozu, chmur, wiatru i opadów w ciągu dnia. Nowy śnieg nie jest już wymagany. Prognoza sięga 7 dni i im dalszy dzień, tym jest mniej pewna.',
 gm:'Trasa w Google Maps',mb:'Prognoza',mba:'Prognoza Meteoblue: ',
 lead:t=>`Czerwone punkty mają świeży śnieg, mróz i dobrą pogodę naraz. Sprawdzono ${t}.`,
-past:'Termin tego alertu już minął. Niżej jest aktualna prognoza.',today:'Ten alert jest na dziś. Prognoza na stronie zaczyna się od jutra.',gone:'Według najnowszej prognozy ten ośrodek nie spełnia już wszystkich warunków.',noc:'nocna jazda',
+past:'Ten termin już minął. Niżej jest aktualna prognoza.',today:'Ten link dotyczy dzisiejszego dnia. Prognoza na stronie zaczyna się od jutra.',gone:'Według najnowszej prognozy ten ośrodek nie spełnia wszystkich warunków.',noc:'nocna jazda',
 best:noc=>`Najpierw ośrodki z kompletem warunków ${noc?'na nocną jazdę ':''}w wybranym dniu, potem te, które spełniają ich najwięcej. Przy remisie wygrywa więcej świeżego śniegu.`,near:m=>`Od najbliższych, w linii prostej. Start: ${m}.`,here:'Twoja lokalizacja',od:m=>m?`od: ${m}`:'od Ciebie',pokaz:'Pokaż odległość',pokazA:'Pokaż odległość od mojej lokalizacji: ',
-locw:'Ustalam Twoją lokalizację…',locbad:'Nie udało się odczytać lokalizacji. Wybierz miasto w polu „Wyjazd z”.',locno:'Wybierz miasto lub swoją lokalizację w polu „Wyjazd z”, żeby posortować po odległości.',share:'Udostępnij',shareA:'Udostępnij alert: ',det:'Szczegóły ośrodka',
+locw:'Ustalam Twoją lokalizację…',locbad:'Nie udało się odczytać lokalizacji. Wybierz miasto w polu „Wyjazd z”.',locno:'Wybierz miasto lub swoją lokalizację w polu „Wyjazd z”, żeby posortować po odległości.',share:'Udostępnij',shareA:'Udostępnij: ',det:'Szczegóły ośrodka',
 rules:(c,a,b)=>[['Świeży śnieg',`co najmniej ${c.min_swiezy_snieg_cm} cm w ciągu ${c.okno_sniegu_h} godzin przed ${a}:00`,'Suma z prognozy opadów. 1 mm opadu na mrozie liczymy jako 1 cm śniegu, a powyżej 1,5 °C jako deszcz.'],
 ['Mróz',`poniżej ${c.max_temperatura_c} °C przez cały czas od ${a}:00 do ${b}:00`,'Liczy się najcieplejsza godzina, w połowie wysokości ośrodka. Na dole może być cieplej, na górze zimniej.'],
 ['Chmury',`średnio najwyżej ${c.max_zachmurzenie_proc}% nieba od ${a}:00 do ${b}:00`,'Wliczają się wszystkie chmury, także wysokie i cienkie.'],
@@ -30,13 +30,13 @@ noS:d=>`${d}: no resort with fresh snow`,sw:(s,h)=>` (${s} cm or more in ${h} h)
 c:{lifts:'Lifts',runs:'Runs',elev:'Elevation',fc:'Forecast',way:'Distance'},
 lift:[k=>`${k} gondola/cable car`,k=>`${k} chairlift`,k=>`${k} drag lift`,k=>`${k} carpet/rope tow`],
 long:k=>`longest ${k} km`,nodata:'no data',ok:'Conditions met',
-snow:(s,t)=>`${s} cm of snow, max. ${t} °C`,eve:(w,o)=>`evening: gusts ${w} km/h, precipitation ${o} mm`,dayw:(c,w,o)=>`cloud ${c}%, gusts ${w} km/h, daytime precipitation ${o} mm`,
+snow:(s,t)=>`${s} cm of snow, max. ${t} °C`,eve:(w,o)=>`evening: gusts ${w} km/h, precipitation ${o} mm`,sky:(c,o)=>`cloud ${c}%, daytime precipitation ${o} mm`,dayw:(c,w,o)=>`cloud ${c}%, gusts ${w} km/h, daytime precipitation ${o} mm`,
 run:(k,o)=>(o?'at least ':'')+`${k} ski ${k===1?'day':'days'} in a row`,runx:'Ski days in a row: ',runt:'the first day meets every condition, and the following days stay within the same limits for frost, cloud, wind and daytime precipitation. New snow is no longer required. The forecast covers 7 days and gets less certain further ahead.',
 gm:'Route in Google Maps',mb:'Forecast',mba:'Meteoblue forecast: ',
 lead:t=>`Red dots have fresh snow, frost and good weather all at once. Checked ${t}.`,
-past:'The date of this alert has passed. The current forecast is below.',today:'This alert is for today. The forecast on this site starts tomorrow.',gone:'In the latest forecast this resort no longer meets every condition.',noc:'night skiing',
+past:'This date has passed. The current forecast is below.',today:'This link is for today. The forecast on this site starts tomorrow.',gone:'In the latest forecast this resort does not meet every condition.',noc:'night skiing',
 best:noc=>`Resorts that meet every ${noc?'night skiing ':''}condition on the selected day come first, then those that meet the most. Ties go to the one with more fresh snow.`,near:m=>`Nearest first, in a straight line. Start: ${m}.`,here:'your location',od:m=>m?`from ${m}`:'from you',pokaz:'Show distance',pokazA:'Show distance from my location: ',
-locw:'Finding your location…',locbad:'Your location could not be read. Choose a city under “Starting from”.',locno:'Choose a city or your location under “Starting from” to sort by distance.',share:'Share',shareA:'Share alert: ',det:'Resort details',
+locw:'Finding your location…',locbad:'Your location could not be read. Choose a city under “Starting from”.',locno:'Choose a city or your location under “Starting from” to sort by distance.',share:'Share',shareA:'Share: ',det:'Resort details',
 rules:(c,a,b)=>[['Fresh snow',`at least ${c.min_swiezy_snieg_cm} cm in the ${c.okno_sniegu_h} hours before ${a}:00`,'Added up from the precipitation forecast. In frost, 1 mm counts as 1 cm of snow. Above 1.5 °C it counts as rain.'],
 ['Frost',`below ${c.max_temperatura_c} °C the whole time from ${a}:00 to ${b}:00`,'The warmest hour counts, halfway up the resort. It can be warmer at the bottom and colder at the top.'],
 ['Cloud',`average cover of ${c.max_zachmurzenie_proc}% or less from ${a}:00 to ${b}:00`,'All clouds count, including high, thin ones.'],
@@ -62,14 +62,14 @@ run=(r,i)=>{if(!r.f?.[i]?.[5])return 0;let j=i+1;while(j<r.f.length&&(r.f[j]?.[5
 okd=(r,i)=>night()?r.f?.[i]?.[10]:run(r,i)>=+$('mi').value&&run(r,i),hit=r=>okd(r,day),
 // Sam próg świeżego śniegu, bez mrozu i pogody. Przy włączonym filtrze liczą go też nagłówek i przyciski dni.
 swiezy=(r,i)=>r.f?.[i]?.[night()?6:0]>=P.progi.min_swiezy_snieg_cm,samSnieg=()=>$('sw').checked&&!$('ok').checked,cel=(r,i)=>samSnieg()?swiezy(r,i):okd(r,i);
-// Udostępnić można tylko alert, który jest w bieżącej prognozie; warunek nie zależy od filtrów na stronie.
-const alert=(r,i,noc)=>{const f=r?.f?.[i];if(!f||!(noc?f[10]:f[5]))return null;const u=noc?0:run(r,i);
-return{r,noc,dzien:P.dni[i],data:fd(P.dni[i],{weekday:'long',day:'numeric',month:'long'})+(noc?` (${T.noc})`:''),snieg:f[noc?6:0],temp:n(f[noc?7:1]),poryw:f[noc?8:3],seria:u>1?T.run(u,i+u===r.f.length):'',R,G,sprawdzono:P.sprawdzono}},
+// Udostępnić można każdy ośrodek i dzień z bieżącej prognozy. ok: spełnia wszystkie warunki, niezależnie od filtrów na stronie.
+const alert=(r,i,noc)=>{const f=r?.f?.[i];if(!f)return null;const ok=!!(noc?f[10]:f[5]),u=noc?0:run(r,i);
+return{r,noc,ok,pogoda:noc?'':T.sky(f[2],n(f[4])),dzien:P.dni[i],data:fd(P.dni[i],{weekday:'long',day:'numeric',month:'long'})+(noc?` (${T.noc})`:''),snieg:f[noc?6:0],temp:n(f[noc?7:1]),poryw:f[noc?8:3],seria:u>1?T.run(u,i+u===r.f.length):'',R,G,sprawdzono:P.sprawdzono}},
 udo=a=>{const b=el('button',T.share,'udo');b.type='button';b.setAttribute('aria-label',T.shareA+a.r.name);b.addEventListener('click',()=>SNOW.udostepnij(a));return b};
 if(window.SNOW)SNOW.alert=(id,d,noc)=>P?alert(R.find(r=>r.id===id),P.dni.indexOf(d),noc):null;
 // Ramka u góry dla osoby, która weszła z linku w SMS-ie lub z udostępnionego alertu
 function ramka(d,i){const noc=night(),a=alert(fo,i,noc),b=$('alert'),dzis=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Warsaw'}),k=[el('h2',fo.name),el('p',fd(d,{weekday:'long',day:'numeric',month:'long'})+(noc?` (${T.noc})`:''),'kiedy')];
-if(a){k.push(el('span',T.ok,'ok'),el('p',T.snow(a.snieg,a.temp)));const f=fo.f[i];k.push(el('p',noc?T.eve(f[8],n(f[9])):T.dayw(f[2],f[3],n(f[4]))));if(a.seria)k.push(el('p',cap(a.seria),'run'))}else k.push(el('p',i>=0?T.gone:d===dzis?T.today:T.past));
+if(a){k.push(a.ok?el('span',T.ok,'ok'):el('p',T.gone),el('p',T.snow(a.snieg,a.temp)));const f=fo.f[i];k.push(el('p',noc?T.eve(f[8],n(f[9])):T.dayw(f[2],f[3],n(f[4]))));if(a.seria)k.push(el('p',cap(a.seria),'run'))}else k.push(el('p',i>=0?T.nodata:d===dzis?T.today:T.past));
 const g=el('a',T.det);g.href='#tb';const w=el('div',null,'act');if(a)w.append(udo(a));w.append(g);b.replaceChildren(...k,w);b.hidden=false}
 function map(list){const s=$('map'),W=s.clientWidth||600,k=Math.cos(51.2*rad),x0=9.4,x1=24.2,y0=46.3,y1=54.9,z=W/((x1-x0)*k),h0=(y1-y0)*z,X=l=>(l-x0)*k*z,Y=l=>(y1-l)*z;
 s.setAttribute('viewBox',`0 0 ${W} ${h0}`);s.replaceChildren();
