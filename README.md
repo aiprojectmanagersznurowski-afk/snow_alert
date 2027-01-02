@@ -19,6 +19,8 @@ Nocna jazda ma te same progi od 17:00 do 21:00, bez zachmurzenia i tylko dla sto
 
 Odległość od miasta lub lokalizacji jest przy każdym ośrodku w każdym sortowaniu. Zanim użytkownik poda punkt startu, w jej miejscu jest przycisk „Pokaż odległość”.
 
+Filtr „Świeży śnieg” używa tylko progu śniegu z `config.json`, bez mrozu, chmur, wiatru i opadów. Pokazuje więc też ośrodki bez alertu, a nagłówek i przyciski dni liczą wtedy ośrodki ze śniegiem.
+
 ## Jak to działa
 
 GitHub Actions (`.github/workflows/strona.yml`) cztery razy dziennie pobiera prognozę, liczy warunki i publikuje stronę w Cloudflare Pages (projekt `snowalert`). Stary adres na GitHub Pages przekierowuje na snowalert.pl (`przekierowanie/`, `.github/workflows/stary-adres.yml`). Gdy prognoza jest niepełna lub starsza niż 24 godziny, zostaje poprzednia wersja.
